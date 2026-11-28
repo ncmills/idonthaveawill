@@ -11,6 +11,10 @@ function base(over: Partial<WillAnswers> = {}): WillAnswers {
     ...EMPTY_ANSWERS,
     state: "TX",
     fullName: { first: "Pat", middle: "", last: "Doe" },
+    // PR 52's findIncompleteAnswers refuses a will without these.
+    city: "Austin",
+    county: "Travis",
+    dateOfBirth: "1980-01-01",
     maritalStatus: "single",
     executor: { name: "Exec Person", relationship: "friend", cityState: "Austin, TX" },
     residuaryType: "split",

@@ -264,6 +264,22 @@ export function generateExecutionChecklist(
     });
   }
 
+  // Florida: the no-contest clause the user asked for is not printed
+  if (answers.includeNoContest && answers.state === "FL") {
+    items.push({
+      step: step++,
+      title: "Florida does not enforce no-contest clauses, so none was added",
+      requirement:
+        "You chose to include a no-contest clause. Under Fla. Stat. § 732.517, a will provision that penalizes a person for contesting the will is unenforceable, so we left it out rather than print a clause that has no effect.",
+      howTo:
+        "Nothing to do. If you are worried about a challenge to your will, talk with a Florida estate planning attorney about other options.",
+      why:
+        "Florida makes these clauses unenforceable. A clause that cannot be enforced adds length to your will without protecting anything.",
+      citations: [{ text: "Fla. Stat. § 732.517 (Penalty clause for contest)" }],
+      required: false,
+    });
+  }
+
   // Elective share warning for spouse disinheritance
   if (
     answers.maritalStatus === "married" &&
@@ -283,6 +299,41 @@ export function generateExecutionChecklist(
         .filter((c) => c.toLowerCase().includes("elective") || c.toLowerCase().includes("election"))
         .map((c) => ({ text: c })),
       required: true,
+    });
+  }
+
+  // State rules the checklist used to leave out (site-audit item 9): capacity,
+  // writing, proxy signing, and how handwritten / electronic / oral wills are
+  // treated. Every sentence below is the state's own cited data, unedited.
+  {
+    const sig = stateReqs.signature_requirement;
+    // End each data sentence with exactly one period (some entries already
+    // end in "." and some do not, which produced ".." and run-on joins).
+    const sentence = (t: string) => {
+      const x = t.trim().replace(/\.+$/, "");
+      return x ? `${x}.` : "";
+    };
+    // The cited proxy_signing_rules are always shown: when proxy signing is not
+    // allowed they carry the state's fallback (CT any mark; LA art. 1579 mark).
+    const proxy = sig.proxy_signing_allowed
+      ? `If you are physically unable to sign: ${sentence(sig.proxy_signing_rules)}`
+      : `${stateName} does not allow someone else to sign your will for you. ${sentence(sig.proxy_signing_rules)}`;
+    const forms = [
+      `Handwritten (holographic) wills: ${stateReqs.holographic_wills.recognized ? "recognized" : "not recognized"}. ${sentence(stateReqs.holographic_wills.notes)}`,
+      `Electronic wills: ${stateReqs.electronic_wills.recognized ? "recognized" : "not recognized"}. ${sentence(stateReqs.electronic_wills.notes)}`,
+      `Oral (nuncupative) wills: ${stateReqs.nuncupative_wills.recognized ? "recognized in limited circumstances" : "not recognized"}. ${sentence(stateReqs.nuncupative_wills.notes)}`,
+    ].join(" ");
+    items.push({
+      step: step++,
+      title: `What ${stateName} requires of the will itself`,
+      requirement:
+        `Capacity: ${sentence(stateReqs.testamentary_capacity)} Writing: ${sentence(stateReqs.writing_requirement)} Signature: ${proxy}`,
+      howTo:
+        `This printed will is a typed, signed-on-paper will. For reference, here is how ${stateName} treats the other forms. ${forms}`,
+      why:
+        `These are the ${stateName} rules that decide whether a will is valid at all, apart from witnesses and notarization.`,
+      citations: stateReqs.statute_citations.map((c) => ({ text: c })),
+      required: false,
     });
   }
 

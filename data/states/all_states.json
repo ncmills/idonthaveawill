@@ -378,6 +378,7 @@
     },
     "notarization": {
       "required": false,
+      "alternative_to_witnesses": true,
       "notes": "Colorado uniquely allows a will to be valid if either witnessed by two witnesses OR acknowledged before a notary public. A notarized will without witnesses is valid under CRS 15-11-502(1)(c)"
     },
     "self_proving_affidavit": {
