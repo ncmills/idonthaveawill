@@ -3,6 +3,7 @@ import { getStateByAbbreviation, isCommunityPropertyState } from "./stateData";
 import { generateLouisianaWill } from "./louisiana";
 import { relationshipPhrase } from "./residuaryAlternate";
 import { generateExecutionChecklist } from "./executionChecklist";
+import { attestationWitnessClause, affidavitWitnessStatement } from "./attestation";
 import { hasMinorOrUnknownChild } from "./questionFlow";
 
 export function generateWill(answers: WillAnswers): GeneratedWill {
@@ -228,9 +229,7 @@ ${fullName}, Testator`;
   const witnessCount = stateReqs.witness_requirements.count;
   let witnessBlock = "";
   if (witnessCount > 0) {
-    const presenceRules = stateReqs.witness_requirements.presence_rules.toLowerCase();
-    const requiresMutualPresence = presenceRules.includes("presence of each other") || presenceRules.includes("of each other");
-    witnessBlock = `\nATTESTATION CLAUSE\n\nThe foregoing instrument was signed, published, and declared by the above-named Testator, ${fullName}, as their Last Will and Testament, in our presence, and we, at the Testator's request and in the Testator's presence${requiresMutualPresence ? " and in the presence of each other" : ""}, have subscribed our names as witnesses thereto. We declare under penalty of perjury that the foregoing is true and correct.\n`;
+    witnessBlock = `\nATTESTATION CLAUSE\n\nThe foregoing instrument was signed, published, and declared by the above-named Testator, ${fullName}, as their Last Will and Testament, in our presence, and we, at the Testator's request${attestationWitnessClause(stateReqs)}, have subscribed our names as witnesses thereto. We declare under penalty of perjury that the foregoing is true and correct.\n`;
 
     for (let i = 1; i <= witnessCount; i++) {
       witnessBlock += `
@@ -260,7 +259,7 @@ SELF-PROVING AFFIDAVIT
 STATE OF ${stateReqs.state.toUpperCase()}
 COUNTY OF ____________________
 
-Before me, the undersigned authority, on this _______ day of _________________, 20_____, personally appeared ${fullName}, the Testator, and the witnesses whose names are signed to the foregoing instrument, and all being duly sworn, the Testator declared to me and to the witnesses that the foregoing instrument is the Testator's Last Will and Testament, and that the Testator had willingly signed and executed it as a free and voluntary act for the purposes therein expressed. Each of the witnesses stated that they signed the Will as witness in the presence and at the request of the Testator, and in the presence of each other.
+Before me, the undersigned authority, on this _______ day of _________________, 20_____, personally appeared ${fullName}, the Testator, and the witnesses whose names are signed to the foregoing instrument, and all being duly sworn, the Testator declared to me and to the witnesses that the foregoing instrument is the Testator's Last Will and Testament, and that the Testator had willingly signed and executed it as a free and voluntary act for the purposes therein expressed. ${affidavitWitnessStatement(stateReqs)}
 
 ________________________________________
 ${fullName}, Testator
