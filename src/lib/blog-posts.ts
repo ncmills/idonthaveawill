@@ -2,6 +2,7 @@ import { getAllStates } from "@/lib/stateData";
 import { stateToSlug } from "@/lib/stateSlugs";
 import type { StateRequirements } from "@/lib/types";
 import { getMdxPosts } from "@/lib/blog-mdx";
+import { getCorrectionNotice } from "@/lib/correctionNotices";
 
 export type BlogCategory =
   | "Basics"
@@ -723,7 +724,21 @@ function yesNo(b: boolean): string {
   return b ? "Yes" : "No";
 }
 
+/** IDHAW-WRONG-LAW-P0: the will-requirements correction notice, as HTML, for a listed state. */
+function correctionNoticeHtml(s: StateRequirements): string {
+  const c = getCorrectionNotice(s.abbreviation);
+  if (!c) return "";
+  const links = c.sources
+    .map((x) => `<li><a href="${x.url}" target="_blank" rel="noopener">${x.label}</a></li>`)
+    .join("");
+  return `<div role="note" data-testid="correction-notice" style="border:2px solid #f59e0b;background:#fffbeb;border-radius:12px;padding:16px;margin-bottom:24px;color:#111827"><p><strong>We are correcting this page.</strong> Part of what it says about ${c.topic} in ${s.state} may be wrong. Check the official statute before relying on it:</p><ul>${links}</ul></div>`;
+}
+
 function generateStatePostContent(s: StateRequirements): string {
+  return correctionNoticeHtml(s) + generateStatePostBody(s);
+}
+
+function generateStatePostBody(s: StateRequirements): string {
   const stateName = s.state;
   const witnessCount = s.witness_requirements.count;
   const notarizationRequired = s.notarization.required;
