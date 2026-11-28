@@ -13,12 +13,13 @@
 export const STATUTE_MAX_AGE_DAYS = 365; // a state row's last_researched
 export const PENDING_MAX_AGE_DAYS = 60; // a row's sourcePendingSince (citation with no official link)
 
-// Re-research job (monthly): older than this is listed as due in the GitHub issue. Thresholds as
-// briefed (150 / 45). A row at 150 days is listed on the next run, i.e. by day ~181 at worst;
-// the issue is a to-do list, the refresh itself is manual.
+// Re-research job (monthly): older than this is listed as due. Ruling SWEEP-1450-SAT (1)(a),
+// status/rulings.md:461: 148 / 28 so the monthly run warns in time. A row at 148 days is not
+// listed; the next run is at most 31 days later, i.e. day 179 (< 180 target) for statute rows
+// and day 59 (< 60 build fail) for pending links.
 export const STATUTE_TARGET_AGE_DAYS = 180; // ruling: refresh every row before this
-export const STATUTE_RESEARCH_DUE_DAYS = 150;
-export const PENDING_RESEARCH_DUE_DAYS = 45;
+export const STATUTE_RESEARCH_DUE_DAYS = 148;
+export const PENDING_RESEARCH_DUE_DAYS = 28;
 
 /** Whole days from an ISO YYYY-MM-DD date to `now`; NaN if the date is invalid. */
 export function ageDays(isoDate, now) {

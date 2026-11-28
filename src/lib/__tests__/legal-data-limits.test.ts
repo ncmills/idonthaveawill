@@ -59,22 +59,22 @@ test("unsourced guard: pending link at 61 days fails", () => {
 type Due = { statute: { state: string }[]; pending: { state: string; citations: string[] }[] };
 const due = (rows: Row[]): Due => JSON.parse(run("list-research-due.mjs", rows, ["--json"]).stdout);
 
-// 2026-07-01 -> 150 days; 2026-06-30 -> 151.
-test("research-due: statute row at 150 days not listed, 151 listed", () => {
-  assert.equal(due([row({ last_researched: "2026-07-01" })]).statute.length, 0);
-  const d = due([row({ last_researched: "2026-06-30" })]);
+// 2026-07-03 -> 148 days; 2026-07-02 -> 149.
+test("research-due: statute row at 148 days not listed, 149 listed", () => {
+  assert.equal(due([row({ last_researched: "2026-07-03" })]).statute.length, 0);
+  const d = due([row({ last_researched: "2026-07-02" })]);
   assert.deepEqual(d.statute.map((s) => s.state), ["TL"]);
 });
-// 2026-10-14 -> 45 days; 2026-10-13 -> 46.
-test("research-due: pending link at 45 days not listed, 46 listed with its citations", () => {
-  assert.equal(due([pendingRow("2026-10-14")]).pending.length, 0);
-  const d = due([pendingRow("2026-10-13")]);
+// 2026-10-31 -> 28 days; 2026-10-30 -> 29.
+test("research-due: pending link at 28 days not listed, 29 listed with its citations", () => {
+  assert.equal(due([pendingRow("2026-10-31")]).pending.length, 0);
+  const d = due([pendingRow("2026-10-30")]);
   assert.deepEqual(d.pending.map((p) => [p.state, p.citations]), [["TL", ["T.C. 1-1"]]]);
 });
 test("research-due: markdown body names the issue sections", () => {
-  const r = run("list-research-due.mjs", [row({ last_researched: "2026-06-30" })]);
+  const r = run("list-research-due.mjs", [row({ last_researched: "2026-07-02" })]);
   assert.equal(r.code, 0, r.out);
-  assert.match(r.stdout, /## Statute rows older than 150 days \(1\)/);
-  assert.match(r.stdout, /- \[ \] TL: last researched 2026-06-30 \(151 days; build fails in 215 days\)/);
-  assert.match(r.stdout, /## Pending official links older than 45 days \(0\)/);
+  assert.match(r.stdout, /## Statute rows older than 148 days \(1\)/);
+  assert.match(r.stdout, /- \[ \] TL: last researched 2026-07-02 \(149 days; build fails in 217 days\)/);
+  assert.match(r.stdout, /## Pending official links older than 28 days \(0\)/);
 });
