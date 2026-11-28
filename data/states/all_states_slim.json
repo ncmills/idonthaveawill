@@ -5,6 +5,7 @@
     "slug": "alabama",
     "witnessCount": 2,
     "notaryRequired": false,
+    "notaryAlternativeToWitnesses": false,
     "minimumAge": 18,
     "holographicRecognized": false
   },
@@ -14,6 +15,7 @@
     "slug": "alaska",
     "witnessCount": 2,
     "notaryRequired": false,
+    "notaryAlternativeToWitnesses": false,
     "minimumAge": 18,
     "holographicRecognized": true
   },
@@ -23,6 +25,7 @@
     "slug": "arizona",
     "witnessCount": 2,
     "notaryRequired": false,
+    "notaryAlternativeToWitnesses": false,
     "minimumAge": 18,
     "holographicRecognized": true
   },
@@ -32,6 +35,7 @@
     "slug": "arkansas",
     "witnessCount": 2,
     "notaryRequired": false,
+    "notaryAlternativeToWitnesses": false,
     "minimumAge": 18,
     "holographicRecognized": true
   },
@@ -41,6 +45,7 @@
     "slug": "california",
     "witnessCount": 2,
     "notaryRequired": false,
+    "notaryAlternativeToWitnesses": false,
     "minimumAge": 18,
     "holographicRecognized": true
   },
@@ -50,6 +55,7 @@
     "slug": "colorado",
     "witnessCount": 2,
     "notaryRequired": false,
+    "notaryAlternativeToWitnesses": true,
     "minimumAge": 18,
     "holographicRecognized": true
   },
@@ -59,6 +65,7 @@
     "slug": "connecticut",
     "witnessCount": 2,
     "notaryRequired": false,
+    "notaryAlternativeToWitnesses": false,
     "minimumAge": 18,
     "holographicRecognized": false
   },
@@ -68,6 +75,7 @@
     "slug": "delaware",
     "witnessCount": 2,
     "notaryRequired": false,
+    "notaryAlternativeToWitnesses": false,
     "minimumAge": 18,
     "holographicRecognized": false
   },
@@ -77,6 +85,7 @@
     "slug": "district-of-columbia",
     "witnessCount": 2,
     "notaryRequired": false,
+    "notaryAlternativeToWitnesses": false,
     "minimumAge": 18,
     "holographicRecognized": false
   },
@@ -86,6 +95,7 @@
     "slug": "florida",
     "witnessCount": 2,
     "notaryRequired": false,
+    "notaryAlternativeToWitnesses": false,
     "minimumAge": 18,
     "holographicRecognized": false
   },
@@ -95,6 +105,7 @@
     "slug": "georgia",
     "witnessCount": 2,
     "notaryRequired": false,
+    "notaryAlternativeToWitnesses": false,
     "minimumAge": 14,
     "holographicRecognized": false
   },
@@ -104,6 +115,7 @@
     "slug": "hawaii",
     "witnessCount": 2,
     "notaryRequired": false,
+    "notaryAlternativeToWitnesses": false,
     "minimumAge": 18,
     "holographicRecognized": true
   },
@@ -113,6 +125,7 @@
     "slug": "idaho",
     "witnessCount": 2,
     "notaryRequired": false,
+    "notaryAlternativeToWitnesses": false,
     "minimumAge": 18,
     "holographicRecognized": true
   },
@@ -122,6 +135,7 @@
     "slug": "illinois",
     "witnessCount": 2,
     "notaryRequired": false,
+    "notaryAlternativeToWitnesses": false,
     "minimumAge": 18,
     "holographicRecognized": false
   },
@@ -131,6 +145,7 @@
     "slug": "indiana",
     "witnessCount": 2,
     "notaryRequired": false,
+    "notaryAlternativeToWitnesses": false,
     "minimumAge": 18,
     "holographicRecognized": false
   },
@@ -140,6 +155,7 @@
     "slug": "iowa",
     "witnessCount": 2,
     "notaryRequired": false,
+    "notaryAlternativeToWitnesses": false,
     "minimumAge": 18,
     "holographicRecognized": false
   },
@@ -149,6 +165,7 @@
     "slug": "kansas",
     "witnessCount": 2,
     "notaryRequired": false,
+    "notaryAlternativeToWitnesses": false,
     "minimumAge": 18,
     "holographicRecognized": false
   },
@@ -158,6 +175,7 @@
     "slug": "kentucky",
     "witnessCount": 2,
     "notaryRequired": false,
+    "notaryAlternativeToWitnesses": false,
     "minimumAge": 18,
     "holographicRecognized": true
   },
@@ -167,6 +185,7 @@
     "slug": "louisiana",
     "witnessCount": 2,
     "notaryRequired": true,
+    "notaryAlternativeToWitnesses": false,
     "minimumAge": 16,
     "holographicRecognized": true
   },
@@ -176,6 +195,7 @@
     "slug": "maine",
     "witnessCount": 2,
     "notaryRequired": false,
+    "notaryAlternativeToWitnesses": false,
     "minimumAge": 18,
     "holographicRecognized": true
   },
@@ -185,6 +205,7 @@
     "slug": "maryland",
     "witnessCount": 2,
     "notaryRequired": false,
+    "notaryAlternativeToWitnesses": false,
     "minimumAge": 18,
     "holographicRecognized": true
   },
@@ -194,6 +215,7 @@
     "slug": "massachusetts",
     "witnessCount": 2,
     "notaryRequired": false,
+    "notaryAlternativeToWitnesses": false,
     "minimumAge": 18,
     "holographicRecognized": false
   },
@@ -203,6 +225,7 @@
     "slug": "michigan",
     "witnessCount": 2,
     "notaryRequired": false,
+    "notaryAlternativeToWitnesses": false,
     "minimumAge": 18,
     "holographicRecognized": true
   },
@@ -212,6 +235,7 @@
     "slug": "minnesota",
     "witnessCount": 2,
     "notaryRequired": false,
+    "notaryAlternativeToWitnesses": false,
     "minimumAge": 18,
     "holographicRecognized": false
   },
@@ -221,6 +245,7 @@
     "slug": "mississippi",
     "witnessCount": 2,
     "notaryRequired": false,
+    "notaryAlternativeToWitnesses": false,
     "minimumAge": 18,
     "holographicRecognized": true
   },
@@ -230,6 +255,7 @@
     "slug": "missouri",
     "witnessCount": 2,
     "notaryRequired": false,
+    "notaryAlternativeToWitnesses": false,
     "minimumAge": 18,
     "holographicRecognized": false
   },
@@ -239,6 +265,7 @@
     "slug": "montana",
     "witnessCount": 2,
     "notaryRequired": false,
+    "notaryAlternativeToWitnesses": false,
     "minimumAge": 18,
     "holographicRecognized": true
   },
@@ -248,6 +275,7 @@
     "slug": "nebraska",
     "witnessCount": 2,
     "notaryRequired": false,
+    "notaryAlternativeToWitnesses": false,
     "minimumAge": 18,
     "holographicRecognized": true
   },
@@ -257,6 +285,7 @@
     "slug": "nevada",
     "witnessCount": 2,
     "notaryRequired": false,
+    "notaryAlternativeToWitnesses": false,
     "minimumAge": 18,
     "holographicRecognized": true
   },
@@ -266,6 +295,7 @@
     "slug": "new-hampshire",
     "witnessCount": 2,
     "notaryRequired": false,
+    "notaryAlternativeToWitnesses": false,
     "minimumAge": 18,
     "holographicRecognized": false
   },
@@ -275,6 +305,7 @@
     "slug": "new-jersey",
     "witnessCount": 2,
     "notaryRequired": false,
+    "notaryAlternativeToWitnesses": false,
     "minimumAge": 18,
     "holographicRecognized": true
   },
@@ -284,6 +315,7 @@
     "slug": "new-mexico",
     "witnessCount": 2,
     "notaryRequired": false,
+    "notaryAlternativeToWitnesses": false,
     "minimumAge": 18,
     "holographicRecognized": false
   },
@@ -293,6 +325,7 @@
     "slug": "new-york",
     "witnessCount": 2,
     "notaryRequired": false,
+    "notaryAlternativeToWitnesses": false,
     "minimumAge": 18,
     "holographicRecognized": true
   },
@@ -302,6 +335,7 @@
     "slug": "north-carolina",
     "witnessCount": 2,
     "notaryRequired": false,
+    "notaryAlternativeToWitnesses": false,
     "minimumAge": 18,
     "holographicRecognized": true
   },
@@ -311,6 +345,7 @@
     "slug": "north-dakota",
     "witnessCount": 2,
     "notaryRequired": false,
+    "notaryAlternativeToWitnesses": false,
     "minimumAge": 18,
     "holographicRecognized": true
   },
@@ -320,6 +355,7 @@
     "slug": "ohio",
     "witnessCount": 2,
     "notaryRequired": false,
+    "notaryAlternativeToWitnesses": false,
     "minimumAge": 18,
     "holographicRecognized": false
   },
@@ -329,6 +365,7 @@
     "slug": "oklahoma",
     "witnessCount": 2,
     "notaryRequired": false,
+    "notaryAlternativeToWitnesses": false,
     "minimumAge": 18,
     "holographicRecognized": true
   },
@@ -338,6 +375,7 @@
     "slug": "oregon",
     "witnessCount": 2,
     "notaryRequired": false,
+    "notaryAlternativeToWitnesses": false,
     "minimumAge": 18,
     "holographicRecognized": false
   },
@@ -347,6 +385,7 @@
     "slug": "pennsylvania",
     "witnessCount": 0,
     "notaryRequired": false,
+    "notaryAlternativeToWitnesses": false,
     "minimumAge": 18,
     "holographicRecognized": true
   },
@@ -356,6 +395,7 @@
     "slug": "rhode-island",
     "witnessCount": 2,
     "notaryRequired": false,
+    "notaryAlternativeToWitnesses": false,
     "minimumAge": 18,
     "holographicRecognized": false
   },
@@ -365,6 +405,7 @@
     "slug": "south-carolina",
     "witnessCount": 2,
     "notaryRequired": false,
+    "notaryAlternativeToWitnesses": false,
     "minimumAge": 18,
     "holographicRecognized": false
   },
@@ -374,6 +415,7 @@
     "slug": "south-dakota",
     "witnessCount": 2,
     "notaryRequired": false,
+    "notaryAlternativeToWitnesses": false,
     "minimumAge": 18,
     "holographicRecognized": true
   },
@@ -383,6 +425,7 @@
     "slug": "tennessee",
     "witnessCount": 2,
     "notaryRequired": false,
+    "notaryAlternativeToWitnesses": false,
     "minimumAge": 18,
     "holographicRecognized": true
   },
@@ -392,6 +435,7 @@
     "slug": "texas",
     "witnessCount": 2,
     "notaryRequired": false,
+    "notaryAlternativeToWitnesses": false,
     "minimumAge": 18,
     "holographicRecognized": true
   },
@@ -401,6 +445,7 @@
     "slug": "utah",
     "witnessCount": 2,
     "notaryRequired": false,
+    "notaryAlternativeToWitnesses": false,
     "minimumAge": 18,
     "holographicRecognized": true
   },
@@ -410,6 +455,7 @@
     "slug": "vermont",
     "witnessCount": 2,
     "notaryRequired": false,
+    "notaryAlternativeToWitnesses": false,
     "minimumAge": 18,
     "holographicRecognized": false
   },
@@ -419,6 +465,7 @@
     "slug": "virginia",
     "witnessCount": 2,
     "notaryRequired": false,
+    "notaryAlternativeToWitnesses": false,
     "minimumAge": 18,
     "holographicRecognized": true
   },
@@ -428,6 +475,7 @@
     "slug": "washington",
     "witnessCount": 2,
     "notaryRequired": false,
+    "notaryAlternativeToWitnesses": false,
     "minimumAge": 18,
     "holographicRecognized": false
   },
@@ -437,6 +485,7 @@
     "slug": "west-virginia",
     "witnessCount": 2,
     "notaryRequired": false,
+    "notaryAlternativeToWitnesses": false,
     "minimumAge": 18,
     "holographicRecognized": true
   },
@@ -446,6 +495,7 @@
     "slug": "wisconsin",
     "witnessCount": 2,
     "notaryRequired": false,
+    "notaryAlternativeToWitnesses": false,
     "minimumAge": 18,
     "holographicRecognized": false
   },
@@ -455,6 +505,7 @@
     "slug": "wyoming",
     "witnessCount": 2,
     "notaryRequired": false,
+    "notaryAlternativeToWitnesses": false,
     "minimumAge": 18,
     "holographicRecognized": true
   }

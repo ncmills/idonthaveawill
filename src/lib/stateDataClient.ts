@@ -27,6 +27,8 @@ export interface StateSlim {
   slug: string;
   witnessCount: number;
   notaryRequired: boolean;
+  /** CO only: a notarized acknowledgment can replace the witnesses (CRS 15-11-502(1)(c)). */
+  notaryAlternativeToWitnesses: boolean;
   minimumAge: number;
   holographicRecognized: boolean;
 }
