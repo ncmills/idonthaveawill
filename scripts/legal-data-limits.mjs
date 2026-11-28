@@ -1,0 +1,33 @@
+/**
+ * legal-data-limits.mjs — the ONE place the legal-data age limits live.
+ *
+ * Ruling SWEEP-1420-SAT (2), status/rulings.md:460: "builds fail at 365 days for statute rows
+ * and 60 days for pending links, AND a scheduled re-research job refreshes every row before
+ * 180 days so the page as-of date stays recent".
+ *
+ * Read by scripts/check-stale-datasets.mjs, scripts/check-unsourced-facts.mjs (build guards)
+ * and scripts/list-research-due.mjs (the monthly re-research issue).
+ */
+
+// Build guards: older than this FAILS the build (365 ok, 366 fails).
+export const STATUTE_MAX_AGE_DAYS = 365; // a state row's last_researched
+export const PENDING_MAX_AGE_DAYS = 60; // a row's sourcePendingSince (citation with no official link)
+
+// Re-research job (monthly): older than this is listed as due in the GitHub issue. Thresholds as
+// briefed (150 / 45). A row at 150 days is listed on the next run, i.e. by day ~181 at worst;
+// the issue is a to-do list, the refresh itself is manual.
+export const STATUTE_TARGET_AGE_DAYS = 180; // ruling: refresh every row before this
+export const STATUTE_RESEARCH_DUE_DAYS = 150;
+export const PENDING_RESEARCH_DUE_DAYS = 45;
+
+/** Whole days from an ISO YYYY-MM-DD date to `now`; NaN if the date is invalid. */
+export function ageDays(isoDate, now) {
+  const t = typeof isoDate === "string" && /^\d{4}-\d{2}-\d{2}$/.test(isoDate) ? Date.parse(isoDate) : NaN;
+  if (Number.isNaN(t)) return NaN;
+  return Math.floor((now.getTime() - t) / 86400000);
+}
+
+/** NOW env (tests) or the real clock. */
+export function nowFromEnv() {
+  return process.env.NOW ? new Date(process.env.NOW) : new Date();
+}
