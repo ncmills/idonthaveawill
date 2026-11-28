@@ -2,7 +2,7 @@
  * IDHAW-WRONG-LAW-P0 (CONTROL ruling, 2026-11-28): states where a context-free review against the
  * official statute text found this page states the law wrongly (REVIEW-1325/idhaw56.md section 2).
  * A notice sits at the top of each listed state page until its correction lands. Corrected and
- * independently audited on 2026-11-28 (PR 61, now the general notice): MO HI MI MN NC NH TX VA DC SD KS SC AK NV OK CT IL FL MT NY. Additive only:
+ * independently audited on 2026-11-28 (PR 61, now the general notice): MO HI MI MN NC NH TX VA DC SD KS SC AK NV OK CT IL FL MT NY; PR 63: UT. Additive only:
  * nothing on the page is removed by this file. Remove a state from this list in the same PR that
  * lands its correction, never before.
  */
@@ -17,10 +17,6 @@ export const CORRECTION_NOTICES: Record<string, CorrectionNotice> = {
   PA: {
     topic: "who may make a will",
     sources: [{ label: "20 Pa.C.S. § 2501", url: "https://www.legis.state.pa.us/WU01/LI/LI/CT/HTM/20/00.025.001.000..HTM" }],
-  },
-  UT: {
-    topic: "who may make a will",
-    sources: [{ label: "Utah Code § 75-2-501", url: "https://le.utah.gov/xcode/Title75/Chapter2/C75-2-S501_2025050720250507.html" }],
   },
   ME: {
     topic: "which sections cover self-proved wills and revocation",
@@ -111,7 +107,7 @@ export const CORRECTION_NOTICES: Record<string, CorrectionNotice> = {
 };
 
 /**
- * Every other state: the review found errors in most states it checked (35 states confirmed by 2026-11-28; GA NJ LA OR NM WY MS not yet checked), so
+ * Every other state: the review found errors in most states it checked (43 states confirmed by 2026-11-28; WV and parts of GA MS AR not yet verified against the official text), so
  * until a state's full check and correction land, its pages carry this general notice. topic null
  * = general; the page's own statute citations link the official text.
  */
