@@ -65,7 +65,7 @@ export default function WillRequirementsHub() {
         name: "What states require a will to be notarized?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: `Louisiana is the only U.S. state that requires a notarial testament to be executed before a notary and two witnesses (La. C.C. art. 1577). Every other state lets you make a valid will with witnesses alone. However, ${statesWithSelfProving.length} states offer an optional self-proving affidavit — a separate notarized statement attached to the will — which speeds up probate by removing the need to call witnesses to testify.`,
+          text: `Louisiana's notarial testament must be executed before a notary and two witnesses (La. C.C. art. 1576); Louisiana also accepts a handwritten (olographic) will with no notary or witnesses (La. C.C. art. 1575). Every other state lets you make a valid will with witnesses alone. However, ${statesWithSelfProving.length} states offer an optional self-proving affidavit — a separate notarized statement attached to the will — which speeds up probate by removing the need to call witnesses to testify.`,
         },
       },
       {
@@ -122,8 +122,9 @@ export default function WillRequirementsHub() {
           Short answer
         </div>
         <p className="mt-2 text-[var(--color-ink)] leading-relaxed">
-          <strong>Louisiana</strong> is the only U.S. state that requires a will to be
-          notarized to be legally valid (La. C.C. art. 1577 — notarial testament).
+          <strong>Louisiana&apos;s notarial testament</strong> must be signed before a
+          notary and two witnesses (La. C.C. art. 1576); its handwritten
+          (olographic) will needs neither (La. C.C. art. 1575).
           Every other state lets you make a valid will with witnesses alone.
         </p>
         <p className="mt-3 text-sm text-[var(--color-ink-soft)] leading-relaxed">
@@ -302,8 +303,9 @@ export default function WillRequirementsHub() {
             What states require a will to be notarized?
           </h3>
           <p className="mt-2 text-[var(--color-ink-soft)] leading-relaxed">
-            Louisiana is the only U.S. state that requires a notarial testament
-            to be executed before a notary and two witnesses (La. C.C. art. 1577).
+            Louisiana&apos;s notarial testament must be executed before a notary
+            and two witnesses (La. C.C. art. 1576); its handwritten (olographic)
+            will needs neither (La. C.C. art. 1575).
             Every other state lets you make a valid will with witnesses alone.
             However, {statesWithSelfProving.length} states offer an optional{" "}
             <em>self-proving affidavit</em> — a separate notarized statement attached

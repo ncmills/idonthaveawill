@@ -107,7 +107,7 @@ export const CORRECTION_NOTICES: Record<string, CorrectionNotice> = {
 };
 
 /**
- * Every other state: the review found errors in most states it checked (35 states confirmed by 2026-11-28; GA NJ LA OR NM WY MS not yet checked), so
+ * Every other state: the review found errors in most states it checked (43 states confirmed by 2026-11-28; WV and parts of GA MS AR not yet verified against the official text), so
  * until a state's full check and correction land, its pages carry this general notice. topic null
  * = general; the page's own statute citations link the official text.
  */

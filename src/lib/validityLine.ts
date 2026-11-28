@@ -5,7 +5,7 @@ import type { StateSlim } from "./stateDataClient";
  *
  * Derived only from the state's data (data/states/all_states.json ->
  * all_states_slim.json), never hand-written per state:
- * - notarization.required (LA notarial testament, La. C.C. art. 1577):
+ * - notarization.required (LA notarial testament, La. C.C. art. 1576):
  *   "a notary and N witnesses".
  * - notarization.alternative_to_witnesses (CO, CRS 15-11-502(1)(c)):
  *   "N witnesses, or ... before a notary".
