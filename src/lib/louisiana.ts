@@ -193,19 +193,19 @@ export function generateLouisianaWill(
     content: "This testament shall be governed by and construed in accordance with the laws of the State of Louisiana. If any provision is held invalid, the remaining provisions shall remain in effect. All references to \"descendants\" or \"issue\" in this testament shall mean lineal descendants of all degrees, and the distribution to such descendants shall be per stirpes.",
   });
 
-  const testimonium = `Thus done and signed by the Testator, ${fullName}, at the end of this testament and at the bottom of each other separate page, in the presence of the undersigned Notary Public and witnesses, after the Testator declared and signified to the Notary Public and witnesses that this instrument is the Testator's testament, and after this testament was read aloud by the Testator (or by the Notary at the Testator's request), all in the City of ${answers.city}, Parish of ${answers.county}, State of Louisiana.`;
+  const testimonium = `Thus done and signed by the Testator, ${fullName}, in the presence of the undersigned Notary Public and witnesses, after the Testator declared to the Notary Public and witnesses that this instrument is the Testator's testament, all in the City of ${answers.city}, Parish of ${answers.county}, State of Louisiana.`;
 
   const signatureBlock = `
 
 ________________________________________
 ${fullName}, Testator
 
-(Testator must also initial each additional page: ______)`;
+(Testator should also initial each additional page: ______)`;
 
   const witnessBlock = `
 WITNESSES
 
-The foregoing testament was declared by the Testator, in our presence, to be the Testator's testament. The Testator signed at the end and on each other separate page in our presence and in the presence of the Notary. We have signed our names below in the presence of the Testator and the Notary.
+The foregoing testament was declared by the Testator, in our presence, to be the Testator's testament. The Testator signed this testament in our presence and in the presence of the Notary. We have signed our names below in the presence of the Testator and the Notary.
 
 ________________________________________    ________________________________________
 Witness 1 Signature                          Printed Name

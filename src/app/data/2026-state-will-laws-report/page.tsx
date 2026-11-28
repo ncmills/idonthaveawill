@@ -136,9 +136,11 @@ export default function StateWillLawsReportPage() {
         </h2>
         <ul className="space-y-3 text-[16px] leading-[1.65] text-[var(--color-ink)] max-w-2xl">
           <li>
-            <strong>Only Louisiana</strong> requires a will to be notarized to
-            be legally valid (La. C.C. art. 1577 — notarial testament). Every
-            other state accepts wills with witnesses alone.
+            <strong>Louisiana&apos;s notarial testament</strong> must be signed
+            before a notary and two witnesses (La. C.C. art. 1576). Louisiana
+            also accepts a handwritten (olographic) will, entirely written,
+            dated and signed by the testator, with no notary or witnesses
+            (La. C.C. art. 1575).
           </li>
           <li>
             <strong>{witness2.length} states require 2 witnesses</strong>,
@@ -245,7 +247,7 @@ export default function StateWillLawsReportPage() {
             entry comes from the underlying state probate statute — not from
             secondary sources or aggregator sites. Individual state pages link
             to the citation (e.g.,{" "}
-            <em>La. C.C. art. 1577</em>, <em>EPTL § 3-2.2</em>).
+            <em>La. C.C. art. 1576</em>, <em>EPTL § 3-2.2</em>).
           </p>
           <p>
             <strong className="text-[var(--color-ink)]">What we coded.</strong>{" "}

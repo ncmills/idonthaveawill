@@ -100,8 +100,8 @@
     "revocation": {
       "methods": [
         "Executing a subsequent will that revokes the previous will expressly or by inconsistency",
-        "Performing a revocatory act on the will (burning, tearing, canceling, obliterating, deleting, or destroying)",
-        "Another individual may perform the revocatory act in the testator's conscious physical or electronic presence and by the testator's direction"
+        "Performing a revocatory act on the will (burning, tearing, canceling, obliterating, or destroying) with intent to revoke",
+        "Another individual may perform the revocatory act in the testator's conscious presence and by the testator's direction"
       ],
       "notes": "AS 13.12.507. Revocation of a will in its entirety revokes all codicils to that will"
     },
@@ -280,7 +280,7 @@
         "Physical destruction (burning, tearing, canceling, obliterating, or destroying) with the intent and for the purpose of revoking, by the testator or by another person in the testator's presence and by the testator's direction",
         "If, after making a will, the testator is divorced or the marriage of the testator is annulled, all provisions in the will in favor of the testator's spouse so divorced are revoked"
       ],
-      "notes": "Ark. Code \u00a7 28-25-109. Divorce or annulment revokes provisions for the divorced spouse only when it occurs after the will is made (\u00a7 28-25-109(b)). No other change in circumstances, condition, or marital status revokes a will (subject to \u00a7 28-39-401 on pretermitted heirs). Partial revocation does not require reattestation of the remainder (\u00a7 28-25-109(c))."
+      "notes": "Ark. Code \u00a7 28-25-109. Divorce or annulment revokes provisions for the divorced spouse only when it occurs after the will is made (\u00a7 28-25-109(b)). No other change in circumstances, condition, or marital status revokes a will. Partial revocation does not require reattestation of the remainder (\u00a7 28-25-109(c))."
     },
     "special_provisions": "Arkansas is a separate property/common law state. Surviving spouse has dower and curtesy rights: life estate in one-third of real property. Arkansas also provides a statutory allowance and homestead rights to the surviving spouse",
     "statute_citations": [
@@ -435,7 +435,7 @@
       "count": 2,
       "qualifications": "Must be competent witnesses; generally any person who is of sound mind",
       "presence_rules": "Witnesses must sign in the presence of the testator",
-      "interested_witness_rules": "An interested witness does not invalidate the will, but the interested witness's bequest may be reduced to the intestate share unless there are two other disinterested witnesses"
+      "interested_witness_rules": "An interested witness does not invalidate the will, but a gift to a witness (or the witness's husband or wife) is void unless the will is legally attested without that witness's signature or the witness is an heir of the testator (Conn. Gen. Stat. \u00a7 45a-258)"
     },
     "notarization": {
       "required": false,
@@ -465,13 +465,14 @@
       ],
       "notes": "Conn. Gen. Stat. \u00a7\u00a7 45a-257 and 45a-257c. Section 45a-257 also cross-references \u00a7\u00a7 45a-257a through 45a-257d as governing additional circumstances (omitted spouse, omitted children, divorce revocation). Revocation by dissolution under \u00a7 45a-257c is revival-capable: provisions revoked solely by \u00a7 45a-257c are revived if the testator remarries the former spouse."
     },
-    "special_provisions": "Connecticut is a separate property state. Surviving spouse has a statutory right to elect against the will, receiving a life estate in one-third of the decedent's real and personal property. Connecticut has no forced heirship for children",
+    "special_provisions": "Connecticut is a separate property state. Surviving spouse has a statutory right to elect against the will, receiving a life estate in one-third in value of the property passing under the will, real and personal, after payment of debts and charges (Conn. Gen. Stat. \u00a7 45a-436). Connecticut has no forced heirship for children",
     "statute_citations": [
       "Conn. Gen. Stat. \u00a7 45a-250 (Who may make a will)",
       "Conn. Gen. Stat. \u00a7 45a-251 (Execution of wills)",
       "Conn. Gen. Stat. \u00a7 45a-257 (Revocation of wills)",
       "Conn. Gen. Stat. \u00a7 45a-285 (Self-proved wills)",
-      "Conn. Gen. Stat. \u00a7 45a-436 (Elective share)"
+      "Conn. Gen. Stat. \u00a7 45a-436 (Statutory share)",
+      "Conn. Gen. Stat. \u00a7 45a-258 (Interested witnesses)"
     ],
     "last_researched": "2026-03-24",
     "sourcePendingSince": "2026-11-27",
@@ -596,7 +597,7 @@
       ],
       "notes": "DC Code 18-109(a). A will or codicil, or a part of it, can be revoked only by (1) a later will, codicil, or other writing declaring the revocation, executed as provided by 18-103 or 18-107; (2) a physical act (burning, tearing, cancelling, or obliterating) with intent to revoke, by the testator or by another person in the testator's presence and by the testator's express direction and consent; or by implication of law. Partial revocation is permitted. Revival (18-109(b)): a revoked will or codicil can be revived only by re-execution or by a codicil executed as a will must be, and only to the extent an intention to revive is shown."
     },
-    "special_provisions": "DC is a separate property jurisdiction. Provides an elective share for the surviving spouse. DC has a unique revocation statute that appears to require a written revocation instrument rather than permitting revocation by physical destruction alone. DC's interested witness rule is strict: devises to attesting witnesses are void under DC Code 18-105. DC adopted the Uniform Electronic Wills Amendment Act of 2022 (D.C. Law 24-296). Nuncupative wills permitted only for military personnel and mariners, with a 10-day writing requirement",
+    "special_provisions": "DC is a separate property jurisdiction. Provides an elective share for the surviving spouse. A will or codicil can be revoked by a later will, codicil or other writing declaring the revocation, executed as a will must be, or by burning, tearing, cancelling or obliterating it with intent to revoke, by the testator or by another person in the testator's presence and by the testator's express direction and consent (DC Code 18-109(a)). A gift in a will to an attesting witness is void as to that witness, except that a witness who would inherit if the will failed keeps the gift up to their intestate share (DC Code 18-104(a), (b)). DC adopted the Uniform Electronic Wills Amendment Act of 2022 (D.C. Law 24-296). Nuncupative (oral) wills are valid only for a person in actual military or naval service or a mariner at sea, only for personal property, only during the last illness, proved by at least 2 witnesses, and the substance must be put in writing within 10 days (DC Code 18-107)",
     "statute_citations": [
       "DC Code 18-102 (Who may make a will)",
       "DC Code 18-103 (Execution of written will; attestation)",
@@ -662,7 +663,7 @@
     },
     "electronic_wills": {
       "recognized": true,
-      "notes": "Florida adopted the Electronic Wills Act effective January 1, 2020 (Fla. Stat. \u00a7 732.521-732.528). Electronic wills must be in an electronic record, electronically signed by the testator, and witnessed by two persons who may be present by audio-video communication if a supervised by a notary"
+      "notes": "Florida adopted electronic wills in ch. 2019-71, Laws of Fla., effective January 1, 2020, except that the execution rules (Fla. Stat. \u00a7 732.522) took effect July 1, 2020 (Fla. Stat. \u00a7\u00a7 732.521-732.526). An electronic will is executed with an electronic signature. Witnesses may be present by audio-video communication only as part of an online notarization session supervised by an online notary public (Fla. Stat. \u00a7\u00a7 732.522(2), 117.285); if fewer than two witnesses are physically present, a vulnerable adult cannot use remote witnesses (Fla. Stat. \u00a7 117.285(5))"
     },
     "holographic_wills": {
       "recognized": false,
@@ -675,10 +676,10 @@
     "revocation": {
       "methods": [
         "Executing a subsequent will or codicil",
-        "Physical act of burning, tearing, canceling, defacing, obliterating, or destroying the will by the testator or by another at the testator's direction and in the testator's presence",
+        "Physical act of burning, tearing, canceling, defacing, obliterating, or destroying the will by the testator or by another at the testator's direction and in the testator's presence, with the intent to revoke (does not apply to electronic wills)",
         "A writing executed with will formalities"
       ],
-      "notes": "Fla. Stat. \u00a7 732.505"
+      "notes": "Fla. Stat. \u00a7 732.505 (revocation by writing); Fla. Stat. \u00a7 732.506 (revocation by act)"
     },
     "special_provisions": "Florida is a separate property/common law state. Surviving spouse has an elective share of 30% of the elective estate (Fla. Stat. \u00a7 732.2065). Florida has strong homestead protections: the homestead cannot be devised away from a surviving spouse or minor children. Florida has no state income tax or estate tax",
     "statute_citations": [
@@ -687,8 +688,9 @@
       "Fla. Stat. \u00a7 732.503 (Self-proved wills)",
       "Fla. Stat. \u00a7 732.504 (Interested witnesses)",
       "Fla. Stat. \u00a7 732.505 (Revocation)",
-      "Fla. Stat. \u00a7 732.521-528 (Electronic Wills Act)",
-      "Fla. Stat. \u00a7 732.2065 (Elective share)"
+      "Fla. Stat. \u00a7\u00a7 732.521-732.526 (Electronic Wills Act)",
+      "Fla. Stat. \u00a7 732.2065 (Elective share)",
+      "Fla. Stat. \u00a7 732.506 (Revocation by act)"
     ],
     "last_researched": "2026-03-24",
     "statute_sources": [
@@ -748,16 +750,16 @@
       "requirements": "Testator and witnesses sign a sworn affidavit before a notary public (O.C.G.A. \u00a7 53-4-24)"
     },
     "electronic_wills": {
-      "recognized": true,
-      "notes": "Georgia enacted electronic will provisions effective July 1, 2022. Electronic wills must be created, signed, and witnessed electronically and stored by a qualified custodian"
+      "recognized": false,
+      "notes": "Georgia's wills chapter (O.C.G.A. Title 53, Chapter 4) has no electronic wills provisions. A will must be in writing, signed, and witnessed (O.C.G.A. \u00a7 53-4-20)"
     },
     "holographic_wills": {
       "recognized": false,
       "notes": "Holographic wills are not recognized in Georgia"
     },
     "nuncupative_wills": {
-      "recognized": true,
-      "notes": "Recognized in limited circumstances: must be made during last illness, in the testator's dwelling or where they resided for 10+ days (except sudden illness), before two competent witnesses, and limited to $100 unless reduced to writing within 30 days (O.C.G.A. \u00a7 53-4-27)"
+      "recognized": false,
+      "notes": "Georgia's wills chapter (O.C.G.A. Title 53, Chapter 4) has no provision for oral (nuncupative) wills. A will must be in writing (O.C.G.A. \u00a7 53-4-20)"
     },
     "revocation": {
       "methods": [
@@ -773,7 +775,6 @@
       "O.C.G.A. \u00a7 53-4-20 (Execution of wills)",
       "O.C.G.A. \u00a7 53-4-23 (Interested witnesses)",
       "O.C.G.A. \u00a7 53-4-24 (Self-proved wills)",
-      "O.C.G.A. \u00a7 53-4-27 (Nuncupative wills)",
       "O.C.G.A. \u00a7 53-4-40 (Revocation)",
       "O.C.G.A. \u00a7 53-3-1 (Year's support)"
     ],
@@ -785,7 +786,7 @@
     "abbreviation": "HI",
     "minimum_age": {
       "standard": 18,
-      "exceptions": "Emancipated minors may make a will under the UPC framework"
+      "exceptions": "HRS 560:2-501 sets the age at eighteen with no minor exception; separately, HRS 577-25 treats a minor emancipated by a valid marriage or a family-court declaration as having the rights and responsibilities of an adult, which may include making a will (not stated expressly in either statute)"
     },
     "testamentary_capacity": "The testator must be of sound mind: understand the nature and extent of their property, know the natural beneficiaries of their estate, and comprehend the testamentary act",
     "writing_requirement": "Must be in writing on paper. Can be typed, printed, or handwritten",
@@ -865,7 +866,7 @@
     },
     "witness_requirements": {
       "count": 2,
-      "qualifications": "Generally competent persons. Interested witnesses do not invalidate the will",
+      "qualifications": "Any person 18 or older who is generally competent to be a witness (Idaho Code 15-2-505(a)). Interested witnesses do not invalidate the will",
       "presence_rules": "Each witness must witness either the signing or the testator's acknowledgment of the signature or the will",
       "interested_witness_rules": "The will is not invalidated by the signature of an interested witness under Idaho's UPC framework"
     },
@@ -879,7 +880,7 @@
     },
     "electronic_wills": {
       "recognized": true,
-      "notes": "Idaho adopted the Uniform Electronic Wills Act (Idaho Code 15-2-1101 through 15-2-1112). Electronic wills must be readable as text, electronically signed by the testator, and witnessed by at least two persons"
+      "notes": "Idaho adopted the Uniform Electronic Wills Act (Idaho Code 15-2-1101 through 15-2-1111). An electronic will must be a tamper-evident electronic record readable as text at signing, signed by the testator (or by another individual in the testator's name, in the testator's physical presence and at the testator's direction), and signed in the testator's physical or electronic presence by at least two witnesses, each a resident of a state at the time of signing (Idaho Code 15-2-1105)"
     },
     "holographic_wills": {
       "recognized": true,
@@ -898,14 +899,14 @@
       ],
       "notes": "Idaho Code 15-2-507"
     },
-    "special_provisions": "Idaho is a community property state. Each spouse owns an undivided one-half interest in community property. A testator may dispose of their half of community property and all separate property. No elective share statute because community property law protects the surviving spouse. Idaho has homestead allowance and exempt property provisions under the UPC",
+    "special_provisions": "Idaho is a community property state. Each spouse owns an undivided one-half interest in community property. A testator may dispose of their half of community property and all separate property. Idaho has no general elective share because community property law protects the surviving spouse. For quasi-community property, the surviving spouse may elect up to one-half of the augmented quasi-community property estate (Idaho Code 15-2-203). Idaho has homestead allowance and exempt property provisions under the UPC",
     "statute_citations": [
       "Idaho Code 15-2-501 (Who may make a will)",
       "Idaho Code 15-2-502 (Execution; witnessed wills)",
       "Idaho Code 15-2-503 (Holographic will)",
       "Idaho Code 15-2-504 (Self-proved will)",
       "Idaho Code 15-2-507 (Revocation by writing or by act)",
-      "Idaho Code 15-2-1101 to 15-2-1112 (Uniform Electronic Wills Act)"
+      "Idaho Code 15-2-1101 to 15-2-1111 (Uniform Electronic Wills Act)"
     ],
     "last_researched": "2026-03-24",
     "sourcePendingSince": "2026-11-27",
@@ -950,7 +951,7 @@
       "count": 2,
       "qualifications": "Must be credible witnesses",
       "presence_rules": "The testator must sign or acknowledge the will in the presence of two or more credible witnesses, who shall attest the will in the testator's presence (755 ILCS 5/4-3)",
-      "interested_witness_rules": "An interested witness does not invalidate the will. Illinois abolished the interested witness penalty"
+      "interested_witness_rules": "An interested witness does not invalidate the will, but a gift to a witness (or the witness's spouse) is void unless the will is otherwise attested by enough witnesses without that person; the witness still keeps the gift up to the value of the share they would inherit if the will were not established (755 ILCS 5/4-6)"
     },
     "notarization": {
       "required": false,
@@ -958,11 +959,11 @@
     },
     "self_proving_affidavit": {
       "available": true,
-      "requirements": "Testator and witnesses sign a sworn affidavit before a notary public (755 ILCS 5/6-4)"
+      "requirements": "The witnesses' statements needed to prove the will may be made by an attestation clause signed by each witness and forming part of or attached to the will, or by an affidavit signed by each witness at or after attestation and forming part of or attached to the will (755 ILCS 5/6-4)"
     },
     "electronic_wills": {
       "recognized": true,
-      "notes": "Illinois enacted the Electronic Wills Act effective January 1, 2022 (755 ILCS 6/). Electronic wills must be in an electronic record, electronically signed by the testator, and witnessed by two persons. Remote witnessing is permitted via audio-video communication"
+      "notes": "Illinois enacted the Electronic Wills, Electronic Estate Planning Documents, and Remote Witnesses Act, effective July 26, 2021 (755 ILCS 6/). Electronic wills must be in an electronic record, electronically signed by the testator, and witnessed by two persons. Remote witnessing is permitted via audio-video communication"
     },
     "holographic_wills": {
       "recognized": false,
@@ -977,7 +978,7 @@
         "Executing a subsequent will or codicil",
         "Physical destruction (burning, tearing, canceling, obliterating) by the testator or at the testator's direction and in the testator's presence"
       ],
-      "notes": "755 ILCS 5/4-7"
+      "notes": "755 ILCS 5/4-7. Divorce or annulment revokes every gift, power of appointment and fiduciary nomination to the former spouse in a will made before the judgment; the will then takes effect as if the former spouse had died before the testator. No other change in circumstances or marital status revokes a will"
     },
     "special_provisions": "Illinois is a separate property/common law state. Surviving spouse has an elective share of one-third of the estate if surviving descendants, or one-half if no surviving descendants (755 ILCS 5/2-8). Illinois has a state estate tax with a $4 million exemption",
     "statute_citations": [
@@ -985,8 +986,9 @@
       "755 ILCS 5/4-3 (Execution of wills)",
       "755 ILCS 5/4-7 (Revocation)",
       "755 ILCS 5/6-4 (Self-proved wills)",
-      "755 ILCS 6/ (Electronic Wills Act)",
-      "755 ILCS 5/2-8 (Elective share)"
+      "755 ILCS 6/ (Electronic Wills, Electronic Estate Planning Documents, and Remote Witnesses Act)",
+      "755 ILCS 5/2-8 (Elective share)",
+      "755 ILCS 5/4-6 (Interested witnesses)"
     ],
     "last_researched": "2026-03-24",
     "sourcePendingSince": "2026-11-27",
@@ -1006,7 +1008,7 @@
     "abbreviation": "IN",
     "minimum_age": {
       "standard": 18,
-      "exceptions": "No statutory exceptions for minors"
+      "exceptions": "A person under 18 who is a member of the armed forces, or of the merchant marine of the United States or its allies, may make a will (IC 29-1-5-1)"
     },
     "testamentary_capacity": "The testator must be of sound mind (IC 29-1-5-1)",
     "writing_requirement": "Must be in writing. Can be typed, printed, or handwritten",
@@ -1019,7 +1021,7 @@
       "count": 2,
       "qualifications": "Must be competent witnesses",
       "presence_rules": "The testator must sign or acknowledge the will in the presence of two witnesses who must sign in the testator's presence (IC 29-1-5-3)",
-      "interested_witness_rules": "An interested witness does not invalidate the will (IC 29-1-5-3)"
+      "interested_witness_rules": "An interested witness does not invalidate the will. If the will cannot be proved without the interested witness's testimony or signature, the will is void only as to that witness's gift (IC 29-1-5-2)"
     },
     "notarization": {
       "required": false,
@@ -1027,7 +1029,7 @@
     },
     "self_proving_affidavit": {
       "available": true,
-      "requirements": "Testator and witnesses sign a sworn affidavit before a notary public (IC 29-1-5-3.1)"
+      "requirements": "Testator and witnesses sign a self-proving clause; the signatures may be made under the penalties for perjury (IC 29-1-5-3.1)"
     },
     "electronic_wills": {
       "recognized": true,
@@ -1066,7 +1068,7 @@
     "abbreviation": "IA",
     "minimum_age": {
       "standard": 18,
-      "exceptions": "Married minors may make a will (Iowa Code \u00a7 633.264)"
+      "exceptions": "Married minors may make a will, because all minors attain their majority by marriage (Iowa Code \u00a7\u00a7 599.1, 633.264)"
     },
     "testamentary_capacity": "The testator must be of full age and sound mind (Iowa Code \u00a7 633.264)",
     "writing_requirement": "Must be in writing. Can be typed, printed, or handwritten",
@@ -1077,9 +1079,9 @@
     },
     "witness_requirements": {
       "count": 2,
-      "qualifications": "Must be competent witnesses",
+      "qualifications": "Must be competent witnesses, at least 16 years old (Iowa Code \u00a7 633.280)",
       "presence_rules": "The will must be signed by the testator or by some person in the testator's presence and by the testator's express direction, and attested by two competent witnesses (Iowa Code \u00a7 633.279)",
-      "interested_witness_rules": "An interested witness does not invalidate the will"
+      "interested_witness_rules": "An interested witness does not invalidate the will, but unless two other competent, disinterested witnesses also sign, the interested witness forfeits any gift that exceeds what they would have received if there were no will (Iowa Code \u00a7 633.281)"
     },
     "notarization": {
       "required": false,
@@ -1104,16 +1106,19 @@
     "revocation": {
       "methods": [
         "Executing a subsequent will or codicil",
-        "Physical destruction (burning, tearing, canceling, obliterating) by the testator or at the testator's direction"
+        "Canceling or destroying the will, by the testator or at the testator's direction, with the intention of revoking it; a revocation by cancellation must be witnessed in the same manner as making a new will"
       ],
       "notes": "Iowa Code \u00a7 633.284"
     },
-    "special_provisions": "Iowa is a separate property/common law state. Surviving spouse has an elective share of one-third of all property that passed to others at the decedent's death (Iowa Code \u00a7 633.238). Iowa has a state inheritance tax (rates vary by relationship)",
+    "special_provisions": "Iowa is a separate property/common law state. Surviving spouse has an elective share made up of one-third in value of the real property the decedent held at any time during the marriage (unless sold on execution or judicial sale, or relinquished by the spouse in writing), the decedent's exempt personal property as head of a family, one-third of the personal property not needed for debts and charges, and one-third of property in a trust the decedent created and could still revoke at death (or gave up that power within one year before death), not needed for debts and charges (Iowa Code \u00a7 633.238). Iowa's inheritance tax does not apply to estates of people who die on or after January 1, 2025 (Iowa Code \u00a7 450.98)",
     "statute_citations": [
       "Iowa Code \u00a7 633.264 (Who may make a will)",
       "Iowa Code \u00a7 633.279 (Execution of wills; self-proving)",
       "Iowa Code \u00a7 633.284 (Revocation)",
-      "Iowa Code \u00a7 633.238 (Elective share)"
+      "Iowa Code \u00a7 633.238 (Elective share)",
+      "Iowa Code \u00a7 633.281 (Interested witnesses)",
+      "Iowa Code \u00a7 633.280 (Who may witness)",
+      "Iowa Code \u00a7 599.1 (Period of minority)"
     ],
     "last_researched": "2026-03-24",
     "sourcePendingSince": "2026-11-27"
@@ -1156,7 +1161,7 @@
     },
     "nuncupative_wills": {
       "recognized": true,
-      "notes": "Recognized in limited circumstances: must be made during last sickness or in imminent peril of death, before two disinterested witnesses. For personal property only. Must be reduced to writing within 30 days and proved within 6 months (K.S.A. \u00a7 59-608)"
+      "notes": "Recognized in limited circumstances: must be made during last sickness, with the testator calling on someone present to bear witness. For personal property only. Must be reduced to writing and signed by two competent, disinterested witnesses within 30 days, and an application to probate it must be made within 6 months after death (K.S.A. \u00a7 59-608, \u00a7 59-619)"
     },
     "revocation": {
       "methods": [
@@ -1165,13 +1170,14 @@
       ],
       "notes": "K.S.A. \u00a7 59-611"
     },
-    "special_provisions": "Kansas is a separate property/common law state. Surviving spouse has an elective share: may elect to take one-half of the augmented estate (K.S.A. \u00a7 59-6a202). Kansas has no state estate or inheritance tax",
+    "special_provisions": "Kansas is a separate property/common law state. Surviving spouse has an elective share of a percentage of the augmented estate that depends on the length of the marriage, from 3% after one year up to one-half after 15 years or more (K.S.A. \u00a7 59-6a202). Kansas has no state estate or inheritance tax",
     "statute_citations": [
       "K.S.A. \u00a7 59-601 (Who may make a will)",
       "K.S.A. \u00a7 59-606 (Execution of wills; self-proving)",
       "K.S.A. \u00a7 59-608 (Nuncupative wills)",
       "K.S.A. \u00a7 59-611 (Revocation)",
-      "K.S.A. \u00a7 59-6a202 (Elective share)"
+      "K.S.A. \u00a7 59-6a202 (Elective share)",
+      "K.S.A. \u00a7 59-619 (Oral wills; time for probate)"
     ],
     "last_researched": "2026-03-24",
     "sourcePendingSince": "2026-11-27"
@@ -1183,7 +1189,7 @@
       "standard": 18,
       "exceptions": "No statutory exceptions for minors"
     },
-    "testamentary_capacity": "The testator must be of sound mind and over 18 years old (KRS 394.020)",
+    "testamentary_capacity": "The testator must be of sound mind and 18 years of age or older (KRS 394.020)",
     "writing_requirement": "Must be in writing. Can be typed, printed, or handwritten",
     "signature_requirement": {
       "testator_must_sign": true,
@@ -1193,8 +1199,8 @@
     "witness_requirements": {
       "count": 2,
       "qualifications": "Must be credible witnesses",
-      "presence_rules": "The testator must sign or acknowledge the will in the presence of two credible witnesses who must subscribe in the testator's presence (KRS 394.040)",
-      "interested_witness_rules": "A devise or bequest to a subscribing witness is void unless there are two other disinterested subscribing witnesses (KRS 394.210)"
+      "presence_rules": "Unless the will is wholly written by the testator, the testator must sign or acknowledge the will in the presence of at least two credible witnesses, who must subscribe in the testator's presence and in the presence of each other (KRS 394.040)",
+      "interested_witness_rules": "If a witness (or the witness's spouse) is given something in the will and the will cannot otherwise be proved, the witness is still a competent witness but the gift is void, unless the witness would inherit if the will were not established, in which case the witness keeps the gift up to the value of that inherited share (KRS 394.210)"
     },
     "notarization": {
       "required": false,
@@ -1205,8 +1211,8 @@
       "requirements": "Testator and witnesses sign a sworn affidavit before a notary public (KRS 394.225)"
     },
     "electronic_wills": {
-      "recognized": false,
-      "notes": "Kentucky does not currently have an electronic wills statute"
+      "recognized": true,
+      "notes": "Since July 15, 2026, Kentucky recognizes electronic wills (KRS 394.702). An electronic will must be readable as text at signing, signed by the testator (or by another person in the testator's name, in the testator's physical presence and at the testator's direction), and signed by at least two witnesses in the testator's physical or electronic presence, each a Kentucky resident physically located in Kentucky at the time of signing (KRS 394.706)"
     },
     "holographic_wills": {
       "recognized": true,
@@ -1230,7 +1236,9 @@
       "KRS 394.080 (Revocation)",
       "KRS 394.210 (Interested witnesses)",
       "KRS 394.225 (Self-proved wills)",
-      "KRS 392.020 (Renunciation by surviving spouse)"
+      "KRS 392.020 (Renunciation by surviving spouse)",
+      "KRS 394.706 (Electronic wills)",
+      "KRS 394.702 (Electronic wills)"
     ],
     "last_researched": "2026-03-24",
     "sourcePendingSince": "2026-11-27"
@@ -1242,26 +1250,26 @@
       "standard": 16,
       "exceptions": "Persons 16 or older may make a will (La. C.C. art. 1476)"
     },
-    "testamentary_capacity": "The testator must have the mental capacity to understand the nature of the testamentary act, the nature and extent of their property, and the relationship to the persons who are the natural objects of their bounty. Must not be interdicted (La. C.C. art. 1477)",
-    "writing_requirement": "Must be in writing. Louisiana recognizes two forms: notarial testament and olographic (holographic) testament. Mystic testaments were abolished in 2025",
+    "testamentary_capacity": "The testator must be able to comprehend generally the nature and consequences of the disposition being made (La. C.C. art. 1477)",
+    "writing_requirement": "Must be in writing. Louisiana recognizes two forms: notarial testament and olographic (holographic) testament (La. C.C. art. 1574). Mystic testaments are not a recognized form since the 1997 revision, effective July 1, 1999",
     "signature_requirement": {
       "testator_must_sign": true,
-      "proxy_signing_allowed": false,
-      "proxy_signing_rules": "For notarial testament: testator must sign at the end and on each separate page. If unable to sign, testator must make a mark and declare inability to sign. For olographic testament: testator must sign at the end (La. C.C. art. 1577, 1579)"
+      "proxy_signing_allowed": true,
+      "proxy_signing_rules": "For both notarial and olographic testaments, the testator's signature may appear anywhere in the testament if it identifies the testator and shows intent to adopt the document as the testament. For notarial testament: a testator unable to sign may affix a mark or direct another person to sign on the testator's behalf in the testator's presence (La. C.C. arts. 1575, 1576)"
     },
     "witness_requirements": {
       "count": 2,
       "qualifications": "Must be competent and at least 16 years old. For notarial testament, a notary is also required in addition to witnesses",
-      "presence_rules": "For notarial testament: testator must sign in the presence of a notary and two witnesses. The testator must declare or signify that the instrument is their will. Witnesses and notary must sign at the end (La. C.C. art. 1577). For olographic testament: no witnesses required",
-      "interested_witness_rules": "Interested witnesses do not invalidate the will but may be examined more closely"
+      "presence_rules": "For notarial testament: the testament must be in writing, dated, and executed before a notary public in the presence of two witnesses, and signed by the testator, each witness, and the notary (La. C.C. art. 1576). For olographic testament: no witnesses required",
+      "interested_witness_rules": "A witness or notary who is a legatee does not invalidate the testament, but the legacy to that witness or notary is invalid; a witness who would be an intestate heir may take the lesser of the intestate share or the legacy (La. C.C. art. 1582)"
     },
     "notarization": {
       "required": true,
-      "notes": "Required for notarial testament \u2014 must be executed before a notary and two witnesses. Not required for olographic testament (La. C.C. art. 1577)"
+      "notes": "Required for notarial testament \u2014 must be executed before a notary public in the presence of two witnesses. Not required for olographic testament (La. C.C. art. 1576)"
     },
     "self_proving_affidavit": {
       "available": true,
-      "requirements": "A notarial testament is self-proving by its nature \u2014 the notary's attestation serves this function. No separate affidavit needed (La. C.C. art. 1577)"
+      "requirements": "A notarial testament is executed before a notary public in the presence of two witnesses and signed by the testator, each witness, and the notary (La. C.C. art. 1576)"
     },
     "electronic_wills": {
       "recognized": false,
@@ -1288,7 +1296,7 @@
       "La. C.C. art. 1477 (Sound mind)",
       "La. C.C. art. 1493 (Forced heirship)",
       "La. C.C. art. 1575 (Olographic testament)",
-      "La. C.C. art. 1577 (Notarial testament)",
+      "La. C.C. art. 1576 (Notarial testament)",
       "La. C.C. art. 1607 (Revocation)"
     ],
     "last_researched": "2026-03-24",
@@ -1330,7 +1338,7 @@
     },
     "self_proving_affidavit": {
       "available": true,
-      "requirements": "Testator and witnesses sign an affidavit before an officer authorized to administer oaths (18-C MRS \u00a7 2-504)"
+      "requirements": "Testator and witnesses sign an affidavit before an officer authorized to administer oaths (18-C MRS \u00a7 2-503)"
     },
     "electronic_wills": {
       "recognized": false,
@@ -1349,14 +1357,14 @@
         "Executing a subsequent will that revokes the previous will expressly or by inconsistency",
         "Performing a revocatory act on the will (burning, tearing, canceling, obliterating, or destroying) by the testator or by another in the testator's conscious presence and at their direction"
       ],
-      "notes": "18-C MRS \u00a7 2-507"
+      "notes": "18-C MRS \u00a7 2-506"
     },
     "special_provisions": "Maine is a separate property/common law state. Surviving spouse has an elective share right under 18-C MRS \u00a7 2-202. Maine adopted the Uniform Probate Code",
     "statute_citations": [
       "18-C MRS \u00a7 2-501 (Who may make a will)",
       "18-C MRS \u00a7 2-502 (Execution; witnessed or holographic wills)",
-      "18-C MRS \u00a7 2-504 (Self-proved will)",
-      "18-C MRS \u00a7 2-507 (Revocation by writing or by act)",
+      "18-C MRS \u00a7 2-503 (Self-proved will)",
+      "18-C MRS \u00a7 2-506 (Revocation by writing or by act)",
       "18-C MRS \u00a7 2-202 (Elective share)"
     ],
     "last_researched": "2026-03-24",
@@ -1398,15 +1406,15 @@
     },
     "self_proving_affidavit": {
       "available": false,
-      "requirements": "Maryland does not use the traditional self-proving affidavit. Witnesses must testify under oath or provide affidavits during probate"
+      "requirements": "Maryland does not use the traditional self-proving affidavit. Witnesses must testify under oath or provide affidavits during probate. For an electronic or remotely witnessed will signed with a supervising attorney, the certified will must include the testator's acknowledgment and the witnesses' affidavits made before a notary public or before the supervising attorney (Md. Code, Est. & Trusts \u00a7 4-102(c)(5)(iii))"
     },
     "electronic_wills": {
       "recognized": true,
-      "notes": "Maryland recognizes electronic wills with a supervising attorney requirement (Md. Code, Est. & Trusts \u00a7 4-104.2)"
+      "notes": "Maryland recognizes electronic and remotely witnessed wills. They may be signed with a supervising attorney present, who creates the certified will, or without one, in which case the testator creates the certified will and signs a certification acknowledged before a notary public (Md. Code, Est. & Trusts \u00a7 4-102(c), (d))"
     },
     "holographic_wills": {
       "recognized": true,
-      "notes": "Only for members of the armed forces in actual military service or mariners at sea. Valid for one year after discharge (Md. Code, Est. & Trusts \u00a7 4-103)"
+      "notes": "Only for members of the U.S. armed services, if the will is entirely in the testator's handwriting and signed outside a U.S. state, the District of Columbia, or a U.S. territory. Void one year after discharge unless the testator dies within that year or then lacks testamentary capacity (Md. Code, Est. & Trusts \u00a7 4-103)"
     },
     "nuncupative_wills": {
       "recognized": false,
@@ -1425,7 +1433,7 @@
       "Md. Code, Est. & Trusts \u00a7 4-101 (Who may make a will)",
       "Md. Code, Est. & Trusts \u00a7 4-102 (Execution of wills)",
       "Md. Code, Est. & Trusts \u00a7 4-103 (Holographic wills \u2014 military)",
-      "Md. Code, Est. & Trusts \u00a7 4-104.2 (Electronic wills)",
+      "Md. Code, Est. & Trusts \u00a7 4-102(c)-(d) (Electronic and remotely witnessed wills)",
       "Md. Code, Est. & Trusts \u00a7 4-105 (Revocation)",
       "Md. Code, Est. & Trusts \u00a7 3-203 (Elective share)"
     ],
@@ -1449,8 +1457,8 @@
     "witness_requirements": {
       "count": 2,
       "qualifications": "Must be competent individuals",
-      "presence_rules": "Each witness must sign within a reasonable time after witnessing either the signing of the will or the testator's acknowledgment of the signature or the will",
-      "interested_witness_rules": "An interested witness does not invalidate the will under Massachusetts UPC approach (MGL c. 190B \u00a7 2-505)"
+      "presence_rules": "At least 2 individuals must sign the will, each of whom witnessed either the signing of the will or the testator's acknowledgment of the signature or of the will (MGL c. 190B \u00a7 2-502)",
+      "interested_witness_rules": "An interested witness does not invalidate the will, but a gift to that witness or the witness's spouse is void unless there are 2 other subscribing witnesses who do not similarly benefit, or the witness shows the gift was not the result of fraud or undue influence (MGL c. 190B \u00a7 2-505)"
     },
     "notarization": {
       "required": false,
@@ -1479,13 +1487,13 @@
       ],
       "notes": "MGL c. 190B \u00a7 2-507"
     },
-    "special_provisions": "Massachusetts is a separate property/common law state. Surviving spouse has an elective share. Massachusetts adopted the Uniform Probate Code in 2012. Divorce automatically revokes dispositions to the former spouse (MGL c. 190B \u00a7 2-804)",
+    "special_provisions": "Massachusetts is a separate property/common law state. A surviving spouse may waive the will within six months after probate and claim a statutory share instead (MGL c. 191 \u00a7 15). Massachusetts adopted the Uniform Probate Code in 2012. Divorce automatically revokes dispositions to the former spouse (MGL c. 190B \u00a7 2-804)",
     "statute_citations": [
       "MGL c. 190B \u00a7 2-501 (Who may make a will)",
       "MGL c. 190B \u00a7 2-502 (Execution; witnessed wills)",
       "MGL c. 190B \u00a7 2-504 (Self-proved will)",
       "MGL c. 190B \u00a7 2-507 (Revocation)",
-      "MGL c. 190B \u00a7 2-202 (Elective share)"
+      "MGL c. 191 \u00a7 15 (Surviving spouse's waiver of will)"
     ],
     "last_researched": "2026-03-24",
     "sourcePendingSince": "2026-11-27",
@@ -1515,7 +1523,7 @@
       "standard": 18,
       "exceptions": "No statutory exceptions for minors"
     },
-    "testamentary_capacity": "The testator must be of sound mind (MCL 700.2501)",
+    "testamentary_capacity": "The testator must have sufficient mental capacity: the ability to understand that the will disposes of property after death, to know the nature and extent of the property, to know the natural objects of the testator's bounty, and to understand in a reasonable manner the general nature and effect of signing the will (MCL 700.2501)",
     "writing_requirement": "Must be in writing. Can be typed, printed, or handwritten",
     "signature_requirement": {
       "testator_must_sign": true,
@@ -1534,7 +1542,7 @@
     },
     "self_proving_affidavit": {
       "available": true,
-      "requirements": "Testator and witnesses sign a sworn affidavit before a notary public (MCL 700.2504)"
+      "requirements": "The testator acknowledges the will and the 2 witnesses make sworn statements, each before an officer authorized to administer oaths (such as a notary public), evidenced by the officer's certificate under official seal. This can be done at signing or at any time after the will is signed (MCL 700.2504(1), (2)). Instead of sworn statements before an officer, the testator and witnesses may sign a dated written statement, not sworn, that begins \"I certify (or declare) under penalty for perjury under the law of the state of Michigan that...\" and states the facts of the signing (MCL 700.2504(5))"
     },
     "electronic_wills": {
       "recognized": false,
@@ -1542,7 +1550,7 @@
     },
     "holographic_wills": {
       "recognized": true,
-      "notes": "Valid if the signature and material portions are in the testator's handwriting. Date is not required but recommended. Intent may be established from extrinsic evidence (MCL 700.2502(2))"
+      "notes": "Valid, whether or not witnessed, if it is dated and the signature and material portions are in the testator's handwriting (MCL 700.2502(2)). Intent may be established from extrinsic evidence, including portions not in the testator's handwriting (MCL 700.2502(3))"
     },
     "nuncupative_wills": {
       "recognized": false,
@@ -1555,7 +1563,7 @@
       ],
       "notes": "MCL 700.2507"
     },
-    "special_provisions": "Michigan is a separate property/common law state. Surviving spouse has an elective share under the augmented estate system (MCL 700.2202). Michigan adopted the Uniform Probate Code. Michigan has no state estate tax",
+    "special_provisions": "Michigan is a separate property/common law state. A surviving spouse of a testator domiciled in Michigan may elect to abide by the will or to take 1/2 of the share the spouse would have received had the testator died intestate, reduced by 1/2 of the value of property the spouse received from the decedent by means other than the will or intestacy (MCL 700.2202(2)). Michigan adopted the Uniform Probate Code. Michigan has no state estate tax",
     "statute_citations": [
       "MCL 700.2501 (Who may make a will)",
       "MCL 700.2502 (Execution of wills; holographic wills)",
@@ -1614,11 +1622,11 @@
     },
     "notarization": {
       "required": false,
-      "notes": "Not required for validity; used for self-proving affidavit. A notarized will can serve as a self-proving will"
+      "notes": "Not required for validity; used for self-proving affidavit, which also requires the witnesses' affidavits (Minn. Stat. \u00a7 524.2-504)"
     },
     "self_proving_affidavit": {
       "available": true,
-      "requirements": "Testator and witnesses sign a sworn affidavit before a notary public. Alternatively, a will may be made self-proving by acknowledgment before a notary (Minn. Stat. \u00a7 524.2-504)"
+      "requirements": "The testator acknowledges the will and the witnesses make affidavits, each in the presence of an officer authorized to administer oaths (such as a notary public), evidenced by the officer's certificate under official seal. This can be done at signing or at any time after the will is signed (Minn. Stat. \u00a7 524.2-504)"
     },
     "electronic_wills": {
       "recognized": true,
@@ -1723,12 +1731,12 @@
       ],
       "notes": "Miss. Code \u00a7 91-5-3"
     },
-    "special_provisions": "Mississippi is a separate property/common law state. Surviving spouse has an elective share. Mississippi's nuncupative will limit of $100 for personal property is extremely restrictive. Mississippi also has a homestead exemption for the surviving spouse",
+    "special_provisions": "Mississippi is a separate property/common law state. A surviving spouse may renounce the will and take an intestate share (Miss. Code \u00a7 91-5-25). Mississippi's nuncupative will limit of $100 for personal property is extremely restrictive. Mississippi also has a homestead exemption for the surviving spouse",
     "statute_citations": [
       "Miss. Code \u00a7 91-5-1 (Execution of wills; holographic wills; self-proving)",
       "Miss. Code \u00a7 91-5-3 (Revocation)",
       "Miss. Code \u00a7 91-5-15 (Nuncupative wills)",
-      "Miss. Code \u00a7 91-1-7 (Elective share)"
+      "Miss. Code \u00a7 91-1-7 (Descent of property as between husband and wife)"
     ],
     "last_researched": "2026-03-24",
     "sourcePendingSince": "2026-11-27"
@@ -1738,9 +1746,9 @@
     "abbreviation": "MO",
     "minimum_age": {
       "standard": 18,
-      "exceptions": "No statutory exceptions for minors"
+      "exceptions": "A minor emancipated by adjudication, marriage, or entry into active military duty may make a will (Mo. Rev. Stat. \u00a7 474.310)"
     },
-    "testamentary_capacity": "The testator must be of sound mind and over 18 years of age (Mo. Rev. Stat. \u00a7 474.310)",
+    "testamentary_capacity": "The testator must be of sound mind and 18 years of age or older, or a minor emancipated by adjudication, marriage, or entry into active military duty (Mo. Rev. Stat. \u00a7 474.310)",
     "writing_requirement": "Must be in writing. Can be typed, printed, or handwritten",
     "signature_requirement": {
       "testator_must_sign": true,
@@ -1749,7 +1757,7 @@
     },
     "witness_requirements": {
       "count": 2,
-      "qualifications": "Must be competent witnesses at least 18 years old",
+      "qualifications": "Must be competent witnesses: any person competent to be a witness generally in Missouri may act as an attesting witness (Mo. Rev. Stat. \u00a7 474.330)",
       "presence_rules": "The testator must sign or acknowledge the will in the presence of two or more competent witnesses who shall attest and sign in the testator's presence (Mo. Rev. Stat. \u00a7 474.320)",
       "interested_witness_rules": "An interested witness does not invalidate the will but the bequest may be limited to the intestate share"
     },
@@ -1819,7 +1827,7 @@
     "abbreviation": "MT",
     "minimum_age": {
       "standard": 18,
-      "exceptions": "Emancipated minors may make a will under Montana's UPC framework"
+      "exceptions": "No statutory exceptions for minors"
     },
     "testamentary_capacity": "The testator must be of sound mind: understand the nature and extent of their property, the natural objects of their bounty, and the testamentary act",
     "writing_requirement": "Must be in writing on paper. Can be typed, printed, or handwritten. Audio, video, and digital-only formats are not accepted",
@@ -1862,13 +1870,13 @@
       ],
       "notes": "MCA 72-2-527. If a new will disposes of all the estate, Montana presumes the testator intended to replace the old will entirely. If it does not, the presumption is it supplements the old one"
     },
-    "special_provisions": "Montana is a separate property state. Provides an elective share for the surviving spouse under MCA 72-2-221 et seq., following the UPC augmented estate approach. Montana adopted the Uniform Disposition of Community Property Rights at Death Act for couples moving from community property states",
+    "special_provisions": "Montana is a separate property state. Provides an elective share for the surviving spouse equal to 50% of the value of the marital-property portion of the augmented estate (MCA 72-2-232), following the UPC augmented estate approach. Montana adopted the Uniform Disposition of Community Property Rights at Death Act for couples moving from community property states",
     "statute_citations": [
       "MCA 72-2-521 (Who may make a will)",
       "MCA 72-2-522 (Execution; witnessed wills; holographic wills)",
       "MCA 72-2-524 (Self-proved will)",
       "MCA 72-2-527 (Revocation by writing or by act)",
-      "MCA 72-2-221 (Elective share)"
+      "MCA 72-2-232 (Elective share)"
     ],
     "last_researched": "2026-03-24",
     "sourcePendingSince": "2026-11-27"
@@ -1885,12 +1893,12 @@
     "signature_requirement": {
       "testator_must_sign": true,
       "proxy_signing_allowed": true,
-      "proxy_signing_rules": "Another individual may sign in the testator's conscious presence and by the testator's direction (Neb. Rev. Stat. \u00a7 30-2327)"
+      "proxy_signing_rules": "Another individual may sign in the testator's presence and by the testator's direction (Neb. Rev. Stat. \u00a7 30-2327)"
     },
     "witness_requirements": {
       "count": 2,
       "qualifications": "Must be competent individuals",
-      "presence_rules": "Each witness must sign within a reasonable time after witnessing the signing or the testator's acknowledgment of the signature or the will",
+      "presence_rules": "At least two individuals must sign the will, each of whom witnessed either the signing or the testator's acknowledgment of the signature or of the will (Neb. Rev. Stat. \u00a7 30-2327)",
       "interested_witness_rules": "An interested witness does not invalidate the will (Neb. Rev. Stat. \u00a7 30-2330)"
     },
     "notarization": {
@@ -1907,7 +1915,7 @@
     },
     "holographic_wills": {
       "recognized": true,
-      "notes": "Valid whether or not witnessed if the signature and material portions are in the testator's handwriting (Neb. Rev. Stat. \u00a7 30-2328)"
+      "notes": "Valid whether or not witnessed if the signature, the material provisions, and an indication of the date of signing are in the testator's handwriting; an undated one can still be valid if it is the only such will, is consistent with any other, or its date can be determined from other evidence (Neb. Rev. Stat. \u00a7 30-2328)"
     },
     "nuncupative_wills": {
       "recognized": false,
@@ -1916,9 +1924,9 @@
     "revocation": {
       "methods": [
         "Executing a subsequent will that revokes the prior will expressly or by inconsistency",
-        "Performing a revocatory act by the testator or by another in the testator's conscious presence and at their direction"
+        "Burning, tearing, canceling, obliterating, or destroying the will with intent to revoke, by the testator or by another in the testator's presence and at their direction"
       ],
-      "notes": "Neb. Rev. Stat. \u00a7 30-2331"
+      "notes": "Neb. Rev. Stat. \u00a7 30-2332"
     },
     "special_provisions": "Nebraska is a separate property/common law state. Surviving spouse has an elective share under the augmented estate system (Neb. Rev. Stat. \u00a7 30-2313). Nebraska adopted the Uniform Probate Code. Nebraska's age of majority is 19, but the will statute specifically allows those 18+ to make a will",
     "statute_citations": [
@@ -1927,7 +1935,7 @@
       "Neb. Rev. Stat. \u00a7 30-2328 (Holographic wills)",
       "Neb. Rev. Stat. \u00a7 30-2329 (Self-proved wills)",
       "Neb. Rev. Stat. \u00a7 30-2330 (Interested witnesses)",
-      "Neb. Rev. Stat. \u00a7 30-2331 (Revocation)",
+      "Neb. Rev. Stat. \u00a7 30-2332 (Revocation)",
       "Neb. Rev. Stat. \u00a7 30-2313 (Elective share)"
     ],
     "last_researched": "2026-03-24",
@@ -1971,9 +1979,9 @@
     },
     "witness_requirements": {
       "count": 2,
-      "qualifications": "Must be competent. Any devise to a subscribing witness is void under NRS 133.060",
+      "qualifications": "Must be competent. A gift to a subscribing witness is void unless two other competent subscribing witnesses also signed the will (NRS 133.060)",
       "presence_rules": "Witnesses must subscribe their names to the will in the presence of the testator (NRS 133.040)",
-      "interested_witness_rules": "Any devise to a subscribing witness is void under NRS 133.060. The will itself remains valid, but the interested witness forfeits their gift"
+      "interested_witness_rules": "A gift in the will to a subscribing witness is void unless two other competent subscribing witnesses also signed the will (NRS 133.060). The will itself remains valid"
     },
     "notarization": {
       "required": false,
@@ -1981,11 +1989,11 @@
     },
     "self_proving_affidavit": {
       "available": true,
-      "requirements": "Attesting witnesses may sign a declaration under penalty of perjury or an affidavit before a person authorized to administer oaths (NRS 133.050). For electronic wills, self-proving requires electronic signature and seal of a notary public (NRS 133.086)"
+      "requirements": "Attesting witnesses may sign a declaration under penalty of perjury or an affidavit before a person authorized to administer oaths (NRS 133.050). An electronic will is self-proving if the attesting witnesses' declarations or affidavits are part of, attached to or logically associated with it, it designates a qualified custodian, and it stayed in a qualified custodian's custody until any conversion to a certified paper original (NRS 133.086)"
     },
     "electronic_wills": {
       "recognized": true,
-      "notes": "Nevada was one of the first states to recognize electronic wills (2001) under NRS 133.085. Requirements: must exist in an electronic record; must contain the testator's date and electronic signature; must include at least one authentication method (biometric characteristic, electronic notary seal, or two attesting witnesses); must maintain an authoritative copy with designated custodian; any alteration must be readily identifiable. Nevada requires contemporaneous visual evidence (video) of execution and copies of testator's identification"
+      "notes": "Nevada was one of the first states to recognize electronic wills (2001) under NRS 133.085. Requirements: must be created and maintained in an electronic record; must contain the testator's date and electronic signature; must include at least one authentication method: an authentication characteristic of the testator (such as a fingerprint, retinal scan, voice or facial recognition, video recording or digitized signature), the electronic signature and seal of an electronic notary public, or the electronic signatures of two attesting witnesses (NRS 133.085)"
     },
     "holographic_wills": {
       "recognized": true,
@@ -2079,7 +2087,7 @@
     "witness_requirements": {
       "count": 2,
       "qualifications": "Must be credible witnesses",
-      "presence_rules": "Witnesses must sign in the presence of the testator",
+      "presence_rules": "Witnesses must sign in the presence of the testator. A witness counts as present if the witness, the testator, the other witnesses and a notarial officer who is the New Hampshire attorney who drafted the will (or another New Hampshire attorney or a paralegal supervised by that attorney) can all communicate simultaneously by sight and sound at the time they sign (RSA 551:2, III(a))",
       "interested_witness_rules": "A bequest to an attesting witness is void unless there are two other disinterested witnesses, or the interested witness would have been an heir at law"
     },
     "notarization": {
@@ -2092,7 +2100,7 @@
     },
     "electronic_wills": {
       "recognized": false,
-      "notes": "New Hampshire does not currently have an electronic wills statute"
+      "notes": "New Hampshire has no electronic wills statute; RSA 551:2, III(b) says its remote-witnessing rule does not allow an electronic will (RSA 551:2, III(b))"
     },
     "holographic_wills": {
       "recognized": false,
@@ -2100,7 +2108,7 @@
     },
     "nuncupative_wills": {
       "recognized": true,
-      "notes": "Recognized in limited circumstances: soldiers in actual military service and mariners at sea may make nuncupative wills for personal property (RSA 551:16)"
+      "notes": "Recognized in limited circumstances: a soldier in actual military service, or a mariner or seaman at sea, may dispose of personal property (RSA 551:15). A nuncupative will leaving personal property worth more than $100 is valid only if declared before three witnesses asked by the testator to bear witness, during the testator's last sickness and in the testator's usual dwelling (unless taken sick away from home and died before returning), written down within six days, and presented for probate within six months (RSA 551:16)"
     },
     "revocation": {
       "methods": [
@@ -2117,7 +2125,8 @@
       "RSA 551:2-a (Self-proved wills)",
       "RSA 551:13 (Revocation)",
       "RSA 551:16 (Nuncupative wills)",
-      "RSA 560:10 (Waiver of will by spouse)"
+      "RSA 560:10 (Waiver of will by spouse)",
+      "RSA 551:15 (Soldiers and mariners)"
     ],
     "last_researched": "2026-03-24",
     "sourcePendingSince": "2026-11-27",
@@ -2149,7 +2158,7 @@
     "abbreviation": "NJ",
     "minimum_age": {
       "standard": 18,
-      "exceptions": "Emancipated minors may make a will (N.J.S.A. 3B:3-1)"
+      "exceptions": "No exception for minors: any individual 18 or more years of age who is of sound mind may make a will (N.J.S.A. 3B:3-1)"
     },
     "testamentary_capacity": "The testator must be of sound mind, understanding the nature and extent of their property, the natural objects of their bounty, and the disposition being made",
     "writing_requirement": "Must be in writing. Can be typed, printed, or handwritten",
@@ -2166,19 +2175,19 @@
     },
     "notarization": {
       "required": false,
-      "notes": "Not required for validity; used for self-proving affidavit. Required for electronic wills"
+      "notes": "Not required for validity; used for self-proving affidavit"
     },
     "self_proving_affidavit": {
       "available": true,
       "requirements": "Testator and witnesses sign a sworn affidavit before an officer authorized to administer oaths (N.J.S.A. 3B:3-4)"
     },
     "electronic_wills": {
-      "recognized": true,
-      "notes": "New Jersey adopted the Uniform Electronic Wills Act. Electronic wills must be in an electronic record, electronically signed by the testator, and witnessed by two persons. Must be notarized"
+      "recognized": false,
+      "notes": "New Jersey has not enacted an electronic wills statute. A will must be in writing, signed by the testator, and signed by at least two witnesses (N.J.S.A. 3B:3-2)"
     },
     "holographic_wills": {
       "recognized": true,
-      "notes": "Valid whether or not witnessed if the signature and material portions are in the testator's handwriting (N.J.S.A. 3B:3-3)"
+      "notes": "Valid whether or not witnessed if the signature and material portions are in the testator's handwriting (N.J.S.A. 3B:3-2(b))"
     },
     "nuncupative_wills": {
       "recognized": false,
@@ -2195,7 +2204,7 @@
     "statute_citations": [
       "N.J.S.A. 3B:3-1 (Who may make a will)",
       "N.J.S.A. 3B:3-2 (Execution of wills)",
-      "N.J.S.A. 3B:3-3 (Holographic wills)",
+      "N.J.S.A. 3B:3-3 (Writings intended as wills)",
       "N.J.S.A. 3B:3-4 (Self-proved wills)",
       "N.J.S.A. 3B:3-8 (Interested witnesses)",
       "N.J.S.A. 3B:3-13 (Revocation)",
@@ -2285,16 +2294,16 @@
     },
     "notarization": {
       "required": false,
-      "notes": "Not required. New York uses an attestation clause rather than a self-proving affidavit"
+      "notes": "Not required. The attesting witnesses may sign a self-proving affidavit before an officer authorized to administer oaths (SCPA \u00a7 1406)"
     },
     "self_proving_affidavit": {
-      "available": false,
-      "requirements": "New York does not use a traditional self-proving affidavit. A properly drafted attestation clause creates a presumption of due execution (EPTL \u00a7 3-2.1). SCPA \u00a7 1406 allows witnesses to submit affidavits in lieu of testimony"
+      "available": true,
+      "requirements": "The attesting witnesses (not the testator) may sign an affidavit before an officer authorized to administer oaths, at the testator's request or after the testator's death. The court accepts it as though their testimony had been taken before the court, unless a party objects or the court requires the witnesses to be produced (SCPA \u00a7 1406)."
     },
     "electronic_wills": {
       "recognized": true,
-      "effective_date": "2027-12-01",
-      "notes": "New York signed an electronic wills law in 2025 (S2224/A1614), effective December 2027. Will allow electronic execution and remote witnessing via audio-video technology"
+      "effective_date": "2027-12-12",
+      "notes": "New York has enacted an electronic wills law (EPTL article 3, part 6), effective December 12, 2027. Will allow electronic execution and remote witnessing via audio-video technology"
     },
     "holographic_wills": {
       "recognized": true,
@@ -2302,7 +2311,7 @@
     },
     "nuncupative_wills": {
       "recognized": true,
-      "notes": "Only for the same limited classes as holographic wills: armed forces members and mariners at sea. Must be made during last sickness or in fear of imminent death (EPTL \u00a7 3-2.2)"
+      "notes": "Only for the same limited classes as holographic wills: members of the armed forces in actual military or naval service during a war or other armed conflict, persons serving with or accompanying them, and mariners at sea. Must be clearly established by at least two witnesses (EPTL \u00a7 3-2.2)"
     },
     "revocation": {
       "methods": [
@@ -2312,7 +2321,7 @@
       ],
       "notes": "EPTL \u00a7 3-4.1. Marriage does not revoke a pre-existing will, but divorce revokes provisions for the former spouse"
     },
-    "special_provisions": "New York is a separate property/common law state. Surviving spouse has a right of election of the greater of $50,000 or one-third of the net estate (EPTL \u00a7 5-1.1-A). New York requires the testator's signature at the end of the will \u2014 provisions after the signature are invalid. Publication requirement: testator must declare to witnesses that the instrument is their will",
+    "special_provisions": "New York is a separate property/common law state. Surviving spouse has a right of election of the greater of $50,000 or one-third of the net estate (EPTL \u00a7 5-1.1-A). New York requires the testator's signature at the end of the will \u2014 anything after the signature, other than the attestation clause, is given no effect. Publication requirement: testator must declare to witnesses that the instrument is their will",
     "statute_citations": [
       "EPTL \u00a7 3-1.1 (Who may make a will)",
       "EPTL \u00a7 3-2.1 (Execution and attestation of wills)",
@@ -2343,7 +2352,7 @@
       "count": 2,
       "qualifications": "Must be competent witnesses",
       "presence_rules": "The testator must sign or acknowledge the will in the presence of two witnesses, and both witnesses must sign in the presence of the testator (N.C.G.S. \u00a7 31-3.3)",
-      "interested_witness_rules": "An interested witness does not invalidate the will (N.C.G.S. \u00a7 31-10)"
+      "interested_witness_rules": "An interested witness does not invalidate the will, but unless there are at least two other disinterested witnesses, the interested witness, the witness's spouse and anyone claiming under the witness take nothing under the will (N.C.G.S. \u00a7 31-10)"
     },
     "notarization": {
       "required": false,
@@ -2359,7 +2368,7 @@
     },
     "holographic_wills": {
       "recognized": true,
-      "notes": "Valid if written entirely in the testator's handwriting, signed by the testator, and found after death among the testator's valuable papers or effects, or in a safe-deposit box, or in the custody of some person with whom it was deposited for safekeeping (N.C.G.S. \u00a7 31-3.4)"
+      "notes": "Valid if written entirely in the testator's handwriting and signed by the testator (or with the testator's name written in or on it in the testator's own handwriting). No witnesses are required (N.C.G.S. \u00a7 31-3.4)"
     },
     "nuncupative_wills": {
       "recognized": true,
@@ -2372,7 +2381,7 @@
       ],
       "notes": "N.C.G.S. \u00a7 31-5.1"
     },
-    "special_provisions": "North Carolina is a separate property/common law state. Surviving spouse has an elective share ranging from a life estate in one-third to an outright share depending on the number of surviving descendants (N.C.G.S. \u00a7 30-3.1). North Carolina's holographic will must be found among valuable papers \u2014 unique requirement. North Carolina has no state estate tax",
+    "special_provisions": "North Carolina is a separate property/common law state. Surviving spouse has an elective share ranging from a life estate in one-third to an outright share depending on the number of surviving descendants (N.C.G.S. \u00a7 30-3.1). North Carolina has no state estate tax",
     "statute_citations": [
       "N.C.G.S. \u00a7 31-1 (Who may make a will)",
       "N.C.G.S. \u00a7 31-3.3 (Attested written will)",
@@ -2438,7 +2447,7 @@
     },
     "notarization": {
       "required": false,
-      "notes": "Not required for validity; used for self-proving affidavit. A notarized will may also be self-proving"
+      "notes": "Not required if two witnesses sign. Instead of two witnesses, the testator may acknowledge the will before a notary public or other individual authorized by law to take acknowledgments (NDCC \u00a7 30.1-08-02). Also used for a self-proving affidavit"
     },
     "self_proving_affidavit": {
       "available": true,
@@ -2463,7 +2472,7 @@
       ],
       "notes": "NDCC \u00a7 30.1-08-07"
     },
-    "special_provisions": "North Dakota is a separate property/common law state. Surviving spouse has an elective share under the augmented estate system (NDCC \u00a7 30.1-05-02). North Dakota adopted the Uniform Probate Code. North Dakota has no state estate tax",
+    "special_provisions": "North Dakota is a separate property/common law state. Surviving spouse has an elective share equal to fifty percent of the augmented estate (NDCC \u00a7 30.1-05-01). North Dakota adopted the Uniform Probate Code. North Dakota has no state estate tax",
     "statute_citations": [
       "NDCC \u00a7 30.1-08-01 (Who may make a will)",
       "NDCC \u00a7 30.1-08-02 (Execution; holographic wills)",
@@ -2471,7 +2480,7 @@
       "NDCC \u00a7 30.1-08-05 (Interested witnesses)",
       "NDCC \u00a7 30.1-08-07 (Revocation)",
       "NDCC Ch. 30.1-37 (Electronic wills)",
-      "NDCC \u00a7 30.1-05-02 (Elective share)"
+      "NDCC \u00a7 30.1-05-01 (Elective share)"
     ],
     "last_researched": "2026-03-24",
     "sourcePendingSince": "2026-11-27"
@@ -2494,7 +2503,7 @@
       "count": 2,
       "qualifications": "Must be competent witnesses",
       "presence_rules": "The will must be attested and subscribed by two or more competent witnesses in the presence of the testator (ORC \u00a7 2107.03)",
-      "interested_witness_rules": "An interested witness may serve but the bequest to that witness is void unless there are two other disinterested witnesses (ORC \u00a7 2107.15)"
+      "interested_witness_rules": "An interested witness may serve, but a gift to that witness is void if the witness is one of only two witnesses to the will; the witness still takes as much of the share they would have received if the will were not established as does not exceed the gift (ORC \u00a7 2107.15)"
     },
     "notarization": {
       "required": false,
@@ -2502,7 +2511,7 @@
     },
     "self_proving_affidavit": {
       "available": false,
-      "requirements": "Ohio does not have a self-proving affidavit statute. Witnesses must testify at probate or provide a deposition/affidavit"
+      "requirements": "Ohio does not have a self-proving affidavit statute. The probate court admits a will if proper execution appears from the face of the will; witness testimony is needed only if the court requires it in its discretion (ORC \u00a7 2107.18)"
     },
     "electronic_wills": {
       "recognized": false,
@@ -2514,23 +2523,24 @@
     },
     "nuncupative_wills": {
       "recognized": true,
-      "notes": "Recognized in limited circumstances: must be made during last sickness, at the testator's habitual dwelling (or where they became sick), before two disinterested witnesses. Only for personal property. Must be reduced to writing within 10 days and proved within 6 months (ORC \u00a7 2107.60)"
+      "notes": "Recognized in limited circumstances: an oral will made in the last sickness is valid only for personal property, and only if reduced to writing and subscribed by two competent disinterested witnesses within 10 days after the words are spoken. It must be offered for probate within 3 months after the testator's death (ORC \u00a7 2107.60)"
     },
     "revocation": {
       "methods": [
-        "Executing a subsequent will or codicil",
-        "Physical destruction (burning, tearing, canceling, obliterating) by the testator or at the testator's direction"
+        "Executing a subsequent will or codicil, or another writing signed, attested, and subscribed like a will",
+        "Physical act (tearing, canceling, obliterating, or destroying) with the intention of revoking, by the testator, by another person at the testator's request and in the testator's presence, or by another person under the testator's express written direction"
       ],
       "notes": "ORC \u00a7 2107.33"
     },
-    "special_provisions": "Ohio is a separate property/common law state. Surviving spouse has an elective share: if one or two children or their representatives survive, one-third; if no children or their representatives survive, one-half (ORC \u00a7 2106.01). Ohio is one of the few states without a self-proving affidavit statute. Ohio requires the testator's signature at the end of the will. Ohio has a state estate tax for deaths before January 1, 2013 only",
+    "special_provisions": "Ohio is a separate property/common law state. A surviving spouse may elect to take under the intestacy statute (ORC \u00a7 2105.06) instead of the will, capped at one-half of the net estate, or one-third if two or more of the decedent's children or their lineal descendants survive (ORC \u00a7 2106.01). Ohio is one of the few states without a self-proving affidavit statute. Ohio requires the testator's signature at the end of the will. Ohio has a state estate tax for deaths before January 1, 2013 only",
     "statute_citations": [
       "ORC \u00a7 2107.02 (Who may make a will)",
       "ORC \u00a7 2107.03 (Execution of wills)",
       "ORC \u00a7 2107.15 (Interested witnesses)",
       "ORC \u00a7 2107.33 (Revocation)",
       "ORC \u00a7 2107.60 (Nuncupative wills)",
-      "ORC \u00a7 2106.01 (Elective share)"
+      "ORC \u00a7 2106.01 (Elective share)",
+      "ORC \u00a7 2107.18 (Admission of will to probate)"
     ],
     "last_researched": "2026-03-24",
     "statute_sources": [
@@ -2557,6 +2567,10 @@
       {
         "citation": "ORC \u00a7 2106.01 (Elective share)",
         "url": "https://codes.ohio.gov/ohio-revised-code/section-2106.01"
+      },
+      {
+        "citation": "ORC \u00a7 2107.18 (Admission of will to probate)",
+        "url": "https://codes.ohio.gov/ohio-revised-code/section-2107.18"
       }
     ]
   },
@@ -2586,7 +2600,7 @@
     },
     "self_proving_affidavit": {
       "available": true,
-      "requirements": "Testator and witnesses sign a sworn affidavit before a notary public (58 Okla. Stat. \u00a7 71)"
+      "requirements": "Can be made self-proved at signing or any later time while the testator and witnesses are alive, in either of two ways: (a) the testator acknowledges the will and the witnesses sign affidavits before an officer authorized to take acknowledgments and administer oaths; or (b) the testator and witnesses sign written declarations in the statutory form under penalty of perjury, with no officer needed (84 Okla. Stat. \u00a7 55(5))"
     },
     "electronic_wills": {
       "recognized": false,
@@ -2598,7 +2612,7 @@
     },
     "nuncupative_wills": {
       "recognized": true,
-      "notes": "Recognized in limited circumstances: must be made in the testator's last sickness or in imminent peril of death. Must be proved by two witnesses. For personal property only up to $1,000 (84 Okla. Stat. \u00a7 46)"
+      "notes": "Recognized only in limited circumstances: the testator must have been in actual military service in the field or on shipboard at sea and in fear or peril of death, or in expectation of immediate death from an injury received the same day. Must be proved by two witnesses who were present when it was made. The estate bequeathed may not exceed $1,000 (84 Okla. Stat. \u00a7 46)"
     },
     "revocation": {
       "methods": [
@@ -2614,7 +2628,7 @@
       "84 Okla. Stat. \u00a7 55 (Execution of attested wills)",
       "84 Okla. Stat. \u00a7 46 (Nuncupative wills)",
       "84 Okla. Stat. \u00a7 101 (Revocation)",
-      "58 Okla. Stat. \u00a7 71 (Self-proved wills)",
+      "84 Okla. Stat. \u00a7 55(5) (Self-proved wills)",
       "84 Okla. Stat. \u00a7 44 (Elective share)"
     ],
     "last_researched": "2026-03-24",
@@ -2628,17 +2642,17 @@
       "exceptions": "A person who is lawfully married or emancipated may make a will regardless of age (ORS 112.225)"
     },
     "testamentary_capacity": "The testator must be of sound mind: understand the nature of the testamentary act, know the nature and extent of their property, and know the natural objects of their bounty",
-    "writing_requirement": "Must be in writing. Can be typed, printed, or handwritten, but all wills must meet standard execution requirements including witnesses. Purely holographic (unwitnessed handwritten) wills are not valid",
+    "writing_requirement": "Must be in writing (not an electronic record). Can be typed, printed, or handwritten. A will normally must be signed and witnessed under ORS 112.235, but a writing that was not properly executed may still be treated as a valid will if the decedent (or another person at the decedent's direction, who also signs their own name) signed it and the proponent proves by clear and convincing evidence that the decedent intended it to be the will (ORS 112.235, 112.238)",
     "signature_requirement": {
       "testator_must_sign": true,
       "proxy_signing_allowed": true,
-      "proxy_signing_rules": "Another person may sign in the testator's presence and by the testator's direction (ORS 112.235)"
+      "proxy_signing_rules": "The testator, in the presence of each witness, may direct one of the witnesses or another person to sign the testator's name and the signer's own name on the will (ORS 112.235(1)(a)(B))"
     },
     "witness_requirements": {
       "count": 2,
       "qualifications": "Generally competent individuals",
       "presence_rules": "Both witnesses must sign the will within a reasonable time. Both witnesses must sign before the death of the testator (ORS 112.235)",
-      "interested_witness_rules": "Oregon does not automatically invalidate a will signed by an interested witness, but a devise to an attesting witness creates a rebuttable presumption of undue influence"
+      "interested_witness_rules": "A will attested by an interested witness is not invalid for that reason (ORS 112.245)"
     },
     "notarization": {
       "required": false,
@@ -2646,7 +2660,7 @@
     },
     "self_proving_affidavit": {
       "available": true,
-      "requirements": "The testator and witnesses sign an affidavit before a notary public stating the relevant facts about execution. Allows the court to accept the will without contacting witnesses (ORS 113.055)"
+      "requirements": "An attesting witness may sign an affidavit, at or after execution, that can be used instead of the witness's testimony in court; an interested person may move within 30 days to require the witness to appear (ORS 113.055)"
     },
     "electronic_wills": {
       "recognized": false,
@@ -2654,7 +2668,7 @@
     },
     "holographic_wills": {
       "recognized": false,
-      "notes": "Oregon does not recognize purely holographic (unwitnessed handwritten) wills. A handwritten will is valid only if it meets all standard execution requirements including two witnesses. Oregon provides a harmless error/substantial compliance mechanism under ORS 112.238"
+      "notes": "Oregon does not recognize purely holographic (unwitnessed handwritten) wills as a separate category. A handwritten will normally must meet the standard execution requirements, including two witnesses (ORS 112.235). A signed writing that was not properly executed may still be treated as a valid will if the proponent proves by clear and convincing evidence that the decedent intended it to be the will (ORS 112.238)"
     },
     "nuncupative_wills": {
       "recognized": false,
@@ -2719,28 +2733,28 @@
     "abbreviation": "PA",
     "minimum_age": {
       "standard": 18,
-      "exceptions": "Married minors may make a will regardless of age (20 Pa.C.S. \u00a7 2501)"
+      "exceptions": "No statutory exceptions for minors: a person must be 18 or older and of sound mind to make a will (20 Pa.C.S. \u00a7 2501)"
     },
     "testamentary_capacity": "The testator must be of sound mind: able to understand the nature of the act, know the nature and extent of their property, and know the natural objects of their bounty",
     "writing_requirement": "Must be in writing. Can be typed, printed, or handwritten",
     "signature_requirement": {
       "testator_must_sign": true,
       "proxy_signing_allowed": true,
-      "proxy_signing_rules": "Another person may sign the testator's name at the testator's direction and in the testator's presence. The signature must be at the end of the will (20 Pa.C.S. \u00a7 2502)"
+      "proxy_signing_rules": "Only if the testator is unable to sign or make a mark, another person may sign the testator's name in the testator's presence and by the testator's express direction, and the testator must declare the instrument to be the will in the presence of two witnesses who sign it in the testator's presence. The signature must be at the end of the will (20 Pa.C.S. \u00a7 2502)"
     },
     "witness_requirements": {
       "count": 0,
-      "qualifications": "Pennsylvania does not require witnesses at execution. Two witnesses are required at probate if the will is not self-proving",
-      "presence_rules": "No witness presence rules at execution. At probate, two witnesses must identify the testator's signature",
+      "qualifications": "Pennsylvania does not require witnesses at execution when the testator signs the will. A will signed by mark or by another person for the testator needs two witnesses who sign in the testator's presence (20 Pa.C.S. \u00a7 2502). Two witnesses are required at probate if the will is not self-proving",
+      "presence_rules": "No witness presence rules when the testator signs. If the testator signs by mark or another person signs for the testator, the two witnesses must sign in the testator's presence (20 Pa.C.S. \u00a7 2502). At probate, two witnesses must identify the testator's signature",
       "interested_witness_rules": "Since witnesses are not required at execution, this is generally not an issue"
     },
     "notarization": {
       "required": false,
-      "notes": "Not required. A notarized will becomes self-proving and does not need witnesses at probate"
+      "notes": "Not required for validity. Notarizing only the testator's signature does not make a will self-proving; self-proof needs the testator's acknowledgment and the witnesses' affidavits (20 Pa.C.S. \u00a7 3132.1)"
     },
     "self_proving_affidavit": {
       "available": true,
-      "requirements": "A will is self-proving if the testator's signature is notarized or if it includes an attestation clause with witnesses' signatures before a notary (20 Pa.C.S. \u00a7 3132.1)"
+      "requirements": "An attested will may be made self-proved, at signing or later, by the testator's acknowledgment and the witnesses' affidavits, each made before an officer authorized to administer oaths (or before an attorney and certified to such an officer), evidenced by the officer's certificate under official seal (20 Pa.C.S. \u00a7 3132.1)"
     },
     "electronic_wills": {
       "recognized": false,
@@ -2757,7 +2771,7 @@
     "revocation": {
       "methods": [
         "Executing a later will or codicil that expressly or impliedly revokes the prior will",
-        "Physical act (burning, tearing, canceling, obliterating, or destroying) by the testator or by another at the testator's direction"
+        "Physical act (burning, tearing, canceling, obliterating, or destroying) with intent to revoke, by the testator or by another person in the testator's presence and by the testator's express direction; if another person does it, the direction must be proved by two competent witnesses"
       ],
       "notes": "20 Pa.C.S. \u00a7 2505"
     },
@@ -2812,7 +2826,7 @@
       "count": 2,
       "qualifications": "Must be competent witnesses",
       "presence_rules": "Witnesses must sign in the presence of the testator (R.I. Gen. Laws \u00a7 33-5-5)",
-      "interested_witness_rules": "A bequest to an attesting witness is not automatically void, but may raise questions about undue influence"
+      "interested_witness_rules": "A gift in the will to a person who witnesses it is void as to that witness, but the will stays valid and the witness may still testify to prove it (R.I. Gen. Laws \u00a7 33-6-1)"
     },
     "notarization": {
       "required": false,
@@ -2820,7 +2834,7 @@
     },
     "self_proving_affidavit": {
       "available": true,
-      "requirements": "Testator and witnesses sign a sworn affidavit before a notary public (R.I. Gen. Laws \u00a7 33-7-26)"
+      "requirements": "One or more of the subscribing witnesses sign a sworn affidavit before an officer authorized to administer oaths, at any time after the will is signed; if no one interested in the estate objects, the probate court may accept it as proof of due execution (R.I. Gen. Laws \u00a7 33-7-26)"
     },
     "electronic_wills": {
       "recognized": false,
@@ -2832,23 +2846,24 @@
     },
     "nuncupative_wills": {
       "recognized": true,
-      "notes": "Recognized in limited circumstances: soldiers in actual military service and mariners at sea for personal property only (R.I. Gen. Laws \u00a7 33-5-10)"
+      "notes": "Rhode Island has no statute expressly authorizing oral wills. R.I. Gen. Laws \u00a7 33-5-6 lets a soldier or airman in actual military service, or a mariner or sailor at sea, dispose of personal estate by will as he or she might heretofore have done."
     },
     "revocation": {
       "methods": [
         "Executing a subsequent will or codicil",
-        "Physical destruction (burning, tearing, canceling, obliterating) by the testator or someone in the testator's presence and at their direction"
+        "Physical destruction (burning, tearing, or otherwise destroying) by the testator or someone in the testator's presence and at their direction, with the intent to revoke",
+        "A signed and witnessed writing declaring an intention to revoke the will, executed the way a will must be executed"
       ],
-      "notes": "R.I. Gen. Laws \u00a7 33-5-11"
+      "notes": "R.I. Gen. Laws \u00a7 33-5-10"
     },
-    "special_provisions": "Rhode Island is a separate property/common law state. Surviving spouse has an elective share right: life estate in all real property and an outright share of personal property. Rhode Island uses dower and curtesy rights which are largely outdated in most other states",
+    "special_provisions": "Rhode Island is a separate property/common law state. Rhode Island abolished dower and curtesy (R.I. Gen. Laws \u00a7 33-25-1). Instead, a surviving spouse receives a life estate in the real estate the decedent owned in fee simple at death, except real estate the decedent conveyed by a deed recorded before death (R.I. Gen. Laws \u00a7 33-25-2). If the will leaves the spouse any gift, that gift bars the life estate unless, within six months after the fiduciary's qualification is first published, the spouse files a written statement in the probate court waiving the gift and claiming the life estate (R.I. Gen. Laws \u00a7 33-25-4)",
     "statute_citations": [
       "R.I. Gen. Laws \u00a7 33-5-2 (Who may make a will)",
       "R.I. Gen. Laws \u00a7 33-5-5 (Execution of wills)",
-      "R.I. Gen. Laws \u00a7 33-5-10 (Nuncupative wills)",
-      "R.I. Gen. Laws \u00a7 33-5-11 (Revocation)",
+      "R.I. Gen. Laws \u00a7 33-5-6 (Persons in military service \u2014 Sailors)",
+      "R.I. Gen. Laws \u00a7 33-5-10 (Revocation)",
       "R.I. Gen. Laws \u00a7 33-7-26 (Self-proved wills)",
-      "R.I. Gen. Laws \u00a7 33-25 (Elective share)"
+      "R.I. Gen. Laws \u00a7\u00a7 33-25-1, 33-25-2, 33-25-4 (Dower and curtesy abolished; life estate to surviving spouse)"
     ],
     "last_researched": "2026-03-24",
     "sourcePendingSince": "2026-11-27",
@@ -2868,7 +2883,7 @@
     "abbreviation": "SC",
     "minimum_age": {
       "standard": 18,
-      "exceptions": "No statutory exceptions for minors"
+      "exceptions": "A person under 18 who is married or emancipated as decreed by the family court is not a minor and may make a will (S.C. Code \u00a7 62-2-501; \u00a7 62-1-201(27))"
     },
     "testamentary_capacity": "The testator must be of sound mind (S.C. Code \u00a7 62-2-501)",
     "writing_requirement": "Must be in writing. Can be typed, printed, or handwritten",
@@ -2880,8 +2895,8 @@
     "witness_requirements": {
       "count": 2,
       "qualifications": "Must be competent witnesses",
-      "presence_rules": "Each witness must sign within a reasonable time after witnessing the signing or the testator's acknowledgment of the signature or the will",
-      "interested_witness_rules": "An interested witness does not invalidate the will (S.C. Code \u00a7 62-2-505)"
+      "presence_rules": "The will must be signed by at least two individuals, each of whom witnessed either the signing or the testator's acknowledgment of the signature or of the will (S.C. Code \u00a7 62-2-502)",
+      "interested_witness_rules": "An interested witness does not invalidate the will, but unless there are two other disinterested witnesses, a gift to that witness (or the witness's spouse or issue) is void to the extent it exceeds what they would get if the will failed (S.C. Code \u00a7 62-2-504)"
     },
     "notarization": {
       "required": false,
@@ -2889,7 +2904,7 @@
     },
     "self_proving_affidavit": {
       "available": true,
-      "requirements": "Testator and witnesses sign a sworn affidavit before a notary public (S.C. Code \u00a7 62-2-504)"
+      "requirements": "The testator's acknowledgment and the affidavit of at least one witness, each made before an officer authorized to administer oaths (such as a notary public) and evidenced by the officer's certificate under official seal (S.C. Code \u00a7 62-2-503)"
     },
     "electronic_wills": {
       "recognized": false,
@@ -2906,17 +2921,17 @@
     "revocation": {
       "methods": [
         "Executing a subsequent will that revokes the prior will expressly or by inconsistency",
-        "Performing a revocatory act (burning, tearing, canceling, obliterating, or destroying) by the testator or by another in the testator's conscious presence and at their direction"
+        "Performing a revocatory act (burning, tearing, canceling, obliterating, or destroying) with intent to revoke, by the testator or by another in the testator's presence and at their direction"
       ],
-      "notes": "S.C. Code \u00a7 62-2-507"
+      "notes": "S.C. Code \u00a7 62-2-506"
     },
     "special_provisions": "South Carolina is a separate property/common law state. Surviving spouse has an elective share of one-third of the probate estate (S.C. Code \u00a7 62-2-201). South Carolina adopted the Uniform Probate Code",
     "statute_citations": [
       "S.C. Code \u00a7 62-2-501 (Who may make a will)",
       "S.C. Code \u00a7 62-2-502 (Execution of wills)",
-      "S.C. Code \u00a7 62-2-504 (Self-proved wills)",
-      "S.C. Code \u00a7 62-2-505 (Interested witnesses)",
-      "S.C. Code \u00a7 62-2-507 (Revocation)",
+      "S.C. Code \u00a7 62-2-503 (Attestation and self-proving)",
+      "S.C. Code \u00a7 62-2-504 (Interested witnesses)",
+      "S.C. Code \u00a7 62-2-506 (Revocation)",
       "S.C. Code \u00a7 62-2-201 (Elective share)"
     ],
     "last_researched": "2026-03-24",
@@ -2939,7 +2954,7 @@
     "witness_requirements": {
       "count": 2,
       "qualifications": "Must be competent individuals",
-      "presence_rules": "Each witness must sign within a reasonable time after witnessing the signing or the testator's acknowledgment",
+      "presence_rules": "Each witness must sign in the conscious presence of the testator, after witnessing, in the testator's conscious presence, either the signing or the testator's acknowledgment of that signature (SDCL \u00a7 29A-2-502)",
       "interested_witness_rules": "An interested witness does not invalidate the will (SDCL \u00a7 29A-2-505)"
     },
     "notarization": {
@@ -2948,7 +2963,7 @@
     },
     "self_proving_affidavit": {
       "available": true,
-      "requirements": "Testator and witnesses sign a sworn affidavit before a notary public (SDCL \u00a7 29A-2-504)"
+      "requirements": "Testator acknowledges the will and the witnesses sign affidavits before an officer authorized to administer oaths (such as a notary public), evidenced by the officer's certificate under official seal (SDCL \u00a7 29A-2-504)"
     },
     "electronic_wills": {
       "recognized": false,
@@ -2956,7 +2971,7 @@
     },
     "holographic_wills": {
       "recognized": true,
-      "notes": "Valid whether or not witnessed if the signature and material portions are in the testator's handwriting (SDCL \u00a7 29A-2-502(2))"
+      "notes": "Valid whether or not witnessed if the signature and material portions are in the testator's handwriting (SDCL \u00a7 29A-2-502(a))"
     },
     "nuncupative_wills": {
       "recognized": false,
@@ -3059,7 +3074,7 @@
       "count": 2,
       "qualifications": "Must be credible witnesses who are at least 14 years of age",
       "presence_rules": "Witnesses must subscribe their names to the will in their own handwriting in the testator's presence (Tex. Est. Code 251.051)",
-      "interested_witness_rules": "An interested witness does not automatically invalidate the will. However, if an interested witness is one of only two attesting witnesses, their inheritance may be void unless corroborated by disinterested evidence (Tex. Est. Code 254.002)"
+      "interested_witness_rules": "An interested witness does not automatically invalidate the will. However, if a beneficiary is also a subscribing witness and the will cannot be otherwise established, the gift to that witness is void, although the witness still receives as much of their intestate share as does not exceed the gift. The gift is not void if at least one disinterested, credible person testifies that the witness's testimony is true and correct (Tex. Est. Code 254.002)"
     },
     "notarization": {
       "required": false,
@@ -3083,10 +3098,10 @@
     },
     "revocation": {
       "methods": [
-        "Executing a subsequent will that revokes the prior will or is wholly inconsistent",
+        "Executing a subsequent will, codicil, or written declaration executed with the same formalities",
         "Destroying or canceling the will, or causing it to be destroyed or canceled in the testator's presence"
       ],
-      "notes": "Tex. Est. Code 253.002. Texas does not recognize partial revocation by physical act. A self-proved will may be revoked in the same manner as a non-self-proved will"
+      "notes": "Tex. Est. Code 253.002. A will, or a clause or gift in it, may be revoked by a later will, codicil, or written declaration executed with the same formalities, or by the testator destroying or canceling it, or having it destroyed or canceled in the testator's presence. A self-proved will may be revoked in the same manner as a non-self-proved will"
     },
     "special_provisions": "Texas is a community property state. Each spouse owns an undivided one-half interest in community property. No elective share statute. Witnesses must be at least 14 (younger than most states). Texas has a unique homestead protection that cannot be overridden by will if a surviving spouse or minor children exist. Nuncupative wills were abolished effective September 1, 2007",
     "statute_citations": [
@@ -3094,7 +3109,7 @@
       "Tex. Est. Code 251.051 (Written, signed, and attested)",
       "Tex. Est. Code 251.052 (Exception for holographic wills)",
       "Tex. Est. Code 251.104 (Self-proving affidavit requirements)",
-      "Tex. Est. Code 251.1045 (Self-proving holographic will)",
+      "Tex. Est. Code 251.1045 (Simultaneous execution, attestation, and self-proving)",
       "Tex. Est. Code 253.002 (Revocation)",
       "Tex. Est. Code 254.002 (Interested witnesses)"
     ],
@@ -3106,9 +3121,9 @@
     "abbreviation": "UT",
     "minimum_age": {
       "standard": 18,
-      "exceptions": "Emancipated minors may make a will under the UPC framework"
+      "exceptions": "No statutory exceptions for minors: a person must be 18 or older and have testamentary capacity when the will is signed (Utah Code 75-2-501)"
     },
-    "testamentary_capacity": "The testator must be of sound mind: understand the nature and extent of their property, the natural objects of their bounty, and the nature of the testamentary act",
+    "testamentary_capacity": "The testator must have testamentary capacity: be able to identify family members or others in their life, understand their relationship to them, understand the nature and extent of their property, and be able to form a plan for disposing of it (Utah Code 75-2-501(2))",
     "writing_requirement": "Must be in writing. Can be typed, printed, or handwritten. Electronic wills are also recognized",
     "signature_requirement": {
       "testator_must_sign": true,
@@ -3131,7 +3146,7 @@
     },
     "electronic_wills": {
       "recognized": true,
-      "notes": "Utah recognizes electronic wills under Utah Code 75-2-1001 et seq. An e-will must be readable as text at signing, can be stored and signed electronically, and requires the same witness requirements as a traditional will"
+      "notes": "Utah recognizes electronic wills under the Uniform Electronic Wills Act (Utah Code 75-2-1401 et seq.). An e-will must be readable as text at signing, signed by the testator (or by another individual in the testator's name, in the testator's conscious presence and at the testator's direction), and signed by at least two witnesses in the testator's physical or electronic presence (Utah Code 75-2-1405)"
     },
     "holographic_wills": {
       "recognized": true,
@@ -3157,7 +3172,7 @@
       "Utah Code 75-2-504 (Self-proved will)",
       "Utah Code 75-2-507 (Revocation by writing or by act)",
       "Utah Code 75-2-202 (Elective share)",
-      "Utah Code 75-2-1001 et seq. (Electronic wills)"
+      "Utah Code 75-2-1401 et seq. (Uniform Electronic Wills Act)"
     ],
     "last_researched": "2026-03-24",
     "sourcePendingSince": "2026-11-27",
@@ -3198,7 +3213,7 @@
       "count": 2,
       "qualifications": "Must be credible witnesses",
       "presence_rules": "Witnesses must sign in the presence of the testator AND in the presence of each other \u2014 Vermont is one of the few states requiring witnesses to sign in each other's presence",
-      "interested_witness_rules": "A bequest to an attesting witness is void unless there are two other disinterested witnesses to the will"
+      "interested_witness_rules": "A bequest to an attesting witness or the witness's spouse is voidable unless there are two other competent, subscribing witnesses to the will (14 V.S.A. \u00a7 10)"
     },
     "notarization": {
       "required": false,
@@ -3206,7 +3221,7 @@
     },
     "self_proving_affidavit": {
       "available": true,
-      "requirements": "Testator and witnesses sign a sworn affidavit before a notary public (14 V.S.A. \u00a7 5)"
+      "requirements": "Testator and witnesses make a sworn acknowledgment before a notary public or other official authorized to administer oaths in the place of execution (14 V.S.A. \u00a7 108)"
     },
     "electronic_wills": {
       "recognized": false,
@@ -3230,7 +3245,7 @@
     "special_provisions": "Vermont is a separate property/common law state. Surviving spouse has an elective share. Vermont requires witnesses to sign in each other's presence, which is stricter than most states. Vermont also recognizes civil unions and extends spousal rights to civil union partners",
     "statute_citations": [
       "14 V.S.A. \u00a7 1 (Who may make a will)",
-      "14 V.S.A. \u00a7 5 (Self-proved wills)",
+      "14 V.S.A. \u00a7 108 (Self-proved wills)",
       "14 V.S.A. \u00a7 11 (Revocation)",
       "14 V.S.A. \u00a7 319 (Waiver of will)"
     ],
@@ -3261,7 +3276,7 @@
       "count": 2,
       "qualifications": "Must be competent witnesses",
       "presence_rules": "The testator must sign or acknowledge the will in the presence of two competent witnesses who are present at the same time. Witnesses must sign in the testator's presence (Va. Code \u00a7 64.2-403)",
-      "interested_witness_rules": "An interested witness does not invalidate the will (Va. Code \u00a7 64.2-404)"
+      "interested_witness_rules": "An interested witness does not invalidate the will; no one is incompetent to testify for or against a will just because they have an interest in it (Va. Code \u00a7 64.2-405)"
     },
     "notarization": {
       "required": false,
@@ -3269,7 +3284,7 @@
     },
     "self_proving_affidavit": {
       "available": true,
-      "requirements": "Testator and witnesses sign a sworn affidavit before a notary public (Va. Code \u00a7 64.2-405)"
+      "requirements": "The testator acknowledges the will and the witnesses sign affidavits before an officer authorized to administer oaths, such as a notary public, evidenced by the officer's certificate attached to the will. This can be done at signing or at any later date (Va. Code \u00a7 64.2-452)"
     },
     "electronic_wills": {
       "recognized": false,
@@ -3290,14 +3305,15 @@
       ],
       "notes": "Va. Code \u00a7 64.2-410"
     },
-    "special_provisions": "Virginia is a separate property/common law state. Surviving spouse has an elective share: if no surviving descendants, one-half of the augmented estate; if surviving descendants, one-third of the augmented estate (Va. Code \u00a7 64.2-302). Virginia requires witnesses to be present at the same time, which is stricter than some states",
+    "special_provisions": "Virginia is a separate property/common law state. For deaths on or after January 1, 2017, a surviving spouse may elect to take 50 percent of the marital-property portion of the augmented estate; that portion grows with the length of the marriage, from 3 percent (under 1 year) to 100 percent (15 years or more) (Va. Code \u00a7\u00a7 64.2-308.3, 64.2-308.4). Virginia requires witnesses to be present at the same time, which is stricter than some states",
     "statute_citations": [
       "Va. Code \u00a7 64.2-401 (Who may make a will)",
       "Va. Code \u00a7 64.2-403 (Execution of wills)",
-      "Va. Code \u00a7 64.2-404 (Interested witnesses)",
-      "Va. Code \u00a7 64.2-405 (Self-proved wills)",
+      "Va. Code \u00a7 64.2-405 (Interested witnesses)",
+      "Va. Code \u00a7 64.2-452 (Self-proved wills)",
       "Va. Code \u00a7 64.2-410 (Revocation)",
-      "Va. Code \u00a7 64.2-302 (Elective share)"
+      "Va. Code \u00a7 64.2-308.3 (Elective share)",
+      "Va. Code \u00a7 64.2-308.4 (Augmented estate; marital-property portion)"
     ],
     "last_researched": "2026-03-24",
     "statute_sources": [
@@ -3310,20 +3326,24 @@
         "url": "https://law.lis.virginia.gov/vacode/title64.2/chapter4/section64.2-403/"
       },
       {
-        "citation": "Va. Code \u00a7 64.2-404 (Interested witnesses)",
-        "url": "https://law.lis.virginia.gov/vacode/title64.2/chapter4/section64.2-404/"
+        "citation": "Va. Code \u00a7 64.2-405 (Interested witnesses)",
+        "url": "https://law.lis.virginia.gov/vacode/title64.2/chapter4/section64.2-405/"
       },
       {
-        "citation": "Va. Code \u00a7 64.2-405 (Self-proved wills)",
-        "url": "https://law.lis.virginia.gov/vacode/title64.2/chapter4/section64.2-405/"
+        "citation": "Va. Code \u00a7 64.2-452 (Self-proved wills)",
+        "url": "https://law.lis.virginia.gov/vacode/title64.2/chapter4/section64.2-452/"
       },
       {
         "citation": "Va. Code \u00a7 64.2-410 (Revocation)",
         "url": "https://law.lis.virginia.gov/vacode/title64.2/chapter4/section64.2-410/"
       },
       {
-        "citation": "Va. Code \u00a7 64.2-302 (Elective share)",
-        "url": "https://law.lis.virginia.gov/vacode/title64.2/chapter3/section64.2-302/"
+        "citation": "Va. Code \u00a7 64.2-308.3 (Elective share)",
+        "url": "https://law.lis.virginia.gov/vacode/title64.2/chapter3/section64.2-308.3/"
+      },
+      {
+        "citation": "Va. Code \u00a7 64.2-308.4 (Augmented estate; marital-property portion)",
+        "url": "https://law.lis.virginia.gov/vacode/title64.2/chapter3/section64.2-308.4/"
       }
     ]
   },
@@ -3345,7 +3365,7 @@
       "count": 2,
       "qualifications": "Must be competent witnesses",
       "presence_rules": "Witnesses must subscribe their names to the will or sign an affidavit complying with RCW 11.20.020(2), in the presence of the testator and at the testator's direction or request. Electronic presence is permitted under the UEWA",
-      "interested_witness_rules": "A devise to an attesting witness is not void, but the interested witness creates a rebuttable presumption that the devise was procured by duress, menace, fraud, or undue influence (RCW 11.12.160)"
+      "interested_witness_rules": "A devise to an attesting witness is not void. Unless there are at least two other subscribing witnesses who are not interested, a gift to a subscribing witness creates a rebuttable presumption that the witness procured it by duress, menace, fraud, or undue influence; if the witness fails to rebut it, the witness takes no more than the share they would get if the will were not established (RCW 11.12.160)"
     },
     "notarization": {
       "required": false,
@@ -3365,7 +3385,7 @@
     },
     "nuncupative_wills": {
       "recognized": true,
-      "notes": "Valid only for members of the armed forces or persons employed on a vessel of the United States merchant marine. Limited to personal property not exceeding $1,000. Must be proved by two witnesses present at the making; the testator must have bidden someone bear witness; must be made during testator's last sickness; proof must be offered within six months (RCW 11.12.025)"
+      "notes": "Valid for members of the armed forces or persons employed on a vessel of the United States merchant marine (wages or personal property), and for any person competent to make a will (personal property not exceeding $1,000). Must be proved by two witnesses present at the making; the testator must have bidden someone bear witness; must be made during testator's last sickness; the words must first be put in writing and proof must be offered within six months after they were spoken. Cannot pass real estate (RCW 11.12.025)"
     },
     "revocation": {
       "methods": [
@@ -3558,7 +3578,7 @@
       "exceptions": "Any person of legal age (18) and sound mind may make a will. No specific statutory exception for emancipated minors"
     },
     "testamentary_capacity": "The testator must be of sound mind, meaning they have not been deemed incompetent in a prior legal proceeding and they understand the nature and extent of their property, the natural objects of their bounty, and the effect of the testamentary act",
-    "writing_requirement": "Must be in writing or typewritten. Holographic wills (entirely in testator's handwriting) are also valid (Wyo. Stat. 2-6-112)",
+    "writing_requirement": "Must be in writing or typewritten (Wyo. Stat. 2-6-112). Holographic wills (entirely in testator's handwriting and signed by the testator) are also valid, whether or not witnessed (Wyo. Stat. 2-6-113)",
     "signature_requirement": {
       "testator_must_sign": true,
       "proxy_signing_allowed": true,

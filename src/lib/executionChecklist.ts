@@ -96,16 +96,15 @@ export function generateExecutionChecklist(
   if (answers.state === "LA") {
     items.push({
       step: step++,
-      title: "Sign at the end AND initial every other page",
+      title: "Sign before the notary and both witnesses",
       requirement:
-        "Louisiana requires the testator to sign at the end of the testament AND to sign or initial the bottom of each additional page, all in the presence of the notary and both witnesses.",
+        "Louisiana's notarial testament must be dated, executed before a notary public in the presence of two witnesses, and signed by you, each witness and the notary (La. C.C. art. 1576(A)). Since 2025 your signature may appear anywhere in the testament (art. 1576(B)).",
       howTo:
-        "With your notary and both witnesses present in the same room: (1) Sign your full legal name at the signature line at the end of the testament. (2) Go back to every other page and write your initials at the bottom. (3) The notary should then read or confirm the document aloud (or you read it yourself). (4) Declare to the notary and witnesses that this is your last will and testament. Use blue or black ink for all signatures and initials.",
+        "With your notary and both witnesses present in the same room: (1) Sign your full legal name at the signature line at the end of the testament. (2) Initial the bottom of each other page, as the printed form asks. The law no longer requires this, but it guards against pages being swapped. (3) Tell the notary and witnesses that this is your testament. (4) Each witness and the notary then sign. Use blue or black ink.",
       why:
-        "Louisiana's notarial testament has stricter execution requirements than most states because Louisiana uses a civil law system (based on French and Spanish legal traditions) rather than the common law system used in the other 49 states. The page-by-page initialing prevents someone from swapping or inserting pages after the will is signed. The requirement that everything happen in the presence of the notary and witnesses ensures the integrity of the process.",
+        "Louisiana follows a civil law tradition and has its own will forms. The notarial testament is the form signed before a notary and two witnesses; Louisiana's other form, the handwritten (olographic) testament, must be entirely written, dated and signed in your own hand (art. 1575).",
       citations: [
-        { text: "La. C.C. art. 1577 (Notarial testament)" },
-        { text: "La. C.C. art. 1578 (Requirement of signature on each page)" },
+        { text: "La. C.C. art. 1576 (Notarial testament; requirements of form)" },
       ],
       required: true,
     });
@@ -314,7 +313,7 @@ export function generateExecutionChecklist(
       return x ? `${x}.` : "";
     };
     // The cited proxy_signing_rules are always shown: when proxy signing is not
-    // allowed they carry the state's fallback (CT any mark; LA art. 1579 mark).
+    // allowed they carry the state's fallback (CT any mark; LA art. 1576(A) mark).
     const proxy = sig.proxy_signing_allowed
       ? `If you are physically unable to sign: ${sentence(sig.proxy_signing_rules)}`
       : `${stateName} does not allow someone else to sign your will for you. ${sentence(sig.proxy_signing_rules)}`;
