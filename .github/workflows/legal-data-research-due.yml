@@ -1,0 +1,51 @@
+# Legal data re-research reminder (ruling SWEEP-1420-SAT (2), 2026-11-28).
+# Monthly: list every state row past the re-research threshold and keep ONE open issue
+# "Legal data re-research due" up to date. Lists only; it does not research or edit data.
+# Thresholds: scripts/legal-data-limits.mjs.
+name: legal-data-research-due
+
+on:
+  schedule:
+    - cron: "0 14 1 * *" # 1st of each month, 14:00 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  research-due:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Node 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: List rows due for re-research
+        run: |
+          node scripts/list-research-due.mjs > "$RUNNER_TEMP/body.md"
+          node scripts/list-research-due.mjs --json > "$RUNNER_TEMP/due.json"
+          echo "count=$(node -e 'const d=require(process.argv[1]);console.log(d.statute.length+d.pending.length)' "$RUNNER_TEMP/due.json")" >> "$GITHUB_OUTPUT"
+        id: list
+
+      - name: Open or update the issue
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_REPO: ${{ github.repository }}
+          COUNT: ${{ steps.list.outputs.count }}
+        run: |
+          TITLE="Legal data re-research due"
+          NUM=$(gh issue list --state open --search "in:title \"$TITLE\"" --json number,title \
+                --jq "map(select(.title == \"$TITLE\")) | .[0].number // empty")
+          if [ -n "$NUM" ]; then
+            gh issue edit "$NUM" --body-file "$RUNNER_TEMP/body.md"
+            echo "updated #$NUM ($COUNT due)"
+          elif [ "$COUNT" -gt 0 ]; then
+            gh issue create --title "$TITLE" --body-file "$RUNNER_TEMP/body.md"
+            echo "opened issue ($COUNT due)"
+          else
+            echo "nothing due; no open issue"
+          fi
