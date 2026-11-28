@@ -39,7 +39,7 @@ test("residuary alternate rule: each option changes the text, shown default incl
 
 test("residuary form stores the shown default and collects the named person", () => {
   const src = readFileSync("src/components/questionnaire/steps/ResiduaryEstate.tsx", "utf8");
-  assert.match(src, /residuaryType: "split",\s*residuaryAlternateRule: "split_among_others"/);
+  assert.match(src, /residuaryType: "split",\s*residuaryAlternateRule: defaultResiduaryAlternateRule\(answers\.state\)/);
   assert.match(src, /residuaryAlternateRule === "specific_person"/);
 });
 
@@ -63,4 +63,38 @@ test("Louisiana: same guardian and residuary alternate inputs reach the text", (
   assert.doesNotMatch(la({ ...g, children: [] }), /tutor/);
   assert.match(la({ ...g, children: [kid("")] }), /tutor/);
   assert.match(la({ residuaryAlternateRule: "specific_person", residuaryAlternate: { name: "Zed Z", relationship: "x" } }), /Zed Z/);
+});
+
+// SN idhaw55 OPEN-LA: Louisiana must not offer alternate rules its will drops.
+import { residuaryAlternateOptions, defaultResiduaryAlternateRule } from "../residuaryAlternate";
+test("LA: split_among_others / their_children not offered, specific person kept; component uses the helper", () => {
+  const la = residuaryAlternateOptions("LA").map((o) => o.value);
+  assert.ok(!la.includes("split_among_others") && !la.includes("their_children"), String(la));
+  assert.ok(la.includes("specific_person"));
+  assert.equal(defaultResiduaryAlternateRule("LA"), undefined);
+  assert.deepEqual(residuaryAlternateOptions("TX").map((o) => o.value), ["split_among_others", "their_children", "specific_person"]);
+  assert.equal(defaultResiduaryAlternateRule("TX"), "split_among_others");
+  const src = readFileSync(new URL("../../components/questionnaire/steps/ResiduaryEstate.tsx", import.meta.url), "utf8");
+  assert.match(src, /residuaryAlternateOptions\(answers\.state\)/);
+  assert.match(src, /residuaryAlternateRule: defaultResiduaryAlternateRule\(answers\.state\)/);
+  assert.doesNotMatch(src, /<option value="split_among_others">/);
+  // the LA will carries the named alternate
+  const t = text(base({ state: "LA", residuaryAlternateRule: "specific_person", residuaryAlternate: { name: "Zed Z", relationship: "" } }));
+  assert.match(t, /shall pass to Zed Z\. /);
+});
+
+// SN idhaw55 #1: a blank relationship must not render "my ."
+test("blank alternate relationship omits the relationship phrase", () => {
+  const split = text(base({ residuaryAlternateRule: "specific_person", residuaryAlternate: { name: "Zed Z", relationship: "" } }));
+  assert.match(split, /their share shall pass to Zed Z\. /);
+  assert.doesNotMatch(split, /my \./);
+  const single = text(base({
+    residuaryType: "single",
+    residuaryBeneficiaries: [{ name: "Alice A", relationship: "sister", percentage: 100 }],
+    residuaryAlternate: { name: "Zed Z", relationship: "  " },
+  }));
+  assert.match(single, /I give my residuary estate to Zed Z\. /);
+  assert.doesNotMatch(single, /my \s*\./);
+  const named = text(base({ residuaryAlternateRule: "specific_person", residuaryAlternate: { name: "Zed Z", relationship: "cousin" } }));
+  assert.match(named, /shall pass to Zed Z, my cousin\. /);
 });

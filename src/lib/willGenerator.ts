@@ -1,6 +1,7 @@
 import type { WillAnswers, GeneratedWill, WillArticle } from "./types";
 import { getStateByAbbreviation, isCommunityPropertyState } from "./stateData";
 import { generateLouisianaWill } from "./louisiana";
+import { relationshipPhrase } from "./residuaryAlternate";
 import { generateExecutionChecklist } from "./executionChecklist";
 import { hasMinorOrUnknownChild } from "./questionFlow";
 
@@ -92,7 +93,7 @@ export function generateWill(answers: WillAnswers): GeneratedWill {
       const b = answers.residuaryBeneficiaries[0];
       content += `to ${b.name}, my ${b.relationship}. `;
       if (answers.residuaryAlternate?.name) {
-        content += `If ${b.name} predeceases me, I give my residuary estate to ${answers.residuaryAlternate.name}, my ${answers.residuaryAlternate.relationship}. `;
+        content += `If ${b.name} predeceases me, I give my residuary estate to ${answers.residuaryAlternate.name}${relationshipPhrase(answers.residuaryAlternate.relationship)}. `;
       }
     } else if (answers.residuaryType === "split") {
       content += "in the following shares: ";
@@ -105,7 +106,7 @@ export function generateWill(answers: WillAnswers): GeneratedWill {
       } else if (rule === "their_children") {
         content += "If any named beneficiary predeceases me, their share shall pass to their then-living descendants, per stirpes. ";
       } else if (rule === "specific_person" && answers.residuaryAlternate?.name) {
-        content += `If any named beneficiary predeceases me, their share shall pass to ${answers.residuaryAlternate.name}, my ${answers.residuaryAlternate.relationship}. `;
+        content += `If any named beneficiary predeceases me, their share shall pass to ${answers.residuaryAlternate.name}${relationshipPhrase(answers.residuaryAlternate.relationship)}. `;
       }
     }
     articles.push({ heading: `ARTICLE ${toRoman(articleNum++)} — RESIDUARY ESTATE`, content });
