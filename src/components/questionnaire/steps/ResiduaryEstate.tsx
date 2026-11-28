@@ -181,6 +181,7 @@ export default function ResiduaryEstate({ answers, updateAnswers, onNext, onPrev
                 <input
                   type="text"
                   placeholder="Full name"
+                  aria-label="Name of the person who receives the share"
                   value={residuaryAlternate?.name ?? ""}
                   onChange={(e) => updateAnswers({ residuaryAlternate: { name: e.target.value, relationship: residuaryAlternate?.relationship ?? "" } })}
                   className="iha-input"
@@ -188,6 +189,7 @@ export default function ResiduaryEstate({ answers, updateAnswers, onNext, onPrev
                 <input
                   type="text"
                   placeholder="Relationship"
+                  aria-label="Relationship of the person who receives the share"
                   value={residuaryAlternate?.relationship ?? ""}
                   onChange={(e) => updateAnswers({ residuaryAlternate: { name: residuaryAlternate?.name ?? "", relationship: e.target.value } })}
                   className="iha-input"
