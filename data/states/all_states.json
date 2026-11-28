@@ -115,7 +115,29 @@
       "AS 34.77 (Alaska Community Property Act)"
     ],
     "last_researched": "2026-03-24",
-    "sourcePendingSince": "2026-11-27"
+    "sourcePendingSince": "2026-11-27",
+    "statute_sources": [
+      {
+        "citation": "AS 13.12.501 (Who may make a will)",
+        "url": "https://www.akleg.gov/basis/statutes.asp?media=print&secStart=13.12.495&secEnd=13.12.510"
+      },
+      {
+        "citation": "AS 13.12.502 (Execution; witnessed wills; holographic wills)",
+        "url": "https://www.akleg.gov/basis/statutes.asp?media=print&secStart=13.12.495&secEnd=13.12.510"
+      },
+      {
+        "citation": "AS 13.12.504 (Self-proved will)",
+        "url": "https://www.akleg.gov/basis/statutes.asp?media=print&secStart=13.12.495&secEnd=13.12.510"
+      },
+      {
+        "citation": "AS 13.12.507 (Revocation by writing or by act)",
+        "url": "https://www.akleg.gov/basis/statutes.asp?media=print&secStart=13.11&secEnd=13.13"
+      },
+      {
+        "citation": "AS 13.12.202 (Elective share)",
+        "url": "https://www.akleg.gov/basis/statutes.asp?media=print&secStart=13.12.202&secEnd=13.12.213"
+      }
+    ]
   },
   {
     "state": "Arizona",
@@ -451,7 +473,29 @@
       "Conn. Gen. Stat. \u00a7 45a-436 (Elective share)"
     ],
     "last_researched": "2026-03-24",
-    "sourcePendingSince": "2026-11-27"
+    "sourcePendingSince": "2026-11-27",
+    "statute_sources": [
+      {
+        "citation": "Conn. Gen. Stat. \u00a7 45a-250 (Who may make a will)",
+        "url": "https://www.cga.ct.gov/2023/pub/chap_802a.htm"
+      },
+      {
+        "citation": "Conn. Gen. Stat. \u00a7 45a-251 (Execution of wills)",
+        "url": "https://www.cga.ct.gov/2023/pub/chap_802a.htm"
+      },
+      {
+        "citation": "Conn. Gen. Stat. \u00a7 45a-257 (Revocation of wills)",
+        "url": "https://www.cga.ct.gov/2023/pub/chap_802a.htm"
+      },
+      {
+        "citation": "Conn. Gen. Stat. \u00a7 45a-285 (Self-proved wills)",
+        "url": "https://www.cga.ct.gov/2025/pub/chap_802b.htm"
+      },
+      {
+        "citation": "Conn. Gen. Stat. \u00a7 45a-436 (Elective share)",
+        "url": "https://www.cga.ct.gov/2019/pub/chap_802b.htm"
+      }
+    ]
   },
   {
     "state": "Delaware",
@@ -511,7 +555,13 @@
       "12 Del. C. \u00a7 1305 (Self-proved wills)"
     ],
     "last_researched": "2026-03-24",
-    "sourcePendingSince": "2026-11-27"
+    "sourcePendingSince": "2026-11-27",
+    "statute_sources": [
+      {
+        "citation": "12 Del. C. \u00a7 202 (Execution of wills)",
+        "url": "https://delcode.delaware.gov/title12/c002/sc01/index.html"
+      }
+    ]
   },
   {
     "state": "District of Columbia",
@@ -573,7 +623,29 @@
       "D.C. Law 24-296 (Uniform Electronic Wills Amendment Act of 2022)"
     ],
     "last_researched": "2026-03-24",
-    "sourcePendingSince": "2026-11-27"
+    "sourcePendingSince": "2026-11-27",
+    "statute_sources": [
+      {
+        "citation": "DC Code 18-102 (Who may make a will)",
+        "url": "https://code.dccouncil.gov/us/dc/council/code/sections/18-102"
+      },
+      {
+        "citation": "DC Code 18-103 (Execution of written will; attestation)",
+        "url": "https://code.dccouncil.gov/us/dc/council/code/sections/18-103"
+      },
+      {
+        "citation": "DC Code 18-107 (Nuncupative wills)",
+        "url": "https://code.dccouncil.gov/us/dc/council/code/sections/18-107"
+      },
+      {
+        "citation": "DC Code 18-109 (Revocation of wills; revival)",
+        "url": "https://code.dccouncil.gov/us/dc/council/code/sections/18-109"
+      },
+      {
+        "citation": "D.C. Law 24-296 (Uniform Electronic Wills Amendment Act of 2022)",
+        "url": "https://code.dccouncil.gov/us/dc/council/laws/24-296"
+      }
+    ]
   },
   {
     "state": "Florida",
@@ -636,24 +708,28 @@
     "last_researched": "2026-03-24",
     "statute_sources": [
       {
+        "citation": "Fla. Stat. \u00a7 732.501 (Who may make a will)",
+        "url": "https://www.flsenate.gov/Laws/Statutes/2026/732.501"
+      },
+      {
         "citation": "Fla. Stat. \u00a7 732.502 (Execution of wills)",
-        "url": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0700-0799/0732/Sections/0732.502.html"
+        "url": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0700-0799%2F0732%2FSections%2F0732.502.html"
       },
       {
         "citation": "Fla. Stat. \u00a7 732.503 (Self-proved wills)",
-        "url": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0700-0799/0732/Sections/0732.503.html"
+        "url": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&Search_String=&URL=0700-0799%2F0732%2FSections%2F0732.503.html&amp=&amp="
       },
       {
         "citation": "Fla. Stat. \u00a7 732.504 (Interested witnesses)",
-        "url": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0700-0799/0732/Sections/0732.504.html"
+        "url": "https://www.flsenate.gov/Laws/Statutes/2025/Chapter732/PART_V"
       },
       {
         "citation": "Fla. Stat. \u00a7 732.505 (Revocation)",
-        "url": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0700-0799/0732/Sections/0732.505.html"
+        "url": "https://www.flsenate.gov/Laws/Statutes/2025/Chapter732/PART_V"
       },
       {
         "citation": "Fla. Stat. \u00a7 732.2065 (Elective share)",
-        "url": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0700-0799/0732/Sections/0732.2065.html"
+        "url": "https://www.leg.state.fl.us/Statutes/index.cfm?App_mode=Display_Statute&Search_String=&URL=0700-0799%2F0732%2FSections%2F0732.2065.html"
       }
     ],
     "sourcePendingSince": "2026-11-27"
@@ -776,7 +852,17 @@
       "HRS 560:2-202 (Elective share)"
     ],
     "last_researched": "2026-03-24",
-    "sourcePendingSince": "2026-11-27"
+    "sourcePendingSince": "2026-11-27",
+    "statute_sources": [
+      {
+        "citation": "HRS 560:2-507 (Revocation by writing or by act)",
+        "url": "https://data.capitol.hawaii.gov/hrscurrent/Vol12_Ch0501-0588/HRS0560/HRS_0560-0002-0507.htm"
+      },
+      {
+        "citation": "HRS 560:2-202 (Elective share)",
+        "url": "https://data.capitol.hawaii.gov/hrscurrent/Vol12_Ch0501-0588/HRS0560/HRS_0560-0002-0202.htm"
+      }
+    ]
   },
   {
     "state": "Idaho",
@@ -837,7 +923,29 @@
       "Idaho Code 15-2-1101 to 15-2-1112 (Uniform Electronic Wills Act)"
     ],
     "last_researched": "2026-03-24",
-    "sourcePendingSince": "2026-11-27"
+    "sourcePendingSince": "2026-11-27",
+    "statute_sources": [
+      {
+        "citation": "Idaho Code 15-2-501 (Who may make a will)",
+        "url": "https://legislature.idaho.gov/statutesrules/idstat/title15/t15ch2/sect15-2-501/"
+      },
+      {
+        "citation": "Idaho Code 15-2-502 (Execution; witnessed wills)",
+        "url": "https://legislature.idaho.gov/statutesrules/idstat/title15/t15ch2/sect15-2-502/"
+      },
+      {
+        "citation": "Idaho Code 15-2-503 (Holographic will)",
+        "url": "https://legislature.idaho.gov/statutesrules/idstat/title15/t15ch2/sect15-2-503/"
+      },
+      {
+        "citation": "Idaho Code 15-2-504 (Self-proved will)",
+        "url": "https://legislature.idaho.gov/statutesrules/idstat/title15/t15ch2/sect15-2-504/"
+      },
+      {
+        "citation": "Idaho Code 15-2-507 (Revocation by writing or by act)",
+        "url": "https://legislature.idaho.gov/statutesrules/idstat/title15/t15ch2/sect15-2-507/"
+      }
+    ]
   },
   {
     "state": "Illinois",
@@ -896,7 +1004,17 @@
       "755 ILCS 5/2-8 (Elective share)"
     ],
     "last_researched": "2026-03-24",
-    "sourcePendingSince": "2026-11-27"
+    "sourcePendingSince": "2026-11-27",
+    "statute_sources": [
+      {
+        "citation": "755 ILCS 5/4-1 (Who may make a will)",
+        "url": "https://www.ilga.gov/legislation/ILCS/details?ActID=2104&ChapterID=60&ChapAct=755+ILCS+5%2F"
+      },
+      {
+        "citation": "755 ILCS 5/4-3 (Execution of wills)",
+        "url": "https://ilga.gov/Documents/legislation/ilcs/documents/075500050K4-3.htm"
+      }
+    ]
   },
   {
     "state": "Indiana",
@@ -1013,7 +1131,13 @@
       "Iowa Code \u00a7 633.238 (Elective share)"
     ],
     "last_researched": "2026-03-24",
-    "sourcePendingSince": "2026-11-27"
+    "sourcePendingSince": "2026-11-27",
+    "statute_sources": [
+      {
+        "citation": "Iowa Code \u00a7 633.284 (Revocation)",
+        "url": "https://www.legis.iowa.gov/DOCS/IACODE/2001/633/284.html"
+      }
+    ]
   },
   {
     "state": "Kansas",
@@ -1189,7 +1313,17 @@
       "La. C.C. art. 1607 (Revocation)"
     ],
     "last_researched": "2026-03-24",
-    "sourcePendingSince": "2026-11-27"
+    "sourcePendingSince": "2026-11-27",
+    "statute_sources": [
+      {
+        "citation": "La. C.C. art. 1477 (Sound mind)",
+        "url": "https://legis.la.gov/legis/Law.aspx?d=108797"
+      },
+      {
+        "citation": "La. C.C. art. 1493 (Forced heirship)",
+        "url": "https://www.legis.la.gov/legis/Law.aspx?d=108811"
+      }
+    ]
   },
   {
     "state": "Maine",
@@ -1247,7 +1381,17 @@
       "18-C MRS \u00a7 2-202 (Elective share)"
     ],
     "last_researched": "2026-03-24",
-    "sourcePendingSince": "2026-11-27"
+    "sourcePendingSince": "2026-11-27",
+    "statute_sources": [
+      {
+        "citation": "18-C MRS \u00a7 2-501 (Who may make a will)",
+        "url": "https://legislature.maine.gov/statutes/18-C/title18-Csec2-501.html"
+      },
+      {
+        "citation": "18-C MRS \u00a7 2-502 (Execution; witnessed or holographic wills)",
+        "url": "https://legislature.maine.gov/statutes/18-C/title18-Csec2-502.html"
+      }
+    ]
   },
   {
     "state": "Maryland",
@@ -1365,7 +1509,25 @@
       "MGL c. 190B \u00a7 2-202 (Elective share)"
     ],
     "last_researched": "2026-03-24",
-    "sourcePendingSince": "2026-11-27"
+    "sourcePendingSince": "2026-11-27",
+    "statute_sources": [
+      {
+        "citation": "MGL c. 190B \u00a7 2-501 (Who may make a will)",
+        "url": "https://malegislature.gov/Laws/GeneralLaws/PartII/TitleII/Chapter190B/Section2-501"
+      },
+      {
+        "citation": "MGL c. 190B \u00a7 2-502 (Execution; witnessed wills)",
+        "url": "https://malegislature.gov/Laws/GeneralLaws/PartII/TitleII/Chapter190B/Section2-502"
+      },
+      {
+        "citation": "MGL c. 190B \u00a7 2-504 (Self-proved will)",
+        "url": "https://malegislature.gov/Laws/GeneralLaws/PartII/TitleII/Chapter190B/Section2-504"
+      },
+      {
+        "citation": "MGL c. 190B \u00a7 2-507 (Revocation)",
+        "url": "https://malegislature.gov/Laws/GeneralLaws/PartII/TitleII/Chapter190B/ArticleII/Section2-507"
+      }
+    ]
   },
   {
     "state": "Michigan",
@@ -1649,7 +1811,29 @@
       "Mo. Rev. Stat. \u00a7 474.160 (Elective share)"
     ],
     "last_researched": "2026-03-24",
-    "sourcePendingSince": "2026-11-27"
+    "sourcePendingSince": "2026-11-27",
+    "statute_sources": [
+      {
+        "citation": "Mo. Rev. Stat. \u00a7 474.310 (Who may make a will)",
+        "url": "https://revisor.mo.gov/main/OneSection.aspx?section=474.310"
+      },
+      {
+        "citation": "Mo. Rev. Stat. \u00a7 474.320 (Execution of wills)",
+        "url": "https://revisor.mo.gov/main/OneSection.aspx?section=474.320"
+      },
+      {
+        "citation": "Mo. Rev. Stat. \u00a7 474.337 (Self-proved wills)",
+        "url": "https://revisor.mo.gov/main/OneSection.aspx?section=474.337"
+      },
+      {
+        "citation": "Mo. Rev. Stat. \u00a7 474.340 (Nuncupative wills)",
+        "url": "https://revisor.mo.gov/main/OneSection.aspx?section=474.340"
+      },
+      {
+        "citation": "Mo. Rev. Stat. \u00a7 474.400 (Revocation)",
+        "url": "https://revisor.mo.gov/main/OneSection.aspx?section=474.400"
+      }
+    ]
   },
   {
     "state": "Montana",
@@ -1768,7 +1952,29 @@
       "Neb. Rev. Stat. \u00a7 30-2313 (Elective share)"
     ],
     "last_researched": "2026-03-24",
-    "sourcePendingSince": "2026-11-27"
+    "sourcePendingSince": "2026-11-27",
+    "statute_sources": [
+      {
+        "citation": "Neb. Rev. Stat. \u00a7 30-2326 (Who may make a will)",
+        "url": "https://nebraskalegislature.gov/laws/statutes.php?statute=30-2326"
+      },
+      {
+        "citation": "Neb. Rev. Stat. \u00a7 30-2327 (Execution of wills)",
+        "url": "https://nebraskalegislature.gov/laws/statutes.php?statute=30-2327"
+      },
+      {
+        "citation": "Neb. Rev. Stat. \u00a7 30-2328 (Holographic wills)",
+        "url": "https://nebraskalegislature.gov/laws/statutes.php?statute=30-2328"
+      },
+      {
+        "citation": "Neb. Rev. Stat. \u00a7 30-2329 (Self-proved wills)",
+        "url": "https://nebraskalegislature.gov/laws/statutes.php?statute=30-2329"
+      },
+      {
+        "citation": "Neb. Rev. Stat. \u00a7 30-2330 (Interested witnesses)",
+        "url": "https://nebraskalegislature.gov/laws/statutes.php?statute=30-2330"
+      }
+    ]
   },
   {
     "state": "Nevada",
@@ -1833,7 +2039,49 @@
       "NRS 133.120 (Revocation of wills)"
     ],
     "last_researched": "2026-03-24",
-    "sourcePendingSince": "2026-11-27"
+    "sourcePendingSince": "2026-11-27",
+    "statute_sources": [
+      {
+        "citation": "NRS 133.020 (Who may make a will)",
+        "url": "https://www.leg.state.nv.us/nrs/nrs-133.html"
+      },
+      {
+        "citation": "NRS 133.040 (Valid wills: writing, subscription, witnesses)",
+        "url": "https://www.leg.state.nv.us/nrs/nrs-133.html"
+      },
+      {
+        "citation": "NRS 133.050 (Self-proving declarations or affidavits)",
+        "url": "https://www.leg.state.nv.us/nrs/nrs-133.html"
+      },
+      {
+        "citation": "NRS 133.060 (Devises to subscribing witnesses void)",
+        "url": "https://www.leg.state.nv.us/nrs/nrs-133.html"
+      },
+      {
+        "citation": "NRS 133.085 (Electronic will)",
+        "url": "https://www.leg.state.nv.us/nrs/nrs-133.html"
+      },
+      {
+        "citation": "NRS 133.086 (Self-proving electronic will)",
+        "url": "https://www.leg.state.nv.us/nrs/nrs-133.html"
+      },
+      {
+        "citation": "NRS 133.088 (Notarial acts by electronic means)",
+        "url": "https://www.leg.state.nv.us/nrs/nrs-133.html"
+      },
+      {
+        "citation": "NRS 133.090 (Holographic will)",
+        "url": "https://www.leg.state.nv.us/NRS/NRS-133.html#NRS133Sec090"
+      },
+      {
+        "citation": "NRS 133.100 (Nuncupative will invalid)",
+        "url": "https://www.leg.state.nv.us/nrs/nrs-133.html"
+      },
+      {
+        "citation": "NRS 133.120 (Revocation of wills)",
+        "url": "https://www.leg.state.nv.us/nrs/nrs-133.html"
+      }
+    ]
   },
   {
     "state": "New Hampshire",
@@ -1893,7 +2141,29 @@
       "RSA 560:10 (Waiver of will by spouse)"
     ],
     "last_researched": "2026-03-24",
-    "sourcePendingSince": "2026-11-27"
+    "sourcePendingSince": "2026-11-27",
+    "statute_sources": [
+      {
+        "citation": "RSA 551:1 (Who may make a will)",
+        "url": "https://gc.nh.gov/rsa/html/LVI/551/551-1.htm"
+      },
+      {
+        "citation": "RSA 551:2 (Requirements for execution)",
+        "url": "https://gc.nh.gov/rsa/html/LVI/551/551-2.htm"
+      },
+      {
+        "citation": "RSA 551:2-a (Self-proved wills)",
+        "url": "https://gc.nh.gov/rsa/html/LVI/551/551-2-a.htm"
+      },
+      {
+        "citation": "RSA 551:13 (Revocation)",
+        "url": "https://gc.nh.gov/rsa/html/LVI/551/551-13.htm"
+      },
+      {
+        "citation": "RSA 560:10 (Waiver of will by spouse)",
+        "url": "https://gc.nh.gov/rsa/html/LVI/560/560-10.htm"
+      }
+    ]
   },
   {
     "state": "New Jersey",
@@ -2138,7 +2408,7 @@
     "statute_sources": [
       {
         "citation": "N.C.G.S. \u00a7 31-1 (Who may make a will)",
-        "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_31/GS_31-1.html"
+        "url": "https://www.ncleg.gov/Laws/GeneralStatuteSections/Chapter31"
       },
       {
         "citation": "N.C.G.S. \u00a7 31-3.3 (Attested written will)",
@@ -2146,15 +2416,15 @@
       },
       {
         "citation": "N.C.G.S. \u00a7 31-3.4 (Holographic will)",
-        "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_31/GS_31-3.4.html"
+        "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/PDF/BySection/Chapter_31/GS_31-3.4.pdf"
       },
       {
         "citation": "N.C.G.S. \u00a7 31-3.5 (Nuncupative will)",
-        "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_31/GS_31-3.5.html"
+        "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/PDF/BySection/Chapter_31/GS_31-3.5.pdf"
       },
       {
         "citation": "N.C.G.S. \u00a7 31-5.1 (Revocation)",
-        "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_31/GS_31-5.1.html"
+        "url": "https://www.ncleg.gov/enactedlegislation/statutes/pdf/bysection/chapter_31/gs_31-5.1.pdf"
       },
       {
         "citation": "N.C.G.S. \u00a7 31-10 (Interested witnesses)",
@@ -2521,7 +2791,29 @@
       "20 Pa.C.S. \u00a7 3132.1 (Self-proved wills)"
     ],
     "last_researched": "2026-03-24",
-    "sourcePendingSince": "2026-11-27"
+    "sourcePendingSince": "2026-11-27",
+    "statute_sources": [
+      {
+        "citation": "20 Pa.C.S. \u00a7 2501 (Who may make a will)",
+        "url": "https://www.legis.state.pa.us/WU01/LI/LI/CT/HTM/20/00.025.001.000..HTM"
+      },
+      {
+        "citation": "20 Pa.C.S. \u00a7 2502 (Form and execution of wills)",
+        "url": "https://www.legis.state.pa.us/WU01/LI/LI/CT/HTM/20/00.025.002.000..HTM"
+      },
+      {
+        "citation": "20 Pa.C.S. \u00a7 2505 (Revocation)",
+        "url": "https://www.legis.state.pa.us/WU01/LI/LI/CT/HTM/20/00.025..HTM"
+      },
+      {
+        "citation": "20 Pa.C.S. \u00a7 2203 (Elective share)",
+        "url": "https://www.palegis.us/statutes/consolidated/view-statute?iFrame=true&txtType=HTM&ttl=20&div=0&chpt=22&sctn=3&subsctn=0"
+      },
+      {
+        "citation": "20 Pa.C.S. \u00a7 3132.1 (Self-proved wills)",
+        "url": "https://www.palegis.us/statutes/consolidated/view-statute?iFrame=true&txtType=HTM&ttl=20&div=0&chpt=31&sctn=32&subsctn=1"
+      }
+    ]
   },
   {
     "state": "Rhode Island",
@@ -2580,7 +2872,17 @@
       "R.I. Gen. Laws \u00a7 33-25 (Elective share)"
     ],
     "last_researched": "2026-03-24",
-    "sourcePendingSince": "2026-11-27"
+    "sourcePendingSince": "2026-11-27",
+    "statute_sources": [
+      {
+        "citation": "R.I. Gen. Laws \u00a7 33-5-2 (Who may make a will)",
+        "url": "https://webserver.rilegislature.gov/Statutes/TITLE33/33-5/33-5-2.htm"
+      },
+      {
+        "citation": "R.I. Gen. Laws \u00a7 33-5-5 (Execution of wills)",
+        "url": "https://webserver.rilegislature.gov/Statutes/TITLE33/33-5/33-5-5.htm"
+      }
+    ]
   },
   {
     "state": "South Carolina",
@@ -2879,7 +3181,25 @@
       "Utah Code 75-2-1001 et seq. (Electronic wills)"
     ],
     "last_researched": "2026-03-24",
-    "sourcePendingSince": "2026-11-27"
+    "sourcePendingSince": "2026-11-27",
+    "statute_sources": [
+      {
+        "citation": "Utah Code 75-2-501 (Who may make a will)",
+        "url": "https://le.utah.gov/xcode/Title75/Chapter2/C75-2-S501_1800010118000101.html"
+      },
+      {
+        "citation": "Utah Code 75-2-502 (Execution; witnessed wills; holographic wills)",
+        "url": "https://le.utah.gov/xcode/Title75/Chapter2/C75-2-S502_1800010118000101.html"
+      },
+      {
+        "citation": "Utah Code 75-2-504 (Self-proved will)",
+        "url": "https://le.utah.gov/xcode/Title75/Chapter2/C75-2-S504_1800010118000101.html"
+      },
+      {
+        "citation": "Utah Code 75-2-202 (Elective share)",
+        "url": "https://le.utah.gov/xcode/Title75/Chapter2/C75-2-S202_1800010118000101.html"
+      }
+    ]
   },
   {
     "state": "Vermont",
@@ -2936,7 +3256,13 @@
       "14 V.S.A. \u00a7 319 (Waiver of will)"
     ],
     "last_researched": "2026-03-24",
-    "sourcePendingSince": "2026-11-27"
+    "sourcePendingSince": "2026-11-27",
+    "statute_sources": [
+      {
+        "citation": "14 V.S.A. \u00a7 1 (Who may make a will)",
+        "url": "https://legislature.vermont.gov/statutes/section/14/001/00001"
+      }
+    ]
   },
   {
     "state": "Virginia",
@@ -3229,7 +3555,29 @@
       "Wis. Stat. Ch. 766 (Marital Property Act)"
     ],
     "last_researched": "2026-03-24",
-    "sourcePendingSince": "2026-11-27"
+    "sourcePendingSince": "2026-11-27",
+    "statute_sources": [
+      {
+        "citation": "Wis. Stat. \u00a7 853.01 (Who may make a will)",
+        "url": "https://docs.legis.wisconsin.gov/statutes/statutes/853/i/01"
+      },
+      {
+        "citation": "Wis. Stat. \u00a7 853.03 (Execution of wills)",
+        "url": "https://docs.legis.wisconsin.gov/document/statutes/2013/853.03(1)"
+      },
+      {
+        "citation": "Wis. Stat. \u00a7 853.04 (Self-proved wills)",
+        "url": "https://docs.legis.wisconsin.gov/statutes/statutes/853"
+      },
+      {
+        "citation": "Wis. Stat. \u00a7 853.11 (Revocation)",
+        "url": "https://docs.legis.wisconsin.gov/statutes/statutes/853/I/11"
+      },
+      {
+        "citation": "Wis. Stat. \u00a7 861.02 (Elective share)",
+        "url": "https://docs.legis.wisconsin.gov/statutes/statutes/861/II/02"
+      }
+    ]
   },
   {
     "state": "Wyoming",
