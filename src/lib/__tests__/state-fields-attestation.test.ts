@@ -60,17 +60,19 @@ test("attestation: acknowledgment (UPC) state recites signing or acknowledgment,
 // SN idhaw54 #5: pin every state's presence mode so a reworded data entry
 // cannot silently flip the will's attestation wording.
 const SPLIT = {
-  mutual: ["FL", "NM", "VT"],
-  testator: ["AR","CT","DC","DE","GA","IA","IL","IN","KS","KY","MD","MO","MS","NC","NH","NV","OH","OK","RI","TN","TX","VA","WA","WV"],
-  acknowledgment: ["AK","AL","AZ","CA","CO","HI","ID","LA","MA","ME","MI","MN","MT","ND","NE","NJ","NY","OR","PA","SC","SD","UT","WI","WY"],
+  // IDHAW-WRONG-LAW-P0: KY to mutual (KRS 394.040 "in the presence of each other"); PA to testator
+  // (20 Pa.C.S. 2502(2),(3): a will signed by mark or by another needs two witnesses in the testator's presence).
+  mutual: ["FL", "KY", "NM", "VT"],
+  testator: ["AR","CT","DC","DE","GA","IA","IL","IN","KS","MD","MO","MS","NC","NH","NV","OH","OK","PA","RI","TN","TX","VA","WA","WV"],
+  acknowledgment: ["AK","AL","AZ","CA","CO","HI","ID","LA","MA","ME","MI","MN","MT","ND","NE","NJ","NY","OR","SC","SD","UT","WI","WY"],
 } as const;
-test("attestation: all states pinned to the 3 mutual / 24 testator / 24 acknowledgment split", () => {
+test("attestation: all states pinned to the 4 mutual / 24 testator / 23 acknowledgment split", () => {
   const got: Record<string, string[]> = { mutual: [], testator: [], acknowledgment: [] };
   for (const s of getAllStates()) got[presenceMode(s.witness_requirements.presence_rules)].push(s.abbreviation);
   for (const k of Object.keys(SPLIT) as (keyof typeof SPLIT)[]) {
     assert.deepEqual(got[k].sort(), [...SPLIT[k]].sort(), k);
   }
-  assert.deepEqual([got.mutual.length, got.testator.length, got.acknowledgment.length], [3, 24, 24]);
+  assert.deepEqual([got.mutual.length, got.testator.length, got.acknowledgment.length], [4, 24, 23]);
 });
 
 // SN idhaw54 #6: the self-proving affidavit must not swear to more presence
