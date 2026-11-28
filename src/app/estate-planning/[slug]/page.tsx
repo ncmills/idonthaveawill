@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { buildOpenGraph } from "@/lib/og";
+import CorrectionNotice from "@/components/shared/CorrectionNotice";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getAllStates } from "@/lib/stateData";
@@ -133,6 +134,8 @@ export default async function EstatePlanningStatePage({ params }: Props) {
           <span className="mx-2">/</span>
           <span className="text-gray-700">{state.state}</span>
         </nav>
+
+        <CorrectionNotice abbreviation={state.abbreviation} stateName={state.state} />
 
         <h1 className="font-[family-name:var(--font-display)] text-3xl md:text-4xl font-medium text-[var(--color-ink)] tracking-[-0.01em]">
           Estate Planning in {state.state}
