@@ -12,6 +12,7 @@ import EmailCapture from "@/components/will/EmailCapture";
 import { sendAnonymizedStats } from "@/lib/analytics";
 import { trackWillGenerated, trackResultShown, trackFormError } from "@/lib/tracking";
 import { getStateNameByAbbr, getStateSlim } from "@/lib/stateDataClient";
+import { validityLine } from "@/lib/validityLine";
 import Link from "next/link";
 import { Suspense } from "react";
 
@@ -72,7 +73,7 @@ function ReviewContent() {
     );
   }
 
-  const witnessCount = (answers?.state && getStateSlim(answers.state)?.witnessCount) || 0;
+  const stateSlim = answers?.state ? getStateSlim(answers.state) : undefined;
 
   return (
     <div>
@@ -85,9 +86,7 @@ function ReviewContent() {
               Your will is ready.
             </h1>
             <p className="mt-2 text-[15px] text-[var(--color-ink)]">
-              {witnessCount > 0
-                ? `It becomes valid only after you sign it with ${witnessCount} witness${witnessCount !== 1 ? "es" : ""}. Steps are below.`
-                : "It becomes valid only after you sign it. Steps are below."}
+              {stateSlim ? validityLine(stateSlim) : "It becomes valid only after you sign it. Steps are below."}
             </p>
             <p className="mt-2 font-[family-name:var(--font-display)] italic text-[16px] text-[var(--color-ink-soft)]">
               Review it below, then follow the steps to make it official.
