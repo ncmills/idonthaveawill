@@ -880,7 +880,7 @@
     },
     "electronic_wills": {
       "recognized": true,
-      "notes": "Idaho adopted the Uniform Electronic Wills Act (Idaho Code 15-2-1101 through 15-2-1111). Electronic wills must be readable as text, electronically signed by the testator, and witnessed by at least two persons"
+      "notes": "Idaho adopted the Uniform Electronic Wills Act (Idaho Code 15-2-1101 through 15-2-1111). An electronic will must be a tamper-evident electronic record readable as text at signing, signed by the testator (or by another individual in the testator's name, in the testator's physical presence and at the testator's direction), and signed in the testator's physical or electronic presence by at least two witnesses, each a resident of a state at the time of signing (Idaho Code 15-2-1105)"
     },
     "holographic_wills": {
       "recognized": true,
@@ -1269,7 +1269,7 @@
     },
     "self_proving_affidavit": {
       "available": true,
-      "requirements": "A notarial testament is executed before a notary public in the presence of two witnesses and signed by the testator, each witness, and the notary (La. C.C. art. 1576). No separate affidavit needed"
+      "requirements": "A notarial testament is executed before a notary public in the presence of two witnesses and signed by the testator, each witness, and the notary (La. C.C. art. 1576)"
     },
     "electronic_wills": {
       "recognized": false,
