@@ -477,24 +477,8 @@
     "sourcePendingSince": "2026-11-27",
     "statute_sources": [
       {
-        "citation": "Conn. Gen. Stat. \u00a7 45a-250 (Who may make a will)",
-        "url": "https://www.cga.ct.gov/2023/pub/chap_802a.htm"
-      },
-      {
-        "citation": "Conn. Gen. Stat. \u00a7 45a-251 (Execution of wills)",
-        "url": "https://www.cga.ct.gov/2023/pub/chap_802a.htm"
-      },
-      {
-        "citation": "Conn. Gen. Stat. \u00a7 45a-257 (Revocation of wills)",
-        "url": "https://www.cga.ct.gov/2023/pub/chap_802a.htm"
-      },
-      {
         "citation": "Conn. Gen. Stat. \u00a7 45a-285 (Self-proved wills)",
         "url": "https://www.cga.ct.gov/2025/pub/chap_802b.htm"
-      },
-      {
-        "citation": "Conn. Gen. Stat. \u00a7 45a-436 (Elective share)",
-        "url": "https://www.cga.ct.gov/2019/pub/chap_802b.htm"
       }
     ]
   },
@@ -714,23 +698,23 @@
       },
       {
         "citation": "Fla. Stat. \u00a7 732.502 (Execution of wills)",
-        "url": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0700-0799%2F0732%2FSections%2F0732.502.html"
+        "url": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0700-0799/0732/Sections/0732.502.html"
       },
       {
         "citation": "Fla. Stat. \u00a7 732.503 (Self-proved wills)",
-        "url": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&Search_String=&URL=0700-0799%2F0732%2FSections%2F0732.503.html&amp=&amp="
+        "url": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0700-0799/0732/Sections/0732.503.html"
       },
       {
         "citation": "Fla. Stat. \u00a7 732.504 (Interested witnesses)",
-        "url": "https://www.flsenate.gov/Laws/Statutes/2025/Chapter732/PART_V"
+        "url": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0700-0799/0732/Sections/0732.504.html"
       },
       {
         "citation": "Fla. Stat. \u00a7 732.505 (Revocation)",
-        "url": "https://www.flsenate.gov/Laws/Statutes/2025/Chapter732/PART_V"
+        "url": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0700-0799/0732/Sections/0732.505.html"
       },
       {
         "citation": "Fla. Stat. \u00a7 732.2065 (Elective share)",
-        "url": "https://www.leg.state.fl.us/Statutes/index.cfm?App_mode=Display_Statute&Search_String=&URL=0700-0799%2F0732%2FSections%2F0732.2065.html"
+        "url": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0700-0799/0732/Sections/0732.2065.html"
       }
     ],
     "sourcePendingSince": "2026-11-27"
@@ -1132,13 +1116,7 @@
       "Iowa Code \u00a7 633.238 (Elective share)"
     ],
     "last_researched": "2026-03-24",
-    "sourcePendingSince": "2026-11-27",
-    "statute_sources": [
-      {
-        "citation": "Iowa Code \u00a7 633.284 (Revocation)",
-        "url": "https://www.legis.iowa.gov/DOCS/IACODE/2001/633/284.html"
-      }
-    ]
+    "sourcePendingSince": "2026-11-27"
   },
   {
     "state": "Kansas",
@@ -2409,7 +2387,7 @@
     "statute_sources": [
       {
         "citation": "N.C.G.S. \u00a7 31-1 (Who may make a will)",
-        "url": "https://www.ncleg.gov/Laws/GeneralStatuteSections/Chapter31"
+        "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_31/GS_31-1.html"
       },
       {
         "citation": "N.C.G.S. \u00a7 31-3.3 (Attested written will)",
@@ -2417,15 +2395,15 @@
       },
       {
         "citation": "N.C.G.S. \u00a7 31-3.4 (Holographic will)",
-        "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/PDF/BySection/Chapter_31/GS_31-3.4.pdf"
+        "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_31/GS_31-3.4.html"
       },
       {
         "citation": "N.C.G.S. \u00a7 31-3.5 (Nuncupative will)",
-        "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/PDF/BySection/Chapter_31/GS_31-3.5.pdf"
+        "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_31/GS_31-3.5.html"
       },
       {
         "citation": "N.C.G.S. \u00a7 31-5.1 (Revocation)",
-        "url": "https://www.ncleg.gov/enactedlegislation/statutes/pdf/bysection/chapter_31/gs_31-5.1.pdf"
+        "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_31/GS_31-5.1.html"
       },
       {
         "citation": "N.C.G.S. \u00a7 31-10 (Interested witnesses)",
@@ -3561,14 +3539,6 @@
       {
         "citation": "Wis. Stat. \u00a7 853.01 (Who may make a will)",
         "url": "https://docs.legis.wisconsin.gov/statutes/statutes/853/i/01"
-      },
-      {
-        "citation": "Wis. Stat. \u00a7 853.03 (Execution of wills)",
-        "url": "https://docs.legis.wisconsin.gov/document/statutes/2013/853.03(1)"
-      },
-      {
-        "citation": "Wis. Stat. \u00a7 853.04 (Self-proved wills)",
-        "url": "https://docs.legis.wisconsin.gov/statutes/statutes/853"
       },
       {
         "citation": "Wis. Stat. \u00a7 853.11 (Revocation)",
