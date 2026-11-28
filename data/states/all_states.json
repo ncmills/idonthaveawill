@@ -597,7 +597,7 @@
       ],
       "notes": "DC Code 18-109(a). A will or codicil, or a part of it, can be revoked only by (1) a later will, codicil, or other writing declaring the revocation, executed as provided by 18-103 or 18-107; (2) a physical act (burning, tearing, cancelling, or obliterating) with intent to revoke, by the testator or by another person in the testator's presence and by the testator's express direction and consent; or by implication of law. Partial revocation is permitted. Revival (18-109(b)): a revoked will or codicil can be revived only by re-execution or by a codicil executed as a will must be, and only to the extent an intention to revive is shown."
     },
-    "special_provisions": "DC is a separate property jurisdiction. Provides an elective share for the surviving spouse. A will or codicil can be revoked by a later will, codicil or other writing declaring the revocation, executed as a will must be, or by burning, tearing, cancelling or obliterating it with intent to revoke, by the testator or by another person in the testator's presence and by the testator's express direction and consent (DC Code 18-109(a)). DC's interested witness rule is strict: devises to attesting witnesses are void under DC Code 18-105. DC adopted the Uniform Electronic Wills Amendment Act of 2022 (D.C. Law 24-296). Nuncupative wills permitted only for military personnel and mariners, with a 10-day writing requirement",
+    "special_provisions": "DC is a separate property jurisdiction. Provides an elective share for the surviving spouse. A will or codicil can be revoked by a later will, codicil or other writing declaring the revocation, executed as a will must be, or by burning, tearing, cancelling or obliterating it with intent to revoke, by the testator or by another person in the testator's presence and by the testator's express direction and consent (DC Code 18-109(a)). A gift in a will to an attesting witness is void as to that witness, except that a witness who would inherit if the will failed keeps the gift up to their intestate share (DC Code 18-104(a), (b)). DC adopted the Uniform Electronic Wills Amendment Act of 2022 (D.C. Law 24-296). Nuncupative (oral) wills are valid only for a person in actual military or naval service or a mariner at sea, only for personal property, only during the last illness, proved by at least 2 witnesses, and the substance must be put in writing within 10 days (DC Code 18-107)",
     "statute_citations": [
       "DC Code 18-102 (Who may make a will)",
       "DC Code 18-103 (Execution of written will; attestation)",
@@ -663,7 +663,7 @@
     },
     "electronic_wills": {
       "recognized": true,
-      "notes": "Florida adopted electronic wills in ch. 2019-71, Laws of Fla., effective January 1, 2020, except that the execution rules (Fla. Stat. \u00a7 732.522) took effect July 1, 2020 (Fla. Stat. \u00a7\u00a7 732.521-732.526). Electronic wills must be in an electronic record, electronically signed by the testator, and witnessed by two persons who may be present by audio-video communication if supervised by a notary public (Fla. Stat. \u00a7 117.285)"
+      "notes": "Florida adopted electronic wills in ch. 2019-71, Laws of Fla., effective January 1, 2020, except that the execution rules (Fla. Stat. \u00a7 732.522) took effect July 1, 2020 (Fla. Stat. \u00a7\u00a7 732.521-732.526). An electronic will is executed with an electronic signature. Witnesses may be present by audio-video communication only as part of an online notarization session supervised by an online notary public (Fla. Stat. \u00a7\u00a7 732.522(2), 117.285); if fewer than two witnesses are physically present, a vulnerable adult cannot use remote witnesses (Fla. Stat. \u00a7 117.285(5))"
     },
     "holographic_wills": {
       "recognized": false,
@@ -787,7 +787,7 @@
     "abbreviation": "HI",
     "minimum_age": {
       "standard": 18,
-      "exceptions": "No statutory exceptions for minors: a person must be eighteen or older and of sound mind to make a will (HRS 560:2-501)"
+      "exceptions": "HRS 560:2-501 sets the age at eighteen with no minor exception; separately, HRS 577-25 treats a minor emancipated by a valid marriage or a family-court declaration as having the rights and responsibilities of an adult, which may include making a will (not stated expressly in either statute)"
     },
     "testamentary_capacity": "The testator must be of sound mind: understand the nature and extent of their property, know the natural beneficiaries of their estate, and comprehend the testamentary act",
     "writing_requirement": "Must be in writing on paper. Can be typed, printed, or handwritten",
@@ -1111,7 +1111,7 @@
       ],
       "notes": "Iowa Code \u00a7 633.284"
     },
-    "special_provisions": "Iowa is a separate property/common law state. Surviving spouse has an elective share made up of one-third in value of the real property the decedent held at any time during the marriage (unless sold on execution or judicial sale, or relinquished by the spouse in writing), the decedent's exempt personal property as head of a family, one-third of the personal property not needed for debts and charges, and one-third of property in a trust the decedent created and could still revoke at death, not needed for debts and charges (Iowa Code \u00a7 633.238). Iowa has a state inheritance tax (rates vary by relationship)",
+    "special_provisions": "Iowa is a separate property/common law state. Surviving spouse has an elective share made up of one-third in value of the real property the decedent held at any time during the marriage (unless sold on execution or judicial sale, or relinquished by the spouse in writing), the decedent's exempt personal property as head of a family, one-third of the personal property not needed for debts and charges, and one-third of property in a trust the decedent created and could still revoke at death (or gave up that power within one year before death), not needed for debts and charges (Iowa Code \u00a7 633.238). Iowa's inheritance tax does not apply to estates of people who die on or after January 1, 2025 (Iowa Code \u00a7 450.98)",
     "statute_citations": [
       "Iowa Code \u00a7 633.264 (Who may make a will)",
       "Iowa Code \u00a7 633.279 (Execution of wills; self-proving)",
@@ -1407,7 +1407,7 @@
     },
     "self_proving_affidavit": {
       "available": false,
-      "requirements": "Maryland does not use the traditional self-proving affidavit. Witnesses must testify under oath or provide affidavits during probate. For an electronic or remotely witnessed will signed with a supervising attorney, the certified will must include the testator's acknowledgment and the witnesses' affidavits before a notary public (Md. Code, Est. & Trusts \u00a7 4-102(c)(5))"
+      "requirements": "Maryland does not use the traditional self-proving affidavit. Witnesses must testify under oath or provide affidavits during probate. For an electronic or remotely witnessed will signed with a supervising attorney, the certified will must include the testator's acknowledgment and the witnesses' affidavits made before a notary public or before the supervising attorney (Md. Code, Est. & Trusts \u00a7 4-102(c)(5)(iii))"
     },
     "electronic_wills": {
       "recognized": true,
@@ -1543,7 +1543,7 @@
     },
     "self_proving_affidavit": {
       "available": true,
-      "requirements": "The testator acknowledges the will and the 2 witnesses make sworn statements, each before an officer authorized to administer oaths (such as a notary public), evidenced by the officer's certificate under official seal. This can be done at signing or at any time after the will is signed (MCL 700.2504(1), (2))"
+      "requirements": "The testator acknowledges the will and the 2 witnesses make sworn statements, each before an officer authorized to administer oaths (such as a notary public), evidenced by the officer's certificate under official seal. This can be done at signing or at any time after the will is signed (MCL 700.2504(1), (2)). Instead of sworn statements before an officer, the testator and witnesses may sign a dated written statement, not sworn, that begins \"I certify (or declare) under penalty for perjury under the law of the state of Michigan that...\" and states the facts of the signing (MCL 700.2504(5))"
     },
     "electronic_wills": {
       "recognized": false,
@@ -1749,7 +1749,7 @@
       "standard": 18,
       "exceptions": "A minor emancipated by adjudication, marriage, or entry into active military duty may make a will (Mo. Rev. Stat. \u00a7 474.310)"
     },
-    "testamentary_capacity": "The testator must be of sound mind and 18 years of age or older, or an emancipated minor (Mo. Rev. Stat. \u00a7 474.310)",
+    "testamentary_capacity": "The testator must be of sound mind and 18 years of age or older, or a minor emancipated by adjudication, marriage, or entry into active military duty (Mo. Rev. Stat. \u00a7 474.310)",
     "writing_requirement": "Must be in writing. Can be typed, printed, or handwritten",
     "signature_requirement": {
       "testator_must_sign": true,
@@ -2101,7 +2101,7 @@
     },
     "electronic_wills": {
       "recognized": false,
-      "notes": "New Hampshire does not allow electronic wills (RSA 551:2, III(b))"
+      "notes": "New Hampshire has no electronic wills statute; RSA 551:2, III(b) says its remote-witnessing rule does not allow an electronic will (RSA 551:2, III(b))"
     },
     "holographic_wills": {
       "recognized": false,
@@ -2601,7 +2601,7 @@
     },
     "self_proving_affidavit": {
       "available": true,
-      "requirements": "The testator acknowledges the will and the witnesses sign affidavits before an officer authorized to take acknowledgments and administer oaths, at signing or any later time while the testator and witnesses are alive (84 Okla. Stat. \u00a7 55(5))"
+      "requirements": "Can be made self-proved at signing or any later time while the testator and witnesses are alive, in either of two ways: (a) the testator acknowledges the will and the witnesses sign affidavits before an officer authorized to take acknowledgments and administer oaths; or (b) the testator and witnesses sign written declarations in the statutory form under penalty of perjury, with no officer needed (84 Okla. Stat. \u00a7 55(5))"
     },
     "electronic_wills": {
       "recognized": false,
@@ -2847,7 +2847,7 @@
     },
     "nuncupative_wills": {
       "recognized": true,
-      "notes": "Recognized in limited circumstances: a soldier or airman in actual military service, or a mariner or sailor at sea, may dispose of personal estate by will as he or she might heretofore have done (R.I. Gen. Laws \u00a7 33-5-6)"
+      "notes": "Rhode Island has no statute expressly authorizing oral wills. R.I. Gen. Laws \u00a7 33-5-6 lets a soldier or airman in actual military service, or a mariner or sailor at sea, dispose of personal estate by will as he or she might heretofore have done."
     },
     "revocation": {
       "methods": [
@@ -2857,7 +2857,7 @@
       ],
       "notes": "R.I. Gen. Laws \u00a7 33-5-10"
     },
-    "special_provisions": "Rhode Island is a separate property/common law state. Rhode Island abolished dower and curtesy (R.I. Gen. Laws \u00a7 33-25-1). Instead, a surviving spouse may renounce the will within six months after the fiduciary's qualification is first published and claim a life estate in the real estate the decedent owned in fee simple at death (R.I. Gen. Laws \u00a7\u00a7 33-25-2, 33-25-4)",
+    "special_provisions": "Rhode Island is a separate property/common law state. Rhode Island abolished dower and curtesy (R.I. Gen. Laws \u00a7 33-25-1). Instead, a surviving spouse receives a life estate in the real estate the decedent owned in fee simple at death, except real estate the decedent conveyed by a deed recorded before death (R.I. Gen. Laws \u00a7 33-25-2). If the will leaves the spouse any gift, that gift bars the life estate unless, within six months after the fiduciary's qualification is first published, the spouse files a written statement in the probate court waiving the gift and claiming the life estate (R.I. Gen. Laws \u00a7 33-25-4)",
     "statute_citations": [
       "R.I. Gen. Laws \u00a7 33-5-2 (Who may make a will)",
       "R.I. Gen. Laws \u00a7 33-5-5 (Execution of wills)",
@@ -3075,7 +3075,7 @@
       "count": 2,
       "qualifications": "Must be credible witnesses who are at least 14 years of age",
       "presence_rules": "Witnesses must subscribe their names to the will in their own handwriting in the testator's presence (Tex. Est. Code 251.051)",
-      "interested_witness_rules": "An interested witness does not automatically invalidate the will. However, a gift to a beneficiary who is also a subscribing witness is void if the will cannot be otherwise established, unless at least one disinterested, credible person corroborates the witness's testimony; even then the witness keeps as much of their intestate share as does not exceed the gift (Tex. Est. Code 254.002)"
+      "interested_witness_rules": "An interested witness does not automatically invalidate the will. However, if a beneficiary is also a subscribing witness and the will cannot be otherwise established, the gift to that witness is void, although the witness still receives as much of their intestate share as does not exceed the gift. The gift is not void if at least one disinterested, credible person testifies that the witness's testimony is true and correct (Tex. Est. Code 254.002)"
     },
     "notarization": {
       "required": false,
