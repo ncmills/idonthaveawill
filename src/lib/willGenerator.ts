@@ -2,6 +2,7 @@ import type { WillAnswers, GeneratedWill, WillArticle } from "./types";
 import { getStateByAbbreviation, isCommunityPropertyState } from "./stateData";
 import { generateLouisianaWill } from "./louisiana";
 import { generateExecutionChecklist } from "./executionChecklist";
+import { attestationWitnessClause } from "./attestation";
 
 export function generateWill(answers: WillAnswers): GeneratedWill {
   const stateReqs = getStateByAbbreviation(answers.state);
@@ -223,9 +224,7 @@ ${fullName}, Testator`;
   const witnessCount = stateReqs.witness_requirements.count;
   let witnessBlock = "";
   if (witnessCount > 0) {
-    const presenceRules = stateReqs.witness_requirements.presence_rules.toLowerCase();
-    const requiresMutualPresence = presenceRules.includes("presence of each other") || presenceRules.includes("of each other");
-    witnessBlock = `\nATTESTATION CLAUSE\n\nThe foregoing instrument was signed, published, and declared by the above-named Testator, ${fullName}, as their Last Will and Testament, in our presence, and we, at the Testator's request and in the Testator's presence${requiresMutualPresence ? " and in the presence of each other" : ""}, have subscribed our names as witnesses thereto. We declare under penalty of perjury that the foregoing is true and correct.\n`;
+    witnessBlock = `\nATTESTATION CLAUSE\n\nThe foregoing instrument was signed, published, and declared by the above-named Testator, ${fullName}, as their Last Will and Testament, in our presence, and we, at the Testator's request${attestationWitnessClause(stateReqs)}, have subscribed our names as witnesses thereto. We declare under penalty of perjury that the foregoing is true and correct.\n`;
 
     for (let i = 1; i <= witnessCount; i++) {
       witnessBlock += `
