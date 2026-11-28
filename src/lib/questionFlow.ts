@@ -1,5 +1,13 @@
 import type { WillAnswers, StepDefinition } from "./types";
 
+/** True when any child is under 18 or has no DOB yet. Shared by the Guardians step and the will generator. */
+export function hasMinorOrUnknownChild(a: Pick<WillAnswers, "children">): boolean {
+  return a.children.some((c) => {
+    if (!c.dateOfBirth) return true;
+    return getAge(c.dateOfBirth) < 18;
+  });
+}
+
 export const ALL_STEPS: StepDefinition[] = [
   { id: "state", label: "Your State", component: "StateSelection" },
   { id: "personal", label: "About You", component: "PersonalInfo" },
@@ -13,11 +21,7 @@ export const ALL_STEPS: StepDefinition[] = [
     // a confirmed minor child, OR any child whose date-of-birth was left
     // blank (previously the step was silently skipped for blank DOBs, which
     // cut off users who typed a child in but didn't finish the DOB field).
-    condition: (a) =>
-      a.children.some((c) => {
-        if (!c.dateOfBirth) return true;
-        return getAge(c.dateOfBirth) < 18;
-      }),
+    condition: (a) => hasMinorOrUnknownChild(a),
   },
   { id: "executor", label: "Executor", component: "Executor" },
   { id: "bequests", label: "Specific Gifts", component: "SpecificBequests" },

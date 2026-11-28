@@ -1,7 +1,9 @@
 import type { WillAnswers, GeneratedWill, WillArticle } from "./types";
 import { getStateByAbbreviation, isCommunityPropertyState } from "./stateData";
 import { generateLouisianaWill } from "./louisiana";
+import { relationshipPhrase } from "./residuaryAlternate";
 import { generateExecutionChecklist } from "./executionChecklist";
+import { hasMinorOrUnknownChild } from "./questionFlow";
 
 export function generateWill(answers: WillAnswers): GeneratedWill {
   const stateReqs = getStateByAbbreviation(answers.state);
@@ -91,24 +93,27 @@ export function generateWill(answers: WillAnswers): GeneratedWill {
       const b = answers.residuaryBeneficiaries[0];
       content += `to ${b.name}, my ${b.relationship}. `;
       if (answers.residuaryAlternate?.name) {
-        content += `If ${b.name} predeceases me, I give my residuary estate to ${answers.residuaryAlternate.name}, my ${answers.residuaryAlternate.relationship}. `;
+        content += `If ${b.name} predeceases me, I give my residuary estate to ${answers.residuaryAlternate.name}${relationshipPhrase(answers.residuaryAlternate.relationship)}. `;
       }
     } else if (answers.residuaryType === "split") {
       content += "in the following shares: ";
       answers.residuaryBeneficiaries.forEach((b) => {
         content += `${b.percentage}% to ${b.name}, my ${b.relationship}; `;
       });
-      if (answers.residuaryAlternateRule === "split_among_others") {
+      const rule = answers.residuaryAlternateRule ?? "split_among_others";
+      if (rule === "split_among_others") {
         content += "If any named beneficiary predeceases me, their share shall be divided equally among the surviving beneficiaries named above. ";
-      } else if (answers.residuaryAlternateRule === "their_children") {
+      } else if (rule === "their_children") {
         content += "If any named beneficiary predeceases me, their share shall pass to their then-living descendants, per stirpes. ";
+      } else if (rule === "specific_person" && answers.residuaryAlternate?.name) {
+        content += `If any named beneficiary predeceases me, their share shall pass to ${answers.residuaryAlternate.name}${relationshipPhrase(answers.residuaryAlternate.relationship)}. `;
       }
     }
     articles.push({ heading: `ARTICLE ${toRoman(articleNum++)} — RESIDUARY ESTATE`, content });
   }
 
   // Article — Minor Children's Inheritance
-  if (answers.inheritanceAge && answers.inheritanceAge > 18) {
+  if (answers.inheritanceAge && answers.inheritanceAge > 18 && hasMinorOrUnknownChild(answers)) {
     const content = `Any property distributable to a beneficiary who has not yet attained the age of ${answers.inheritanceAge} years shall be held in trust by my Executor or a trustee appointed by the court for the benefit of such beneficiary. The trustee may use the income and principal of the trust for the beneficiary's health, education, maintenance, and support. When the beneficiary attains the age of ${answers.inheritanceAge} years, the remaining trust property shall be distributed to the beneficiary outright and free of trust.`;
     articles.push({ heading: `ARTICLE ${toRoman(articleNum++)} — MINOR BENEFICIARY PROVISIONS`, content });
   }
@@ -138,7 +143,7 @@ export function generateWill(answers: WillAnswers): GeneratedWill {
   }
 
   // Article — Guardian of Minor Children
-  if (answers.guardian?.name) {
+  if (answers.guardian?.name && hasMinorOrUnknownChild(answers)) {
     let content = `In the event that I am the sole surviving parent of my minor children, or if both parents are deceased, I nominate and appoint ${answers.guardian.name}, my ${answers.guardian.relationship}, of ${answers.guardian.cityState || "address on file"}, as guardian of the person and property of my minor children. `;
     if (answers.alternateGuardian?.name) {
       content += `If ${answers.guardian.name} is unable or unwilling to serve, I nominate ${answers.alternateGuardian.name}, my ${answers.alternateGuardian.relationship}, as alternate guardian. `;
