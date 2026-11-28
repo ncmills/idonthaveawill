@@ -140,7 +140,7 @@ export const CORRECTION_NOTICES: Record<string, CorrectionNotice> = {
   IN: {
     topic: "self-proved wills, gifts to a witness and minors in military service",
     sources: [
-      { label: "Ind. Code 29-1-5", url: "https://iga.in.gov/ic/2026/Title_29/Article_1/Chapter_5.pdf" },
+      { label: "Ind. Code title 29 (see 29-1-5)", url: "https://iga.in.gov/ic/2026/Title_29.html" },
     ],
   },
   SD: {
@@ -241,7 +241,7 @@ export const CORRECTION_NOTICES: Record<string, CorrectionNotice> = {
 };
 
 /**
- * Every other state: the review found errors in most states it checked (35 of the 51 checked so far on 2026-11-28), so
+ * Every other state: the review found errors in most states it checked (35 states confirmed by 2026-11-28; GA NJ LA OR NM WY MS not yet checked), so
  * until a state's full check and correction land, its pages carry this general notice. topic null
  * = general; the page's own statute citations link the official text.
  */
@@ -260,5 +260,10 @@ export function noticeFor(abbreviation: string): CorrectionNotice {
 export function noticeSentence(n: CorrectionNotice, stateName: string): string {
   return n.topic
     ? `Part of what it says about ${n.topic} in ${stateName} may be wrong. Check the official statute before relying on it:`
-    : `We are checking every state page against the official statutes. Check the official statute cited on this page before relying on it.`;
+    : `We are checking every state page against the official statutes. Check your state's official statute before relying on this page.`;
+}
+
+/** The bold lead: a listed state is being corrected; any other state is being checked. */
+export function noticeLead(n: CorrectionNotice): string {
+  return n.topic ? "We are correcting this page." : "We are checking this page.";
 }

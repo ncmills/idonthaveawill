@@ -6,7 +6,7 @@ import { getAllStates } from "@/lib/stateData";
 import { slugToState, stateToSlug, getStateUrl, getEstatePlanningUrl } from "@/lib/stateSlugs";
 import { COMMUNITY_PROPERTY_STATES } from "@/lib/types";
 import { getStateDeepDive } from "@/lib/stateDeepDives";
-import { noticeFor, noticeSentence } from "@/lib/correctionNotices";
+import { noticeFor, noticeLead, noticeSentence } from "@/lib/correctionNotices";
 
 interface Props {
   params: Promise<{ slug: string }>;
@@ -261,7 +261,7 @@ export default async function StatePage({ params }: Props) {
           className="mb-8 rounded-xl border-2 border-amber-500 bg-amber-50 p-4 text-[15px] leading-relaxed text-gray-900"
         >
           <p>
-            <strong>We are correcting this page.</strong> {noticeSentence(correction, state.state)}
+            <strong>{noticeLead(correction)}</strong> {noticeSentence(correction, state.state)}
           </p>
           {correction.sources.length > 0 && (
             <ul className="mt-2 list-disc pl-5">
