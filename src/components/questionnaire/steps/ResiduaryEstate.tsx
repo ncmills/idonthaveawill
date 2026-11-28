@@ -2,6 +2,7 @@
 
 import type { WillAnswers, ResiduaryBeneficiary } from "@/lib/types";
 import QuestionCard from "../QuestionCard";
+import { residuaryAlternateOptions, defaultResiduaryAlternateRule } from "@/lib/residuaryAlternate";
 
 interface Props {
   answers: WillAnswers;
@@ -26,7 +27,7 @@ export default function ResiduaryEstate({ answers, updateAnswers, onNext, onPrev
         residuaryBeneficiaries.every((b) => b.name.trim() !== "" && b.percentage > 0) &&
         total === 100 &&
         (answers.residuaryAlternateRule !== "specific_person" ||
-          !!residuaryAlternate?.name?.trim())
+          (residuaryAlternate?.name ?? "").trim() !== "")
       : false;
 
   function setSingle() {
@@ -39,12 +40,11 @@ export default function ResiduaryEstate({ answers, updateAnswers, onNext, onPrev
   function setSplit() {
     updateAnswers({
       residuaryType: "split",
+      residuaryAlternateRule: defaultResiduaryAlternateRule(answers.state),
       residuaryBeneficiaries: [
         { name: "", relationship: "", percentage: 50 },
         { name: "", relationship: "", percentage: 50 },
       ],
-      // The dropdown shows this as its default, so store it.
-      residuaryAlternateRule: answers.residuaryAlternateRule ?? "split_among_others",
     });
   }
 
@@ -168,18 +168,32 @@ export default function ResiduaryEstate({ answers, updateAnswers, onNext, onPrev
           <div>
             <h3 className="font-medium text-gray-700">If one of these people passes away before you?</h3>
             <select
-              value={answers.residuaryAlternateRule ?? "split_among_others"}
-              onChange={(e) => updateAnswers({ residuaryAlternateRule: e.target.value as WillAnswers["residuaryAlternateRule"] })}
+              value={answers.residuaryAlternateRule ?? defaultResiduaryAlternateRule(answers.state) ?? ""}
+              onChange={(e) => updateAnswers({ residuaryAlternateRule: (e.target.value || undefined) as WillAnswers["residuaryAlternateRule"] })}
               className="mt-2 iha-input bg-white"
             >
-              <option value="split_among_others">Split their share among the others</option>
-              <option value="their_children">Their share goes to their children</option>
-              <option value="specific_person">Name someone specific</option>
+              {residuaryAlternateOptions(answers.state).map((o) => (
+                <option key={o.value} value={o.value}>{o.label}</option>
+              ))}
             </select>
             {answers.residuaryAlternateRule === "specific_person" && (
-              <div className="mt-3 grid grid-cols-1 sm:grid-cols-2 gap-3">
-                <input type="text" placeholder="Full name" aria-label="Name of the person who receives the share" value={residuaryAlternate?.name ?? ""} onChange={(e) => updateAnswers({ residuaryAlternate: { name: e.target.value, relationship: residuaryAlternate?.relationship ?? "" } })} className="iha-input" />
-                <input type="text" placeholder="Relationship" aria-label="Relationship of the person who receives the share" value={residuaryAlternate?.relationship ?? ""} onChange={(e) => updateAnswers({ residuaryAlternate: { name: residuaryAlternate?.name ?? "", relationship: e.target.value } })} className="iha-input" />
+              <div className="mt-3 space-y-3">
+                <input
+                  type="text"
+                  placeholder="Full name"
+                  aria-label="Name of the person who receives the share"
+                  value={residuaryAlternate?.name ?? ""}
+                  onChange={(e) => updateAnswers({ residuaryAlternate: { name: e.target.value, relationship: residuaryAlternate?.relationship ?? "" } })}
+                  className="iha-input"
+                />
+                <input
+                  type="text"
+                  placeholder="Relationship"
+                  aria-label="Relationship of the person who receives the share"
+                  value={residuaryAlternate?.relationship ?? ""}
+                  onChange={(e) => updateAnswers({ residuaryAlternate: { name: residuaryAlternate?.name ?? "", relationship: e.target.value } })}
+                  className="iha-input"
+                />
               </div>
             )}
           </div>

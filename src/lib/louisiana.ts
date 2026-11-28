@@ -1,6 +1,6 @@
 import type { WillAnswers, GeneratedWill, WillArticle, StateRequirements } from "./types";
 import { generateExecutionChecklist } from "./executionChecklist";
-import { getAge } from "./questionFlow";
+import { getAge, hasMinorOrUnknownChild } from "./questionFlow";
 
 export function generateLouisianaWill(
   answers: WillAnswers,
@@ -90,20 +90,15 @@ export function generateLouisianaWill(
       answers.residuaryBeneficiaries.forEach((b) => {
         content += `${b.percentage}% to ${b.name}; `;
       });
-      const rule = answers.residuaryAlternateRule ?? "split_among_others";
-      if (rule === "split_among_others") {
-        content += "Should any named legatee predecease the Testator, that share shall be divided equally among the surviving legatees named above. ";
-      } else if (rule === "their_children") {
-        content += "Should any named legatee predecease the Testator, that share shall pass to the descendants of that legatee. ";
-      } else if (rule === "specific_person" && answers.residuaryAlternate?.name) {
-        content += `Should any named legatee predecease the Testator, that share shall pass to ${answers.residuaryAlternate.name}. `;
+      if (answers.residuaryAlternateRule === "specific_person" && answers.residuaryAlternate?.name) {
+        content += `Should any of the above legatees predecease the Testator, that share shall pass to ${answers.residuaryAlternate.name}. `;
       }
     }
     articles.push({ heading: `ARTICLE ${articleNum++} — UNIVERSAL LEGACY (RESIDUARY)`, content });
   }
 
   // Guardian
-  if (answers.guardian?.name) {
+  if (answers.guardian?.name && hasMinorOrUnknownChild(answers)) {
     let content = `The Testator nominates ${answers.guardian.name} as tutor of any minor children. `;
     if (answers.alternateGuardian?.name) {
       content += `Should ${answers.guardian.name} be unable or unwilling to serve, the Testator nominates ${answers.alternateGuardian.name} as alternate tutor. `;
@@ -138,7 +133,7 @@ export function generateLouisianaWill(
   }
 
   // Minor Children's Inheritance
-  if (answers.inheritanceAge && answers.inheritanceAge > 18) {
+  if (answers.inheritanceAge && answers.inheritanceAge > 18 && hasMinorOrUnknownChild(answers)) {
     const content = `Any property distributable to a beneficiary who has not yet attained the age of ${answers.inheritanceAge} years shall be held in trust by the Executor or a trustee appointed by the court for the benefit of such beneficiary. The trustee may use the income and principal of the trust for the beneficiary's health, education, maintenance, and support. When the beneficiary attains the age of ${answers.inheritanceAge} years, the remaining trust property shall be distributed to the beneficiary outright and free of trust.`;
     articles.push({ heading: `ARTICLE ${articleNum++} — MINOR BENEFICIARY PROVISIONS`, content });
   }

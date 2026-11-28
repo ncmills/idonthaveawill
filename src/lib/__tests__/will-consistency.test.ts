@@ -71,6 +71,16 @@ test("F2: Louisiana prints the split-residuary alternate too", () => {
   assert.match(t, /pass to Dana Roe/);
 });
 
+test("F2: Louisiana writes no uncited split/children residuary clause (SN idhaw52 veto; PR 55 rule)", () => {
+  for (const rule of [undefined, "split_among_others", "their_children"] as const) {
+    const t = text(base({ state: "LA", residuaryType: "split", residuaryAlternateRule: rule,
+      residuaryBeneficiaries: [{ name: "A", relationship: "friend", percentage: 70 }, { name: "B", relationship: "friend", percentage: 30 }] }));
+    assert.doesNotMatch(t, /divided equally among the surviving legatees/, String(rule));
+    assert.doesNotMatch(t, /descendants of that legatee/, String(rule));
+    assert.doesNotMatch(t, /Should any (named legatee|of the above legatees) predecease/, String(rule));
+  }
+});
+
 // F3
 test("F3: Florida prints no no-contest clause and the checklist says why; Texas still prints it", () => {
   const fl = generateWill(base({ state: "FL", includeNoContest: true }));
