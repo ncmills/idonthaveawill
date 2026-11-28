@@ -2,7 +2,7 @@
  * IDHAW-WRONG-LAW-P0 (CONTROL ruling, 2026-11-28): states where a context-free review against the
  * official statute text found this page states the law wrongly (REVIEW-1325/idhaw56.md section 2).
  * A notice sits at the top of each listed state page until its correction lands. Corrected and
- * independently audited on 2026-11-28 (PR 61, now the general notice): MO HI MI MN NC NH TX VA DC SD KS SC AK NV OK CT IL FL MT. Additive only:
+ * independently audited on 2026-11-28 (PR 61, now the general notice): MO HI MI MN NC NH TX VA DC SD KS SC AK NV OK CT IL FL MT NY. Additive only:
  * nothing on the page is removed by this file. Remove a state from this list in the same PR that
  * lands its correction, never before.
  */
@@ -92,13 +92,6 @@ export const CORRECTION_NOTICES: Record<string, CorrectionNotice> = {
     sources: [
       { label: "Md. Est. & Trusts § 4-102", url: "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=get&section=4-102&enactments=false" },
       { label: "Md. Est. & Trusts § 4-103", url: "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=get&section=4-103&enactments=false" },
-    ],
-  },
-  NY: {
-    topic: "self-proved wills, the electronic-wills date and oral wills",
-    sources: [
-      { label: "SCPA § 1406", url: "https://www.nysenate.gov/legislation/laws/SCP/1406" },
-      { label: "EPTL § 3-2.1", url: "https://www.nysenate.gov/legislation/laws/EPT/3-2.1" },
     ],
   },
   KY: {

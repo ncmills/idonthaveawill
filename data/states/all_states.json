@@ -2299,7 +2299,7 @@
     },
     "self_proving_affidavit": {
       "available": true,
-      "requirements": "The attesting witnesses (not the testator) may sign an affidavit before an officer authorized to administer oaths, which the court accepts as though their testimony had been taken before the court (SCPA \u00a7 1406). A properly drafted attestation clause creates a presumption of due execution (EPTL \u00a7 3-2.1)"
+      "requirements": "The attesting witnesses (not the testator) may sign an affidavit before an officer authorized to administer oaths, at the testator's request or after the testator's death. The court accepts it as though their testimony had been taken before the court, unless a party objects or the court requires the witnesses to be produced (SCPA \u00a7 1406)."
     },
     "electronic_wills": {
       "recognized": true,
