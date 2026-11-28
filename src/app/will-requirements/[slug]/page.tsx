@@ -6,6 +6,7 @@ import { getAllStates } from "@/lib/stateData";
 import { slugToState, stateToSlug, getStateUrl, getEstatePlanningUrl } from "@/lib/stateSlugs";
 import { COMMUNITY_PROPERTY_STATES } from "@/lib/types";
 import { getStateDeepDive } from "@/lib/stateDeepDives";
+import { getCorrectionNotice } from "@/lib/correctionNotices";
 
 interface Props {
   params: Promise<{ slug: string }>;
@@ -120,6 +121,7 @@ export default async function StatePage({ params }: Props) {
   const isCommunity = COMMUNITY_PROPERTY_STATES.includes(state.abbreviation);
   const allStates = getAllStates();
   const deepDive = getStateDeepDive(state.abbreviation);
+  const correction = getCorrectionNotice(state.abbreviation);
 
   // Featured-states "Related states" surface = the states that have an editorial
   // deep dive in stateDeepDives.ts (unique, non-templated content we are actively
@@ -252,6 +254,29 @@ export default async function StatePage({ params }: Props) {
           <span className="mx-2">/</span>
           <span className="text-gray-700">{state.state}</span>
         </nav>
+
+        {correction && (
+          <div
+            role="note"
+            data-testid="correction-notice"
+            className="mb-8 rounded-xl border-2 border-amber-500 bg-amber-50 p-4 text-[15px] leading-relaxed text-gray-900"
+          >
+            <p>
+              <strong>We are correcting this page.</strong> Part of what it says about{" "}
+              {correction.topic} in {state.state} may be wrong. Check the official statute
+              before relying on it:
+            </p>
+            <ul className="mt-2 list-disc pl-5">
+              {correction.sources.map((s) => (
+                <li key={s.url}>
+                  <a href={s.url} target="_blank" rel="noopener" className="underline break-words">
+                    {s.label}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </div>
+        )}
 
         <h1 className="font-[family-name:var(--font-display)] text-3xl md:text-4xl font-medium text-[var(--color-ink)] tracking-[-0.01em]">
           How to Make a Valid Will in {state.state}
