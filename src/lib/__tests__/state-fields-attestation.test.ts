@@ -2,7 +2,8 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import { generateWill } from "../willGenerator";
 import { generateExecutionChecklist } from "../executionChecklist";
-import { getStateByAbbreviation } from "../stateData";
+import { getStateByAbbreviation, getAllStates } from "../stateData";
+import { presenceMode } from "../attestation";
 import { EMPTY_ANSWERS } from "../types";
 import type { WillAnswers } from "../types";
 
@@ -36,7 +37,7 @@ test("every state's capacity, writing, proxy-signing, holographic, e-will, nuncu
     for (const field of [s.testamentary_capacity, s.writing_requirement, s.holographic_wills.notes, s.electronic_wills.notes, s.nuncupative_wills.notes]) {
       assert.ok(text.includes(field), `${abbr} missing: ${field.slice(0, 40)}`);
     }
-    assert.ok(text.includes(s.signature_requirement.proxy_signing_allowed ? s.signature_requirement.proxy_signing_rules : "does not allow someone else to sign"));
+    assert.ok(text.includes(s.signature_requirement.proxy_signing_rules.replace(/\.+$/, "")), `${abbr} missing proxy_signing_rules`);
   }
 });
 
@@ -54,4 +55,53 @@ test("attestation: acknowledgment (UPC) state recites signing or acknowledgment,
   const t = attest("CA");
   assert.match(t, /at the Testator's request and after witnessing the Testator's signing or the Testator's acknowledgment of the signature or of the will, have subscribed/);
   assert.doesNotMatch(t, /in the Testator's presence, have subscribed/);
+});
+
+// SN idhaw54 #5: pin every state's presence mode so a reworded data entry
+// cannot silently flip the will's attestation wording.
+const SPLIT = {
+  mutual: ["FL", "NM", "VT"],
+  testator: ["AR","CT","DC","DE","GA","IA","IL","IN","KS","KY","MD","MO","MS","NC","NH","NV","OH","OK","RI","TN","TX","VA","WA","WV"],
+  acknowledgment: ["AK","AL","AZ","CA","CO","HI","ID","LA","MA","ME","MI","MN","MT","ND","NE","NJ","NY","OR","PA","SC","SD","UT","WI","WY"],
+} as const;
+test("attestation: all states pinned to the 3 mutual / 24 testator / 24 acknowledgment split", () => {
+  const got: Record<string, string[]> = { mutual: [], testator: [], acknowledgment: [] };
+  for (const s of getAllStates()) got[presenceMode(s.witness_requirements.presence_rules)].push(s.abbreviation);
+  for (const k of Object.keys(SPLIT) as (keyof typeof SPLIT)[]) {
+    assert.deepEqual(got[k].sort(), [...SPLIT[k]].sort(), k);
+  }
+  assert.deepEqual([got.mutual.length, got.testator.length, got.acknowledgment.length], [3, 24, 24]);
+});
+
+// SN idhaw54 #6: the self-proving affidavit must not swear to more presence
+// than the attestation clause recites.
+const affidavit = (abbr: string) => generateWill(answers(abbr)).selfProvingAffidavit ?? "";
+test("affidavit follows the same per-state presence rule as the attestation clause", () => {
+  for (const s of getAllStates()) {
+    const a = affidavit(s.abbreviation);
+    if (!a) continue;
+    const mode = presenceMode(s.witness_requirements.presence_rules);
+    if (mode === "mutual") assert.match(a, /in the presence of each other/, s.abbreviation);
+    else assert.doesNotMatch(a, /each other/, s.abbreviation);
+    if (mode === "acknowledgment") {
+      assert.match(a, /after witnessing the Testator's signing or the Testator's acknowledgment/, s.abbreviation);
+      assert.doesNotMatch(a, /in the presence and at the request of the Testator/, s.abbreviation);
+    }
+  }
+  assert.match(affidavit("CA"), /acknowledgment/);
+});
+
+// SN idhaw54 #3/#4: proxy fallback restored, no "..", no stray capital "Another".
+test("checklist: proxy fallback always shown; no double periods or mid-sentence capitals", () => {
+  for (const s of getAllStates()) {
+    const item = generateExecutionChecklist(s, answers(s.abbreviation)).find((i) => i.title.startsWith("What "));
+    if (!item) continue;
+    const text = [item.requirement, item.howTo].join(" ");
+    assert.ok(text.includes(s.signature_requirement.proxy_signing_rules.replace(/\.+$/, "")), `${s.abbreviation} proxy rules`);
+    assert.doesNotMatch(text, /\.\./, `${s.abbreviation} has ..`);
+    assert.doesNotMatch(text, /, Another person/, `${s.abbreviation} stray capital`);
+    assert.doesNotMatch(text, /[a-z] (Electronic|Oral) wills:/, `${s.abbreviation} run-on join`);
+  }
+  const ct = generateExecutionChecklist(getStateByAbbreviation("CT")!, answers("CT")).find((i) => i.title.startsWith("What "))!;
+  assert.match(ct.requirement, /any mark of the testator satisfies the subscription requirement/);
 });

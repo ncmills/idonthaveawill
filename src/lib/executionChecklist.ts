@@ -291,19 +291,27 @@ export function generateExecutionChecklist(
   // treated. Every sentence below is the state's own cited data, unedited.
   {
     const sig = stateReqs.signature_requirement;
+    // End each data sentence with exactly one period (some entries already
+    // end in "." and some do not, which produced ".." and run-on joins).
+    const sentence = (t: string) => {
+      const x = t.trim().replace(/\.+$/, "");
+      return x ? `${x}.` : "";
+    };
+    // The cited proxy_signing_rules are always shown: when proxy signing is not
+    // allowed they carry the state's fallback (CT any mark; LA art. 1579 mark).
     const proxy = sig.proxy_signing_allowed
-      ? `If you are physically unable to sign, ${sig.proxy_signing_rules}.`
-      : `${stateName} does not allow someone else to sign your will for you.`;
+      ? `If you are physically unable to sign: ${sentence(sig.proxy_signing_rules)}`
+      : `${stateName} does not allow someone else to sign your will for you. ${sentence(sig.proxy_signing_rules)}`;
     const forms = [
-      `Handwritten (holographic) wills: ${stateReqs.holographic_wills.recognized ? "recognized" : "not recognized"}. ${stateReqs.holographic_wills.notes}`,
-      `Electronic wills: ${stateReqs.electronic_wills.recognized ? "recognized" : "not recognized"}. ${stateReqs.electronic_wills.notes}`,
-      `Oral (nuncupative) wills: ${stateReqs.nuncupative_wills.recognized ? "recognized in limited circumstances" : "not recognized"}. ${stateReqs.nuncupative_wills.notes}`,
+      `Handwritten (holographic) wills: ${stateReqs.holographic_wills.recognized ? "recognized" : "not recognized"}. ${sentence(stateReqs.holographic_wills.notes)}`,
+      `Electronic wills: ${stateReqs.electronic_wills.recognized ? "recognized" : "not recognized"}. ${sentence(stateReqs.electronic_wills.notes)}`,
+      `Oral (nuncupative) wills: ${stateReqs.nuncupative_wills.recognized ? "recognized in limited circumstances" : "not recognized"}. ${sentence(stateReqs.nuncupative_wills.notes)}`,
     ].join(" ");
     items.push({
       step: step++,
       title: `What ${stateName} requires of the will itself`,
       requirement:
-        `Capacity: ${stateReqs.testamentary_capacity}. Writing: ${stateReqs.writing_requirement}. Signature: ${proxy}`,
+        `Capacity: ${sentence(stateReqs.testamentary_capacity)} Writing: ${sentence(stateReqs.writing_requirement)} Signature: ${proxy}`,
       howTo:
         `This printed will is a typed, signed-on-paper will. For reference, here is how ${stateName} treats the other forms. ${forms}`,
       why:

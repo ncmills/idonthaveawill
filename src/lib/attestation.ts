@@ -37,3 +37,19 @@ export function attestationWitnessClause(stateReqs: StateRequirements): string {
   }
   return ` and in the Testator's presence${attestationPresencePhrase(stateReqs)}`;
 }
+
+/**
+ * The self-proving affidavit's sentence about how the witnesses signed. It
+ * must follow the same per-state presence rule as the attestation clause, or
+ * the will contradicts itself (SN idhaw54 #6).
+ */
+export function affidavitWitnessStatement(stateReqs: StateRequirements): string {
+  const mode = presenceMode(stateReqs.witness_requirements.presence_rules);
+  if (mode === "mutual") {
+    return "Each of the witnesses stated that they signed the Will as witness in the presence and at the request of the Testator, and in the presence of each other.";
+  }
+  if (mode === "testator") {
+    return "Each of the witnesses stated that they signed the Will as witness in the presence and at the request of the Testator.";
+  }
+  return "Each of the witnesses stated that they signed the Will as witness at the request of the Testator, after witnessing the Testator's signing or the Testator's acknowledgment of the signature or of the will.";
+}

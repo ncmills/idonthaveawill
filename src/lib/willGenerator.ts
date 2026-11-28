@@ -2,7 +2,7 @@ import type { WillAnswers, GeneratedWill, WillArticle } from "./types";
 import { getStateByAbbreviation, isCommunityPropertyState } from "./stateData";
 import { generateLouisianaWill } from "./louisiana";
 import { generateExecutionChecklist } from "./executionChecklist";
-import { attestationWitnessClause } from "./attestation";
+import { attestationWitnessClause, affidavitWitnessStatement } from "./attestation";
 
 export function generateWill(answers: WillAnswers): GeneratedWill {
   const stateReqs = getStateByAbbreviation(answers.state);
@@ -254,7 +254,7 @@ SELF-PROVING AFFIDAVIT
 STATE OF ${stateReqs.state.toUpperCase()}
 COUNTY OF ____________________
 
-Before me, the undersigned authority, on this _______ day of _________________, 20_____, personally appeared ${fullName}, the Testator, and the witnesses whose names are signed to the foregoing instrument, and all being duly sworn, the Testator declared to me and to the witnesses that the foregoing instrument is the Testator's Last Will and Testament, and that the Testator had willingly signed and executed it as a free and voluntary act for the purposes therein expressed. Each of the witnesses stated that they signed the Will as witness in the presence and at the request of the Testator, and in the presence of each other.
+Before me, the undersigned authority, on this _______ day of _________________, 20_____, personally appeared ${fullName}, the Testator, and the witnesses whose names are signed to the foregoing instrument, and all being duly sworn, the Testator declared to me and to the witnesses that the foregoing instrument is the Testator's Last Will and Testament, and that the Testator had willingly signed and executed it as a free and voluntary act for the purposes therein expressed. ${affidavitWitnessStatement(stateReqs)}
 
 ________________________________________
 ${fullName}, Testator
