@@ -200,7 +200,7 @@ export function generateLouisianaWill(
 ________________________________________
 ${fullName}, Testator
 
-(Testator must also initial each additional page: ______)`;
+(Testator should also initial each additional page: ______)`;
 
   const witnessBlock = `
 WITNESSES
