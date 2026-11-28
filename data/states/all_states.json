@@ -750,16 +750,16 @@
       "requirements": "Testator and witnesses sign a sworn affidavit before a notary public (O.C.G.A. \u00a7 53-4-24)"
     },
     "electronic_wills": {
-      "recognized": true,
-      "notes": "Georgia enacted electronic will provisions effective July 1, 2022. Electronic wills must be created, signed, and witnessed electronically and stored by a qualified custodian"
+      "recognized": false,
+      "notes": "Georgia's wills chapter (O.C.G.A. Title 53, Chapter 4) has no electronic wills provisions. A will must be in writing, signed, and witnessed (O.C.G.A. \u00a7 53-4-20)"
     },
     "holographic_wills": {
       "recognized": false,
       "notes": "Holographic wills are not recognized in Georgia"
     },
     "nuncupative_wills": {
-      "recognized": true,
-      "notes": "Recognized in limited circumstances: must be made during last illness, in the testator's dwelling or where they resided for 10+ days (except sudden illness), before two competent witnesses, and limited to $100 unless reduced to writing within 30 days (O.C.G.A. \u00a7 53-4-27)"
+      "recognized": false,
+      "notes": "Georgia's wills chapter (O.C.G.A. Title 53, Chapter 4) has no provision for oral (nuncupative) wills. A will must be in writing (O.C.G.A. \u00a7 53-4-20)"
     },
     "revocation": {
       "methods": [
@@ -775,7 +775,6 @@
       "O.C.G.A. \u00a7 53-4-20 (Execution of wills)",
       "O.C.G.A. \u00a7 53-4-23 (Interested witnesses)",
       "O.C.G.A. \u00a7 53-4-24 (Self-proved wills)",
-      "O.C.G.A. \u00a7 53-4-27 (Nuncupative wills)",
       "O.C.G.A. \u00a7 53-4-40 (Revocation)",
       "O.C.G.A. \u00a7 53-3-1 (Year's support)"
     ],
@@ -867,7 +866,7 @@
     },
     "witness_requirements": {
       "count": 2,
-      "qualifications": "Generally competent persons. Interested witnesses do not invalidate the will",
+      "qualifications": "Any person 18 or older who is generally competent to be a witness (Idaho Code 15-2-505(a)). Interested witnesses do not invalidate the will",
       "presence_rules": "Each witness must witness either the signing or the testator's acknowledgment of the signature or the will",
       "interested_witness_rules": "The will is not invalidated by the signature of an interested witness under Idaho's UPC framework"
     },
@@ -881,7 +880,7 @@
     },
     "electronic_wills": {
       "recognized": true,
-      "notes": "Idaho adopted the Uniform Electronic Wills Act (Idaho Code 15-2-1101 through 15-2-1112). Electronic wills must be readable as text, electronically signed by the testator, and witnessed by at least two persons"
+      "notes": "Idaho adopted the Uniform Electronic Wills Act (Idaho Code 15-2-1101 through 15-2-1111). Electronic wills must be readable as text, electronically signed by the testator, and witnessed by at least two persons"
     },
     "holographic_wills": {
       "recognized": true,
@@ -900,14 +899,14 @@
       ],
       "notes": "Idaho Code 15-2-507"
     },
-    "special_provisions": "Idaho is a community property state. Each spouse owns an undivided one-half interest in community property. A testator may dispose of their half of community property and all separate property. No elective share statute because community property law protects the surviving spouse. Idaho has homestead allowance and exempt property provisions under the UPC",
+    "special_provisions": "Idaho is a community property state. Each spouse owns an undivided one-half interest in community property. A testator may dispose of their half of community property and all separate property. Idaho has no general elective share because community property law protects the surviving spouse. For quasi-community property, the surviving spouse may elect up to one-half of the augmented quasi-community property estate (Idaho Code 15-2-203). Idaho has homestead allowance and exempt property provisions under the UPC",
     "statute_citations": [
       "Idaho Code 15-2-501 (Who may make a will)",
       "Idaho Code 15-2-502 (Execution; witnessed wills)",
       "Idaho Code 15-2-503 (Holographic will)",
       "Idaho Code 15-2-504 (Self-proved will)",
       "Idaho Code 15-2-507 (Revocation by writing or by act)",
-      "Idaho Code 15-2-1101 to 15-2-1112 (Uniform Electronic Wills Act)"
+      "Idaho Code 15-2-1101 to 15-2-1111 (Uniform Electronic Wills Act)"
     ],
     "last_researched": "2026-03-24",
     "sourcePendingSince": "2026-11-27",
@@ -1251,26 +1250,26 @@
       "standard": 16,
       "exceptions": "Persons 16 or older may make a will (La. C.C. art. 1476)"
     },
-    "testamentary_capacity": "The testator must have the mental capacity to understand the nature of the testamentary act, the nature and extent of their property, and the relationship to the persons who are the natural objects of their bounty. Must not be interdicted (La. C.C. art. 1477)",
-    "writing_requirement": "Must be in writing. Louisiana recognizes two forms: notarial testament and olographic (holographic) testament. Mystic testaments were abolished in 2025",
+    "testamentary_capacity": "The testator must be able to comprehend generally the nature and consequences of the disposition being made (La. C.C. art. 1477)",
+    "writing_requirement": "Must be in writing. Louisiana recognizes two forms: notarial testament and olographic (holographic) testament (La. C.C. art. 1574). Mystic testaments are not a recognized form since the 1997 revision, effective July 1, 1999",
     "signature_requirement": {
       "testator_must_sign": true,
-      "proxy_signing_allowed": false,
-      "proxy_signing_rules": "For notarial testament: testator must sign at the end and on each separate page. If unable to sign, testator must make a mark and declare inability to sign. For olographic testament: testator must sign at the end (La. C.C. art. 1577, 1579)"
+      "proxy_signing_allowed": true,
+      "proxy_signing_rules": "For both notarial and olographic testaments, the testator's signature may appear anywhere in the testament if it identifies the testator and shows intent to adopt the document as the testament. For notarial testament: a testator unable to sign may affix a mark or direct another person to sign on the testator's behalf in the testator's presence (La. C.C. arts. 1575, 1576)"
     },
     "witness_requirements": {
       "count": 2,
       "qualifications": "Must be competent and at least 16 years old. For notarial testament, a notary is also required in addition to witnesses",
-      "presence_rules": "For notarial testament: testator must sign in the presence of a notary and two witnesses. The testator must declare or signify that the instrument is their will. Witnesses and notary must sign at the end (La. C.C. art. 1577). For olographic testament: no witnesses required",
-      "interested_witness_rules": "Interested witnesses do not invalidate the will but may be examined more closely"
+      "presence_rules": "For notarial testament: the testament must be in writing, dated, and executed before a notary public in the presence of two witnesses, and signed by the testator, each witness, and the notary (La. C.C. art. 1576). For olographic testament: no witnesses required",
+      "interested_witness_rules": "A witness or notary who is a legatee does not invalidate the testament, but the legacy to that witness or notary is invalid; a witness who would be an intestate heir may take the lesser of the intestate share or the legacy (La. C.C. art. 1582)"
     },
     "notarization": {
       "required": true,
-      "notes": "Required for notarial testament \u2014 must be executed before a notary and two witnesses. Not required for olographic testament (La. C.C. art. 1577)"
+      "notes": "Required for notarial testament \u2014 must be executed before a notary public in the presence of two witnesses. Not required for olographic testament (La. C.C. art. 1576)"
     },
     "self_proving_affidavit": {
       "available": true,
-      "requirements": "A notarial testament is self-proving by its nature \u2014 the notary's attestation serves this function. No separate affidavit needed (La. C.C. art. 1577)"
+      "requirements": "A notarial testament is executed before a notary public in the presence of two witnesses and signed by the testator, each witness, and the notary (La. C.C. art. 1576). No separate affidavit needed"
     },
     "electronic_wills": {
       "recognized": false,
@@ -1297,7 +1296,7 @@
       "La. C.C. art. 1477 (Sound mind)",
       "La. C.C. art. 1493 (Forced heirship)",
       "La. C.C. art. 1575 (Olographic testament)",
-      "La. C.C. art. 1577 (Notarial testament)",
+      "La. C.C. art. 1576 (Notarial testament)",
       "La. C.C. art. 1607 (Revocation)"
     ],
     "last_researched": "2026-03-24",
@@ -1732,12 +1731,12 @@
       ],
       "notes": "Miss. Code \u00a7 91-5-3"
     },
-    "special_provisions": "Mississippi is a separate property/common law state. Surviving spouse has an elective share. Mississippi's nuncupative will limit of $100 for personal property is extremely restrictive. Mississippi also has a homestead exemption for the surviving spouse",
+    "special_provisions": "Mississippi is a separate property/common law state. A surviving spouse may renounce the will and take an intestate share (Miss. Code \u00a7 91-5-25). Mississippi's nuncupative will limit of $100 for personal property is extremely restrictive. Mississippi also has a homestead exemption for the surviving spouse",
     "statute_citations": [
       "Miss. Code \u00a7 91-5-1 (Execution of wills; holographic wills; self-proving)",
       "Miss. Code \u00a7 91-5-3 (Revocation)",
       "Miss. Code \u00a7 91-5-15 (Nuncupative wills)",
-      "Miss. Code \u00a7 91-1-7 (Elective share)"
+      "Miss. Code \u00a7 91-1-7 (Descent of property as between husband and wife)"
     ],
     "last_researched": "2026-03-24",
     "sourcePendingSince": "2026-11-27"
@@ -2159,7 +2158,7 @@
     "abbreviation": "NJ",
     "minimum_age": {
       "standard": 18,
-      "exceptions": "Emancipated minors may make a will (N.J.S.A. 3B:3-1)"
+      "exceptions": "No exception for minors: any individual 18 or more years of age who is of sound mind may make a will (N.J.S.A. 3B:3-1)"
     },
     "testamentary_capacity": "The testator must be of sound mind, understanding the nature and extent of their property, the natural objects of their bounty, and the disposition being made",
     "writing_requirement": "Must be in writing. Can be typed, printed, or handwritten",
@@ -2176,19 +2175,19 @@
     },
     "notarization": {
       "required": false,
-      "notes": "Not required for validity; used for self-proving affidavit. Required for electronic wills"
+      "notes": "Not required for validity; used for self-proving affidavit"
     },
     "self_proving_affidavit": {
       "available": true,
       "requirements": "Testator and witnesses sign a sworn affidavit before an officer authorized to administer oaths (N.J.S.A. 3B:3-4)"
     },
     "electronic_wills": {
-      "recognized": true,
-      "notes": "New Jersey adopted the Uniform Electronic Wills Act. Electronic wills must be in an electronic record, electronically signed by the testator, and witnessed by two persons. Must be notarized"
+      "recognized": false,
+      "notes": "New Jersey has not enacted an electronic wills statute. A will must be in writing, signed by the testator, and signed by at least two witnesses (N.J.S.A. 3B:3-2)"
     },
     "holographic_wills": {
       "recognized": true,
-      "notes": "Valid whether or not witnessed if the signature and material portions are in the testator's handwriting (N.J.S.A. 3B:3-3)"
+      "notes": "Valid whether or not witnessed if the signature and material portions are in the testator's handwriting (N.J.S.A. 3B:3-2(b))"
     },
     "nuncupative_wills": {
       "recognized": false,
@@ -2205,7 +2204,7 @@
     "statute_citations": [
       "N.J.S.A. 3B:3-1 (Who may make a will)",
       "N.J.S.A. 3B:3-2 (Execution of wills)",
-      "N.J.S.A. 3B:3-3 (Holographic wills)",
+      "N.J.S.A. 3B:3-3 (Writings intended as wills)",
       "N.J.S.A. 3B:3-4 (Self-proved wills)",
       "N.J.S.A. 3B:3-8 (Interested witnesses)",
       "N.J.S.A. 3B:3-13 (Revocation)",
@@ -2643,17 +2642,17 @@
       "exceptions": "A person who is lawfully married or emancipated may make a will regardless of age (ORS 112.225)"
     },
     "testamentary_capacity": "The testator must be of sound mind: understand the nature of the testamentary act, know the nature and extent of their property, and know the natural objects of their bounty",
-    "writing_requirement": "Must be in writing. Can be typed, printed, or handwritten, but all wills must meet standard execution requirements including witnesses. Purely holographic (unwitnessed handwritten) wills are not valid",
+    "writing_requirement": "Must be in writing (not an electronic record). Can be typed, printed, or handwritten. A will normally must be signed and witnessed under ORS 112.235, but a writing that was not properly executed may still be treated as a valid will if the decedent (or another person at the decedent's direction, who also signs their own name) signed it and the proponent proves by clear and convincing evidence that the decedent intended it to be the will (ORS 112.235, 112.238)",
     "signature_requirement": {
       "testator_must_sign": true,
       "proxy_signing_allowed": true,
-      "proxy_signing_rules": "Another person may sign in the testator's presence and by the testator's direction (ORS 112.235)"
+      "proxy_signing_rules": "The testator, in the presence of each witness, may direct one of the witnesses or another person to sign the testator's name and the signer's own name on the will (ORS 112.235(1)(a)(B))"
     },
     "witness_requirements": {
       "count": 2,
       "qualifications": "Generally competent individuals",
       "presence_rules": "Both witnesses must sign the will within a reasonable time. Both witnesses must sign before the death of the testator (ORS 112.235)",
-      "interested_witness_rules": "Oregon does not automatically invalidate a will signed by an interested witness, but a devise to an attesting witness creates a rebuttable presumption of undue influence"
+      "interested_witness_rules": "A will attested by an interested witness is not invalid for that reason (ORS 112.245)"
     },
     "notarization": {
       "required": false,
@@ -2661,7 +2660,7 @@
     },
     "self_proving_affidavit": {
       "available": true,
-      "requirements": "The testator and witnesses sign an affidavit before a notary public stating the relevant facts about execution. Allows the court to accept the will without contacting witnesses (ORS 113.055)"
+      "requirements": "An attesting witness may sign an affidavit, at or after execution, that can be used instead of the witness's testimony in court; an interested person may move within 30 days to require the witness to appear (ORS 113.055)"
     },
     "electronic_wills": {
       "recognized": false,
@@ -2669,7 +2668,7 @@
     },
     "holographic_wills": {
       "recognized": false,
-      "notes": "Oregon does not recognize purely holographic (unwitnessed handwritten) wills. A handwritten will is valid only if it meets all standard execution requirements including two witnesses. Oregon provides a harmless error/substantial compliance mechanism under ORS 112.238"
+      "notes": "Oregon does not recognize purely holographic (unwitnessed handwritten) wills as a separate category. A handwritten will normally must meet the standard execution requirements, including two witnesses (ORS 112.235). A signed writing that was not properly executed may still be treated as a valid will if the proponent proves by clear and convincing evidence that the decedent intended it to be the will (ORS 112.238)"
     },
     "nuncupative_wills": {
       "recognized": false,
@@ -3124,7 +3123,7 @@
       "standard": 18,
       "exceptions": "No statutory exceptions for minors: a person must be 18 or older and have testamentary capacity when the will is signed (Utah Code 75-2-501)"
     },
-    "testamentary_capacity": "The testator must be of sound mind: understand the nature and extent of their property, the natural objects of their bounty, and the nature of the testamentary act",
+    "testamentary_capacity": "The testator must have testamentary capacity: be able to identify family members or others in their life, understand their relationship to them, understand the nature and extent of their property, and be able to form a plan for disposing of it (Utah Code 75-2-501(2))",
     "writing_requirement": "Must be in writing. Can be typed, printed, or handwritten. Electronic wills are also recognized",
     "signature_requirement": {
       "testator_must_sign": true,
@@ -3147,7 +3146,7 @@
     },
     "electronic_wills": {
       "recognized": true,
-      "notes": "Utah recognizes electronic wills under Utah Code 75-2-1001 et seq. An e-will must be readable as text at signing, can be stored and signed electronically, and requires the same witness requirements as a traditional will"
+      "notes": "Utah recognizes electronic wills under the Uniform Electronic Wills Act (Utah Code 75-2-1401 et seq.). An e-will must be readable as text at signing, signed by the testator (or by another individual in the testator's name, in the testator's conscious presence and at the testator's direction), and signed by at least two witnesses in the testator's physical or electronic presence (Utah Code 75-2-1405)"
     },
     "holographic_wills": {
       "recognized": true,
@@ -3173,7 +3172,7 @@
       "Utah Code 75-2-504 (Self-proved will)",
       "Utah Code 75-2-507 (Revocation by writing or by act)",
       "Utah Code 75-2-202 (Elective share)",
-      "Utah Code 75-2-1001 et seq. (Electronic wills)"
+      "Utah Code 75-2-1401 et seq. (Uniform Electronic Wills Act)"
     ],
     "last_researched": "2026-03-24",
     "sourcePendingSince": "2026-11-27",
@@ -3579,7 +3578,7 @@
       "exceptions": "Any person of legal age (18) and sound mind may make a will. No specific statutory exception for emancipated minors"
     },
     "testamentary_capacity": "The testator must be of sound mind, meaning they have not been deemed incompetent in a prior legal proceeding and they understand the nature and extent of their property, the natural objects of their bounty, and the effect of the testamentary act",
-    "writing_requirement": "Must be in writing or typewritten. Holographic wills (entirely in testator's handwriting) are also valid (Wyo. Stat. 2-6-112)",
+    "writing_requirement": "Must be in writing or typewritten (Wyo. Stat. 2-6-112). Holographic wills (entirely in testator's handwriting and signed by the testator) are also valid, whether or not witnessed (Wyo. Stat. 2-6-113)",
     "signature_requirement": {
       "testator_must_sign": true,
       "proxy_signing_allowed": true,
