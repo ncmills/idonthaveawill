@@ -105,6 +105,15 @@ export function useQuestionnaire() {
     sessionStorage.removeItem(STORAGE_KEY);
   }, []);
 
+  const restore = useCallback((answers: WillAnswers) => {
+    dispatch({ type: "RESTORE", payload: answers });
+    try {
+      sessionStorage.setItem(STORAGE_KEY, JSON.stringify(answers));
+    } catch {
+      // ignore storage errors
+    }
+  }, []);
+
   const isFirst = state.currentStepIndex === 0;
   const isLast = state.currentStepIndex === activeSteps.length - 1;
   const progress =
@@ -127,5 +136,6 @@ export function useQuestionnaire() {
     prev,
     goToStep,
     reset,
+    restore,
   };
 }

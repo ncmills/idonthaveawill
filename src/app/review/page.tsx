@@ -13,6 +13,7 @@ import { sendAnonymizedStats } from "@/lib/analytics";
 import { trackWillGenerated, trackResultShown, trackFormError } from "@/lib/tracking";
 import { getStateNameByAbbr, getStateSlim } from "@/lib/stateDataClient";
 import { validityLine } from "@/lib/validityLine";
+import { SaveAnswersButton, ResumeFromFile, AnswersFileHelper } from "@/components/shared/AnswersFileControls";
 import Link from "next/link";
 import { Suspense } from "react";
 
@@ -22,19 +23,11 @@ function ReviewContent() {
   const [error, setError] = useState<string | null>(null);
   const didRun = useRef(false);
 
-  useEffect(() => {
-    if (didRun.current) return;
-    didRun.current = true;
+  const runGenerate = (parsedAnswers: WillAnswers) => {
     try {
-      const stored = sessionStorage.getItem("idonthaveawill_answers");
-      if (!stored) {
-        setError("No will data found. Please go back and complete the questionnaire.");
-        trackFormError("generate", "validation");
-        return;
-      }
-      const parsedAnswers = JSON.parse(stored) as WillAnswers;
       setAnswers(parsedAnswers);
       setWill(generateWill(parsedAnswers));
+      setError(null);
       sendAnonymizedStats(parsedAnswers);
       trackWillGenerated(parsedAnswers.state);
       trackResultShown(parsedAnswers.state);
@@ -43,6 +36,36 @@ function ReviewContent() {
       trackFormError("generate", "api");
       console.error(e);
     }
+  };
+
+  const resumeFromFile = (restored: WillAnswers) => {
+    try {
+      sessionStorage.setItem("idonthaveawill_answers", JSON.stringify(restored));
+    } catch {
+      // Quota / private-mode — the will still renders for this page view.
+    }
+    runGenerate(restored);
+  };
+
+  useEffect(() => {
+    if (didRun.current) return;
+    didRun.current = true;
+    let parsedAnswers: WillAnswers;
+    try {
+      const stored = sessionStorage.getItem("idonthaveawill_answers");
+      if (!stored) {
+        setError("No will data found. Please go back and complete the questionnaire.");
+        trackFormError("generate", "validation");
+        return;
+      }
+      parsedAnswers = JSON.parse(stored) as WillAnswers;
+    } catch (e) {
+      setError("Something went wrong generating your will. Please try again.");
+      trackFormError("generate", "api");
+      console.error(e);
+      return;
+    }
+    runGenerate(parsedAnswers);
   }, []);
 
   if (error) {
@@ -58,6 +81,10 @@ function ReviewContent() {
         >
           Go back to questionnaire →
         </Link>
+        <div className="mt-6">
+          <ResumeFromFile onResume={resumeFromFile} />
+          <AnswersFileHelper />
+        </div>
       </div>
     );
   }
@@ -102,6 +129,12 @@ function ReviewContent() {
             <DownloadButton will={will} stateAbbr={answers?.state} />
           </div>
         </div>
+        {answers && (
+          <div className="-mt-4 mb-10 text-center md:text-right no-print">
+            <SaveAnswersButton answers={answers} />
+            <AnswersFileHelper />
+          </div>
+        )}
 
         {/* Will document */}
         <WillPreview will={will} />

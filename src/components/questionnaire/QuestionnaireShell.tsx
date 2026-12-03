@@ -6,6 +6,7 @@ import { useQuestionnaire } from "@/hooks/useQuestionnaire";
 import ProgressBar from "./ProgressBar";
 import DisclaimerBanner from "@/components/shared/DisclaimerBanner";
 import { trackStepViewed, trackStepCompleted } from "@/lib/tracking";
+import { SaveAnswersButton, ResumeFromFile, AnswersFileHelper } from "@/components/shared/AnswersFileControls";
 
 // Step components
 import StateSelection from "./steps/StateSelection";
@@ -58,6 +59,7 @@ export default function QuestionnaireShell() {
     next,
     prev,
     goToStep,
+    restore,
   } = useQuestionnaire();
 
   const StepComponent = STEP_COMPONENTS[currentStep.component];
@@ -115,6 +117,14 @@ export default function QuestionnaireShell() {
               />
             )}
           </AnimatePresence>
+        </div>
+
+        <div className="mt-10 pt-6 border-t border-[var(--color-rule)] text-center no-print">
+          <div className="flex flex-col sm:flex-row items-center justify-center gap-4 sm:gap-8">
+            <SaveAnswersButton answers={answers} />
+            <ResumeFromFile onResume={restore} />
+          </div>
+          <AnswersFileHelper />
         </div>
       </div>
     </div>
