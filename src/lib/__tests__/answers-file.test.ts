@@ -72,6 +72,62 @@ test("rejects wrong primitive types per field", () => {
   rejects(fileWith({ inheritanceAge: "25" }), /invalid value for inheritanceAge/);
   rejects(fileWith({ maritalStatus: "complicated" }), /invalid value for maritalStatus/);
 });
+test("rejects bad nested shapes (review R1 finding 1)", () => {
+  rejects(fileWith({ children: [{ name: { x: 1 }, dateOfBirth: "", relationship: "biological", hasSpecialNeeds: false }] }), /invalid value for children/);
+  rejects(fileWith({ children: [{ name: "A", dateOfBirth: "", relationship: "cousin", hasSpecialNeeds: false }] }), /invalid value for children/);
+  rejects(fileWith({ fullName: {} }), /invalid value for fullName/);
+  rejects(fileWith({ fullName: { first: "A", middle: "", last: "B", extra: 1 } }), /invalid value for fullName/);
+  rejects(fileWith({ executor: { name: "A", relationship: "x" } }), /invalid value for executor/);
+  rejects(fileWith({ guardian: { name: 1, relationship: "x", cityState: "" } }), /invalid value for guardian/);
+  rejects(fileWith({ pets: [{ description: "dog", caretaker: { name: "A", relationship: "" }, careFund: false, species: null }] }), /invalid value for pets/);
+  rejects(fileWith({ pets: [{ description: "dog", caretaker: null, careFund: false }] }), /invalid value for pets/);
+  rejects(fileWith({ pets: [{ description: "dog", caretaker: { name: "A", relationship: "" }, careFund: true, careFundAmount: -1 }] }), /invalid value for pets/);
+  rejects(fileWith({ specificBequests: [{ item: "car", recipient: { name: "A", relationship: "" }, isRealEstate: false, alternateDisposition: "burn_it" }] }), /invalid value for specificBequests/);
+  rejects(fileWith({ specificBequests: [{ item: "car", recipient: { name: "A", relationship: "" }, isRealEstate: false, alternateDisposition: "specific_person", alternatePerson: { name: 5, relationship: "" } }] }), /invalid value for specificBequests/);
+  rejects(fileWith({ residuaryBeneficiaries: [{ name: "A", relationship: "", percentage: "100" }] }), /invalid value for residuaryBeneficiaries/);
+  rejects(fileWith({ residuaryAlternate: { name: "A" } }), /invalid value for residuaryAlternate/);
+  rejects(fileWith({ digitalExecutor: { name: "A", relationship: [] } }), /invalid value for digitalExecutor/);
+  rejects(fileWith({ disinheritances: [{ name: "A" }] }), /invalid value for disinheritances/);
+  rejects(fileWith({ simultaneousDeathBeneficiary: { relationship: "x" } }), /invalid value for simultaneousDeathBeneficiary/);
+  rejects(fileWith({ funeralWishes: { preferBurial: "yes", preferCremation: false } }), /invalid value for funeralWishes/);
+  rejects(fileWith({ alternateGuardian: [] }), /invalid value for alternateGuardian/);
+});
+test("rejects a state outside the state list", () => {
+  rejects(fileWith({ state: "XX" }), /invalid value for state/);
+  rejects(fileWith({ state: "co" }), /invalid value for state/);
+});
+test("rejects inheritanceAge outside 18-30 or non-integer", () => {
+  rejects(fileWith({ inheritanceAge: -5 }), /invalid value for inheritanceAge/);
+  rejects(fileWith({ inheritanceAge: 17 }), /invalid value for inheritanceAge/);
+  rejects(fileWith({ inheritanceAge: 31 }), /invalid value for inheritanceAge/);
+  rejects(fileWith({ inheritanceAge: 21.5 }), /invalid value for inheritanceAge/);
+});
+test("accepts every shape the questionnaire writes (optional fields present and absent)", () => {
+  const full: WillAnswers = {
+    ...FILLED,
+    guardian: { name: "G", relationship: "aunt", cityState: "Denver, CO" },
+    alternateGuardian: { name: "", relationship: "", cityState: "" },
+    inheritanceAge: 30,
+    executor: { name: "E", relationship: "friend", cityState: "" },
+    specificBequests: [
+      { item: "car", recipient: { name: "", relationship: "" }, isRealEstate: false, alternateDisposition: "residuary" },
+      { item: "house", recipient: { name: "R", relationship: "" }, isRealEstate: true, propertyAddress: "1 Main", alternateDisposition: "specific_person", alternatePerson: { name: "P", relationship: "" } },
+    ],
+    residuaryAlternate: { name: "A", relationship: "" },
+    residuaryAlternateRule: "specific_person",
+    digitalExecutor: { name: "D", relationship: "" },
+    funeralWishes: { preferBurial: false, preferCremation: true, otherInstructions: "x" },
+    pets: [{ description: "dog", caretaker: { name: "", relationship: "" }, careFund: true, careFundAmount: 500 }],
+    disinheritances: [{ name: "", relationship: "" }],
+    simultaneousDeathBeneficiary: { name: "S", relationship: "" },
+    children: [{ name: "K", dateOfBirth: "", relationship: "stepchild", hasSpecialNeeds: true }],
+  };
+  const r = parseAnswersFile(serializeAnswers(full, NOW));
+  assert.ok(r.ok, r.ok ? "" : r.reason);
+  if (r.ok) assert.deepEqual(r.answers, full);
+  for (const inheritanceAge of [18, 21, 25, 30]) assert.ok(parseAnswersFile(fileWith({ inheritanceAge })).ok);
+  assert.ok(parseAnswersFile(fileWith({ state: "" })).ok);
+});
 test("missing keys default to EMPTY_ANSWERS", () => {
   const r = parseAnswersFile(fileWith({ state: "TX" }));
   assert.ok(r.ok);

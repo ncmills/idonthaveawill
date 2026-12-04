@@ -23,14 +23,18 @@ function ReviewContent() {
   const [error, setError] = useState<string | null>(null);
   const didRun = useRef(false);
 
-  const runGenerate = (parsedAnswers: WillAnswers) => {
+  // fromFile: a will resumed from a saved answers file was already counted when it was
+  // first generated, so stats and generation events are not sent again.
+  const runGenerate = (parsedAnswers: WillAnswers, fromFile = false) => {
     try {
       setAnswers(parsedAnswers);
       setWill(generateWill(parsedAnswers));
       setError(null);
-      sendAnonymizedStats(parsedAnswers);
-      trackWillGenerated(parsedAnswers.state);
-      trackResultShown(parsedAnswers.state);
+      if (!fromFile) {
+        sendAnonymizedStats(parsedAnswers);
+        trackWillGenerated(parsedAnswers.state);
+        trackResultShown(parsedAnswers.state);
+      }
     } catch (e) {
       setError("Something went wrong generating your will. Please try again.");
       trackFormError("generate", "api");
@@ -44,7 +48,7 @@ function ReviewContent() {
     } catch {
       // Quota / private-mode — the will still renders for this page view.
     }
-    runGenerate(restored);
+    runGenerate(restored, true);
   };
 
   useEffect(() => {
