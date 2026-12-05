@@ -1,0 +1,40 @@
+{
+  "rules": [
+    {
+      "id": "az-testamentary-capacity",
+      "sentence": "The testator must be eighteen years of age or older and of sound mind (ARS § 14-2501). The statute states in full: 'A person who is eighteen years of age or older and who is of sound mind may make a will.'",
+      "url": "https://www.azleg.gov/ars/14/02501.htm",
+      "citation": "ARS 14-2501",
+      "quote": "A person who is eighteen years of age or older and who is of sound mind may make a will.",
+      "where": "data/states/all_states.json#[2].testamentary_capacity",
+      "added": "2026-12-04"
+    },
+    {
+      "id": "de-revocation-notes",
+      "sentence": "12 Del. C. § 208 applies to the will 'or any clause thereof'. It names 'canceling' as the only physical act. The words burning, tearing and obliterating do not appear in § 208. § 208 'shall not preclude nor extend to an implied revocation.' Under 12 Del. C. § 209, provisions revoked solely by divorce or annulment are revived if the testator remarries the former spouse. A decree of separation that does not end the marriage is not a divorce for this purpose. No changes or circumstances other than those described in § 209 revoke a will or any part of it.",
+      "url": "https://delcode.delaware.gov/title12/c002/sc01/index.html",
+      "citation": "12 Del. C. 208",
+      "quote": "shall not preclude nor extend to an implied revocation",
+      "where": "data/states/all_states.json#[7].revocation.notes",
+      "added": "2026-12-04"
+    },
+    {
+      "id": "az-revocation-revocatory-act",
+      "sentence": "Performing a revocatory act on the will if the testator performs the act with this intent — 'revocatory act on the will' includes burning, tearing, canceling, obliterating, rendering unreadable or destroying the will or any part of it",
+      "url": "https://www.azleg.gov/ars/14/02507.htm",
+      "citation": "ARS 14-2507",
+      "quote": "includes burning, tearing, canceling, obliterating, rendering unreadable or destroying the will or any part of it",
+      "where": "data/states/all_states.json#[2].revocation.methods[1]",
+      "added": "2026-12-04"
+    },
+    {
+      "id": "mi-self-proving-affidavit",
+      "sentence": "The testator acknowledges the will and the 2 witnesses make sworn statements, each before an officer authorized to administer oaths (such as a notary public), evidenced by the officer's certificate under official seal. This can be done at signing or at any time after the will is signed (MCL 700.2504(1), (2)). Instead of sworn statements before an officer, the testator and witnesses may sign a dated written statement, not sworn, that begins \"I certify (or declare) under penalty for perjury under the law of the state of Michigan that...\" and states the facts of the signing (MCL 700.2504(5))",
+      "url": "https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-700-2504",
+      "citation": "MCL 700.2504",
+      "quote": "I certify (or declare) under penalty for perjury under the law of the state of Michigan that",
+      "where": "data/states/all_states.json#[22].self_proving_affidavit.requirements",
+      "added": "2026-12-04"
+    }
+  ]
+}

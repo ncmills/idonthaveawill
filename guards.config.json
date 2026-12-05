@@ -1,0 +1,52 @@
+{
+  "site": "idhaw",
+  "guards": {
+    "rule-quotes": {
+      "rulesFile": "data/rule-quotes.json",
+      "officialHosts": [
+        "app.leg.wa.gov",
+        "code.dccouncil.gov",
+        "codes.ohio.gov",
+        "data.capitol.hawaii.gov",
+        "delcode.delaware.gov",
+        "docs.legis.wisconsin.gov",
+        "gc.nh.gov",
+        "ilga.gov",
+        "law.lis.virginia.gov",
+        "le.utah.gov",
+        "legis.la.gov",
+        "legislature.idaho.gov",
+        "legislature.maine.gov",
+        "legislature.vermont.gov",
+        "malegislature.gov",
+        "nebraskalegislature.gov",
+        "revisor.mo.gov",
+        "webserver.rilegislature.gov",
+        "www.akleg.gov",
+        "www.azleg.gov",
+        "www.cga.ct.gov",
+        "www.flsenate.gov",
+        "www.ilga.gov",
+        "www.leg.state.fl.us",
+        "www.leg.state.nv.us",
+        "www.legis.la.gov",
+        "www.legis.state.pa.us",
+        "www.legislature.mi.gov",
+        "www.ncleg.gov",
+        "www.oregonlegislature.gov",
+        "www.palegis.us",
+        "www.revisor.mn.gov"
+      ],
+      "statusFile": "guards/rule-quote-status.json",
+      "ruleFiles": [
+        "data/states/all_states.json"
+      ],
+      "ruleFields": [
+        "*.testamentary_capacity",
+        "*.revocation.notes",
+        "*.revocation.methods.*",
+        "*.self_proving_affidavit.requirements"
+      ]
+    }
+  }
+}
