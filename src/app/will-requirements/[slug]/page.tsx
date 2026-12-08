@@ -311,7 +311,11 @@ export default async function StatePage({ params }: Props) {
             </div>
             <div className="flex justify-between items-center py-2 border-b border-gray-200">
               <span className="text-gray-600">Self-proving affidavit</span>
-              <YesNo value={state.self_proving_affidavit.available} yesLabel="Available" noLabel="Not available" />
+              {state.self_proving_affidavit.available && state.self_proving_affidavit.method === "attestation_clause" ? (
+                <span className="font-semibold text-[var(--color-brand)]">Attestation clause (no notarized affidavit)</span>
+              ) : (
+                <YesNo value={state.self_proving_affidavit.available} yesLabel="Available" noLabel="Not available" />
+              )}
             </div>
             <div className="flex justify-between items-center py-2 border-b border-gray-200">
               <span className="text-gray-600">Holographic (handwritten) wills</span>
@@ -487,7 +491,21 @@ export default async function StatePage({ params }: Props) {
             </p>
           </section>
 
-          {state.self_proving_affidavit.available && (
+          {state.self_proving_affidavit.available && state.self_proving_affidavit.method === "attestation_clause" && (
+            <section>
+              <h2 className="text-xl font-bold text-[var(--color-brand)]">
+                Proving the Will: Attestation Clause
+              </h2>
+              <p className="mt-3 text-gray-600 leading-relaxed">
+                {state.state} has no notarized self-proving affidavit. Instead, the
+                witnesses sign an attestation clause under penalty of perjury, which
+                lets the court accept the will without calling them to testify.{" "}
+                {state.self_proving_affidavit.requirements}
+              </p>
+            </section>
+          )}
+
+          {state.self_proving_affidavit.available && state.self_proving_affidavit.method !== "attestation_clause" && (
             <section>
               <h2 className="text-xl font-bold text-[var(--color-brand)]">
                 Self-Proving Affidavit

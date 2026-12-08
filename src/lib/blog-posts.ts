@@ -766,7 +766,7 @@ function generateStatePostBody(s: StateRequirements): string {
 <li><strong>Written form:</strong> ${s.writing_requirement}</li>
 <li><strong>Witnesses required:</strong> ${witnessCount}</li>
 <li><strong>Notarization:</strong> ${notarizationRequired ? "Required" : "Not required for a standard signed will"}</li>
-<li><strong>Self-proving affidavit:</strong> ${yesNo(selfProving)} ${selfProving ? "&mdash; recommended, it speeds up probate later" : ""}</li>
+<li><strong>Self-proving affidavit:</strong> ${selfProving && s.self_proving_affidavit.method === "attestation_clause" ? "No notarized affidavit &mdash; the witnesses sign an attestation clause under penalty of perjury instead" : `${yesNo(selfProving)} ${selfProving ? "&mdash; recommended, it speeds up probate later" : ""}`}</li>
 <li><strong>Holographic (handwritten) wills:</strong> ${yesNo(holographic)}</li>
 <li><strong>Electronic wills:</strong> ${yesNo(electronic)}</li>
 </ul>
@@ -821,7 +821,7 @@ ${s.special_provisions ? `<h2>Special Provisions in ${stateName}</h2><p>${s.spec
 <li><strong>Draft the document.</strong> Our <a href="/create">free drafting tool</a> generates a ${stateName}-specific will in about 10 minutes, with all the correct clauses in the correct order.</li>
 <li><strong>Print the will.</strong> Don&rsquo;t rely on a digital copy for signing.</li>
 <li><strong>Sign in front of ${witnessCount} adult witnesses</strong> who are not named as beneficiaries. You all need to be in the same room at the same time. You sign first, they sign while watching.</li>
-${selfProving ? `<li><strong>Sign the self-proving affidavit</strong> in front of a notary. This is optional but speeds up probate later.</li>` : ""}
+${selfProving && s.self_proving_affidavit.method !== "attestation_clause" ? `<li><strong>Sign the self-proving affidavit</strong> in front of a notary. This is optional but speeds up probate later.</li>` : ""}
 <li><strong>Store it somewhere findable.</strong> A fireproof home safe is the standard choice. Tell your executor where it is.</li>
 <li><strong>Review every few years</strong> and after major life events (marriage, divorce, new child, moving out of ${stateName}, major asset changes).</li>
 </ol>

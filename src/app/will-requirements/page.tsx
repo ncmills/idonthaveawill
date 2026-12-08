@@ -54,7 +54,7 @@ export default function WillRequirementsHub() {
   const statesWithHolographic = states.filter((s) => s.holographic_wills.recognized);
   const statesWithEwills = states.filter((s) => electronicWillStatus(s.electronic_wills) === "in_effect");
   const statesWithPendingEwills = states.filter((s) => electronicWillStatus(s.electronic_wills) === "enacted_pending");
-  const statesWithSelfProving = states.filter((s) => s.self_proving_affidavit.available);
+  const statesWithSelfProving = states.filter((s) => s.self_proving_affidavit.available && s.self_proving_affidavit.method !== "attestation_clause");
   const witness2 = states.filter((s) => s.witness_requirements.count === 2).length;
   const witness3 = states.filter((s) => s.witness_requirements.count === 3).length;
 
