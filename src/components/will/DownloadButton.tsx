@@ -104,7 +104,7 @@ export default function DownloadButton({ will, stateAbbr }: Props) {
             className="iha-seal justify-center disabled:opacity-60"
           >
             <span className="iha-seal-mark" aria-hidden="true" />
-            {submitting ? "Unlocking…" : "Unlock + remind me"}
+            {submitting ? "Saving…" : "Remind me"}
           </button>
         </form>
         {emailError && (

@@ -17,7 +17,8 @@ export interface StateRequirements {
     interested_witness_rules: string;
   };
   notarization: { required: boolean; notes: string };
-  self_proving_affidavit: { available: boolean; requirements: string };
+  /** method "attestation_clause": proof is by a penalty-of-perjury attestation clause signed by the witnesses (CA), not a notarized affidavit. */
+  self_proving_affidavit: { available: boolean; requirements: string; method?: "notarized_affidavit" | "attestation_clause" };
   // effective_date (optional, ISO "YYYY-MM-DD"): set when a law is ENACTED but not yet in force.
   // The at-a-glance badge shows "Enacted — effective <Month YYYY>" until that date passes, then
   // reverts to "Recognized" automatically on the next static rebuild. Absent = in force now.

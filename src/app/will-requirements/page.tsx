@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { buildOpenGraph, SITE_URL } from "@/lib/og";
 import Link from "next/link";
 import { getAllStates } from "@/lib/stateData";
+import { electronicWillStatus, electronicWillEffectiveLabel } from "@/lib/ewillStatus";
 import { getStateUrl } from "@/lib/stateSlugs";
 
 // SITES-GROWTH unit 5 (2026-10-15): title states the count so it matches the
@@ -14,14 +15,14 @@ const STATE_COUNT_LABEL = "All 50 States + DC Compared";
 export const metadata: Metadata = {
   title: `Will Requirements by State: ${STATE_COUNT_LABEL} (2026)`,
   description:
-    "Louisiana is the only U.S. state that requires a will to be notarized. 48 states use a self-proving affidavit instead. Full witness, holographic, and signing rules for all 50 states + DC.",
+    "Louisiana is the only U.S. state whose standard (notarial) will must be notarized; its handwritten olographic will needs no notary. 48 states use a self-proving affidavit instead. Full witness, holographic, and signing rules for all 50 states + DC.",
   alternates: {
     canonical: "https://idonthaveawill.com/will-requirements",
   },
   openGraph: buildOpenGraph({
     title: "Will Requirements by State (50 States + DC)",
     description:
-      "Which states require a will to be notarized? Only Louisiana. Full breakdown of witness counts, holographic wills, and electronic wills for every state.",
+      "Which states require a will to be notarized? Only Louisiana, for its notarial will. Full breakdown of witness counts, holographic wills, and electronic wills for every state.",
     path: "/will-requirements",
   }),
 };
@@ -51,7 +52,8 @@ export default function WillRequirementsHub() {
 
   const statesWithNotarization = states.filter((s) => s.notarization.required);
   const statesWithHolographic = states.filter((s) => s.holographic_wills.recognized);
-  const statesWithEwills = states.filter((s) => s.electronic_wills.recognized);
+  const statesWithEwills = states.filter((s) => electronicWillStatus(s.electronic_wills) === "in_effect");
+  const statesWithPendingEwills = states.filter((s) => electronicWillStatus(s.electronic_wills) === "enacted_pending");
   const statesWithSelfProving = states.filter((s) => s.self_proving_affidavit.available);
   const witness2 = states.filter((s) => s.witness_requirements.count === 2).length;
   const witness3 = states.filter((s) => s.witness_requirements.count === 3).length;
@@ -89,7 +91,7 @@ export default function WillRequirementsHub() {
         name: "Are electronic (digital) wills legal?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: `${statesWithEwills.length} states have enacted electronic wills statutes that recognize wills signed and witnessed via electronic means under specific procedural rules. The majority of states still require a physical signed and witnessed paper document.`,
+          text: `${statesWithEwills.length} states have electronic wills statutes in effect that recognize wills signed and witnessed via electronic means under specific procedural rules${statesWithPendingEwills.length > 0 ? `; ${statesWithPendingEwills.map((s) => s.state).join(" and ")} has enacted one that is not yet in effect` : ""}. The majority of states still require a physical signed and witnessed paper document.`,
         },
       },
     ],
@@ -284,7 +286,7 @@ export default function WillRequirementsHub() {
                 <td className="text-center p-3 border-b border-[var(--color-rule)]">{s.witness_requirements.count}</td>
                 <td className="text-center p-3 border-b border-[var(--color-rule)]">{s.notarization.required ? "Yes" : "No"}</td>
                 <td className="text-center p-3 border-b border-[var(--color-rule)]">{s.holographic_wills.recognized ? "Yes" : "No"}</td>
-                <td className="text-center p-3 border-b border-[var(--color-rule)]">{s.electronic_wills.recognized ? "Yes" : "No"}</td>
+                <td className="text-center p-3 border-b border-[var(--color-rule)]">{electronicWillStatus(s.electronic_wills) === "in_effect" ? "Yes" : electronicWillStatus(s.electronic_wills) === "enacted_pending" ? `Enacted, effective ${electronicWillEffectiveLabel(s.electronic_wills)}` : "No"}</td>
                 <td className="text-center p-3 border-b border-[var(--color-rule)]">{s.self_proving_affidavit.available ? "Yes" : "No"}</td>
               </tr>
             ))}
@@ -347,10 +349,14 @@ export default function WillRequirementsHub() {
             Are electronic (digital) wills legal?
           </h3>
           <p className="mt-2 text-[var(--color-ink-soft)] leading-relaxed">
-            {statesWithEwills.length} states have enacted electronic wills
-            statutes that recognize wills signed and witnessed via electronic
-            means under specific procedural rules. The majority of states still
-            require a physical, signed, and witnessed paper document.
+            {statesWithEwills.length} states have electronic wills statutes in
+            effect that recognize wills signed and witnessed via electronic
+            means under specific procedural rules
+            {statesWithPendingEwills.length > 0
+              ? `; ${statesWithPendingEwills.map((s) => s.state).join(" and ")} has enacted one that is not yet in effect`
+              : ""}
+            . The majority of states still require a physical, signed, and
+            witnessed paper document.
           </p>
         </div>
       </div>

@@ -39,6 +39,12 @@ jobs:
       - name: internal links
         run: node scripts/check-internal-links.mjs
 
+      - name: public copy guard (banned words, draft text)
+        run: node scripts/check-public-copy.mjs
+
+      - name: unit tests
+        run: npx tsx --test src/lib/__tests__/*.test.ts
+
       - name: data guards (unsourced facts, stale datasets)
         run: |
           node scripts/validate-state-data.mjs

@@ -22,11 +22,10 @@ export default function NotFound() {
         <span
           className="text-[var(--color-sage)] font-semibold"
           style={{ fontSize: "1.3em", lineHeight: 0, verticalAlign: "baseline" }}
-          aria-hidden="true"
         >
           .
         </span>
-        <span className="sr-only">.</span>
+        
       </h1>
       <p className="mt-6 font-[family-name:var(--font-display)] italic text-[20px] md:text-[22px] text-[var(--color-ink-soft)]">
         This page doesn&apos;t exist — but your will should.

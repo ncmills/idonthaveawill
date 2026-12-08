@@ -3,7 +3,7 @@
 import { useReducer, useEffect, useCallback, useMemo } from "react";
 import type { WillAnswers } from "@/lib/types";
 import { EMPTY_ANSWERS } from "@/lib/types";
-import { getActiveSteps } from "@/lib/questionFlow";
+import { getActiveSteps, ALL_STEPS } from "@/lib/questionFlow";
 
 const STORAGE_KEY = "idonthaveawill_answers";
 
@@ -116,10 +116,15 @@ export function useQuestionnaire() {
 
   const isFirst = state.currentStepIndex === 0;
   const isLast = state.currentStepIndex === activeSteps.length - 1;
-  const progress =
-    activeSteps.length > 1
-      ? (state.currentStepIndex / (activeSteps.length - 1)) * 100
-      : 0;
+  // The step counter is computed against the FULL step list, once, so it never
+  // changes denominator ("of 13" -> "of 16") when an answer turns an optional
+  // step on or off. A skipped optional step just skips its number.
+  const stepTotal = ALL_STEPS.length;
+  const stepNumber = Math.max(
+    1,
+    ALL_STEPS.findIndex((s) => s.id === currentStep.id) + 1
+  );
+  const progress = stepTotal > 1 ? ((stepNumber - 1) / (stepTotal - 1)) * 100 : 0;
 
   return {
     answers: state.answers,
@@ -128,6 +133,8 @@ export function useQuestionnaire() {
     direction: state.direction,
     activeSteps,
     totalSteps: activeSteps.length,
+    stepNumber,
+    stepTotal,
     progress,
     isFirst,
     isLast,

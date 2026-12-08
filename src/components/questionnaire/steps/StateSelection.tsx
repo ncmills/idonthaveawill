@@ -31,6 +31,7 @@ export default function StateSelection({ answers, updateAnswers, onNext, onPrev,
       isFirst={isFirst}
       isLast={isLast}
       nextDisabled={!answers.state}
+      disabledMessage="Please choose your state to continue."
       whyWeAsk="Each of the 50 states (and DC) has its own set of laws about what makes a will valid. For example, most states require two witnesses to watch you sign, but Pennsylvania doesn't require any at the time of signing. Louisiana requires a notary to be present. Some states accept handwritten wills; others don't. By knowing your state, we can format your draft to match your state's specific requirements and give you the right instructions for signing. If you move to a different state later, you may want to update your will — but a properly executed will from one state is generally respected in another."
     >
       <h2>What state do you live in?</h2>

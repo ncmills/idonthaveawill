@@ -90,7 +90,13 @@ test("affidavit follows the same per-state presence rule as the attestation clau
       assert.doesNotMatch(a, /in the presence and at the request of the Testator/, s.abbreviation);
     }
   }
-  assert.match(affidavit("CA"), /acknowledgment/);
+  // California proves a will by the witnesses' penalty-of-perjury attestation clause
+  // (Prob. Code 6240, 8220) - no notarized self-proving affidavit, no notary language.
+  assert.equal(affidavit("CA"), "");
+  const ca = generateWill(answers("CA"));
+  assert.match(ca.witnessBlock, /penalty of perjury/);
+  assert.doesNotMatch(ca.testimonium, /undersigned authority|duly sworn/);
+  assert.ok(!generateExecutionChecklist(getStateByAbbreviation("CA")!, answers("CA")).some((i) => /notarized/i.test(i.title)));
 });
 
 // SN idhaw54 #3/#4: proxy fallback restored, no "..", no stray capital "Another".

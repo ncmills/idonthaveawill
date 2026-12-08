@@ -77,21 +77,19 @@ export function Wordmark({
   className?: string;
 }) {
   return (
-    <span className={`inline-flex items-center gap-2.5 ${className}`}>
+    <span className={`inline-flex items-center gap-2.5 whitespace-nowrap ${className}`}>
       <Mark size={markSize} />
       <span
         className="font-[family-name:var(--font-display)] font-medium text-[var(--color-ink)] tracking-[-0.01em] leading-none"
-        style={{ fontSize: `${size}px` }}
+        style={{ fontSize: `clamp(${Math.round(size * 0.82)}px, 5.2vw, ${size}px)` }}
       >
         idonthaveawill
         <span
           className="inline-block text-[var(--color-sage)] font-semibold"
           style={{ fontSize: "1.3em", lineHeight: 0, verticalAlign: "baseline" }}
-          aria-hidden="true"
         >
           .
         </span>
-        <span className="sr-only">.</span>
         com
       </span>
     </span>

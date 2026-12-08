@@ -207,7 +207,7 @@
     "notaryRequired": false,
     "notaryAlternativeToWitnesses": false,
     "minimumAge": 18,
-    "holographicRecognized": true
+    "holographicRecognized": false
   },
   {
     "abbreviation": "MA",
@@ -327,7 +327,7 @@
     "notaryRequired": false,
     "notaryAlternativeToWitnesses": false,
     "minimumAge": 18,
-    "holographicRecognized": true
+    "holographicRecognized": false
   },
   {
     "abbreviation": "NC",
@@ -345,7 +345,7 @@
     "slug": "north-dakota",
     "witnessCount": 2,
     "notaryRequired": false,
-    "notaryAlternativeToWitnesses": false,
+    "notaryAlternativeToWitnesses": true,
     "minimumAge": 18,
     "holographicRecognized": true
   },

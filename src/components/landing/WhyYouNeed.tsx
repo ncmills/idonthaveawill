@@ -10,8 +10,8 @@ const reasons = [
   },
   {
     number: "02",
-    title: "Sixty-seven percent of Americans don't have a will.",
-    body: "Most people put it off because they think it's complicated or expensive. It doesn't have to be.",
+    title: "Most Americans don't have a will.",
+    body: "Many people put it off because they think it's complicated or expensive. It doesn't have to be.",
   },
   {
     number: "03",

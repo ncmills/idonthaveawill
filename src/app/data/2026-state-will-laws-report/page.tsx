@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { buildOpenGraph } from "@/lib/og";
 import Link from "next/link";
 import { getAllStates } from "@/lib/stateData";
+import { electronicWillStatus, electronicWillEffectiveLabel } from "@/lib/ewillStatus";
 import { getStateUrl } from "@/lib/stateSlugs";
 
 const PAGE_URL = "https://idonthaveawill.com/data/2026-state-will-laws-report";
@@ -25,7 +26,8 @@ export default function StateWillLawsReportPage() {
   const total = states.length;
   const notaryRequired = states.filter((s) => s.notarization.required);
   const holographic = states.filter((s) => s.holographic_wills.recognized);
-  const electronic = states.filter((s) => s.electronic_wills.recognized);
+  const electronic = states.filter((s) => electronicWillStatus(s.electronic_wills) === "in_effect");
+  const electronicPending = states.filter((s) => electronicWillStatus(s.electronic_wills) === "enacted_pending");
   const nuncupative = states.filter((s) => s.nuncupative_wills.recognized);
   const selfProving = states.filter((s) => s.self_proving_affidavit.available);
   const witness2 = states.filter((s) => s.witness_requirements.count === 2);
@@ -104,8 +106,10 @@ export default function StateWillLawsReportPage() {
       </h1>
       <p className="mt-4 text-[var(--color-ink-soft)] max-w-2xl leading-relaxed text-[17px]">
         How every U.S. state regulates the execution of a valid will, in one
-        place. Numbers come from primary-source state statutes, last verified
-        in 2026. Tables below are free to cite, screenshot, or embed under a
+        place. Numbers come from primary-source state statutes. Each state&apos;s
+        last-researched date is on its own page, and we are still checking
+        every state page against the official statutes (pages marked
+        &quot;We are checking this page&quot; are not yet finished). Tables below are free to cite, screenshot, or embed under a
         CC BY 4.0 license.
       </p>
 
@@ -125,7 +129,7 @@ export default function StateWillLawsReportPage() {
         <Stat
           label="Electronic wills"
           value={`${electronic.length} states`}
-          sub="enacted e-wills statutes"
+          sub="e-wills statutes in effect"
         />
       </section>
 
@@ -144,7 +148,9 @@ export default function StateWillLawsReportPage() {
           </li>
           <li>
             <strong>{witness2.length} states require 2 witnesses</strong>,
-            {witness3.length === 1
+            {witness3.length === 0
+              ? " and no state requires 3"
+              : witness3.length === 1
               ? " 1 state requires 3"
               : ` ${witness3.length} states require 3`}
             . Witnesses must generally be adult, mentally competent, and
@@ -157,8 +163,12 @@ export default function StateWillLawsReportPage() {
             testator&apos;s own handwriting.
           </li>
           <li>
-            <strong>{electronic.length} jurisdictions</strong> have adopted
-            electronic-wills statutes. The remaining {total - electronic.length} still
+            <strong>{electronic.length} jurisdictions</strong> have
+            electronic-wills statutes in effect
+            {electronicPending.length > 0
+              ? ` (${electronicPending.map((s) => s.state).join(", ")} has enacted one that takes effect ${electronicWillEffectiveLabel(electronicPending[0].electronic_wills)})`
+              : ""}
+            . The remaining {total - electronic.length - electronicPending.length} still
             require a physical signed-and-witnessed document.
           </li>
           <li>
@@ -226,7 +236,7 @@ export default function StateWillLawsReportPage() {
                   </td>
                   <Cell ok={s.notarization.required} positive />
                   <Cell ok={s.holographic_wills.recognized} />
-                  <Cell ok={s.electronic_wills.recognized} />
+                  <Cell ok={electronicWillStatus(s.electronic_wills) === "in_effect"} pending={electronicWillStatus(s.electronic_wills) === "enacted_pending" ? (electronicWillEffectiveLabel(s.electronic_wills) ?? undefined) : undefined} />
                   <Cell ok={s.nuncupative_wills.recognized} />
                   <Cell ok={s.self_proving_affidavit.available} />
                 </tr>
@@ -260,10 +270,11 @@ export default function StateWillLawsReportPage() {
           </p>
           <p>
             <strong className="text-[var(--color-ink)]">Update cadence.</strong>{" "}
-            Verified annually. Material changes mid-year (new e-wills statute,
-            UPC adoption, etc.) trigger an out-of-cycle update; the
-            &quot;last verified&quot; date for each state is on its dedicated
-            page.
+            Each state is re-researched at least yearly. Material changes
+            mid-year (new e-wills statute, UPC adoption, etc.) trigger an
+            out-of-cycle update; the last-researched date for each state is on
+            its dedicated page. A full check of every state against the
+            official statutes is still in progress.
           </p>
           <p>
             <strong className="text-[var(--color-ink)]">Limitations.</strong>{" "}
@@ -354,7 +365,10 @@ function Stat({
   );
 }
 
-function Cell({ ok, positive = false }: { ok: boolean; positive?: boolean }) {
+function Cell({ ok, positive = false, pending }: { ok: boolean; positive?: boolean; pending?: string }) {
+  if (pending) {
+    return <td className="text-center p-3 text-[var(--color-ink-soft)]">Enacted, effective {pending}</td>;
+  }
   // For most fields, "Yes" is neutral. For notarization, "Yes" is a friction
   // signal (only Louisiana), so we render it with emphasis.
   if (ok) {

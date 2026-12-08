@@ -76,7 +76,7 @@ const jsonLd = {
           name: "Does my will need to be notarized?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "Louisiana is the only state that requires notarization for a standard will to be valid. However, most other states offer a 'self-proving affidavit' — a notarized attachment that speeds up probate. We strongly recommend getting the self-proving affidavit notarized even if it's not required.",
+            text: "Louisiana is the only state where a standard (notarial) will must be notarized to be valid; its handwritten olographic will needs no notary. In every other state, witnesses alone make a will valid. However, most other states offer a 'self-proving affidavit' — a notarized attachment that speeds up probate. We strongly recommend getting the self-proving affidavit notarized even if it's not required.",
           },
         },
         {
@@ -140,7 +140,7 @@ const jsonLd = {
           name: "Do I need a will if I'm young and healthy?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "Yes. If you have any assets (a bank account, car, phone), a lease, or especially children, you need a will regardless of age. Without one, a court decides who gets your belongings and who raises your kids. 67% of Americans don't have a will — most because they assume it's only for older or wealthy people.",
+            text: "Yes. If you have any assets (a bank account, car, phone), a lease, or especially children, you need a will regardless of age. Without one, a court decides who gets your belongings and who raises your kids. Many people put it off, but a simple will takes about ten minutes.",
           },
         },
         {

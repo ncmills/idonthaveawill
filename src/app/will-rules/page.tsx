@@ -78,7 +78,7 @@ const WILL_RULES: WillRule[] = [
     question: "Which states require a will to be notarized?",
     setLabel: "Jurisdictions where the will itself must be notarized",
     definition:
-      "Whether the will itself has to be signed in front of a notary to be valid — not the optional notarized affidavit some states let you attach afterward.",
+      "Whether the will itself has to be signed in front of a notary to be valid — not the optional notarized affidavit some states let you attach afterward. Louisiana's notarial testament needs a notary and two witnesses; its handwritten (olographic) testament needs neither.",
     matches: (s) => s.notarization.required,
   },
   {

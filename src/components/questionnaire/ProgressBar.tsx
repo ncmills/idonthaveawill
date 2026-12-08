@@ -1,12 +1,12 @@
 interface ProgressBarProps {
   progress: number;
-  currentStep: number;
+  stepNumber: number;
   totalSteps: number;
 }
 
 export default function ProgressBar({
   progress,
-  currentStep,
+  stepNumber,
   totalSteps,
 }: ProgressBarProps) {
   return (
@@ -15,7 +15,7 @@ export default function ProgressBar({
         <span className="iha-caps">
           Step{" "}
           <span className="font-[family-name:var(--font-display)] italic text-[13px] text-[var(--color-ink)] normal-case tracking-normal">
-            {currentStep + 1} of {totalSteps}
+            {stepNumber} of {totalSteps}
           </span>
         </span>
         <span className="iha-caps">{Math.round(progress)}% complete</span>

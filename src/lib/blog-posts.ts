@@ -1,4 +1,5 @@
 import { getAllStates } from "@/lib/stateData";
+import { electronicWillStatus } from "@/lib/ewillStatus";
 import { stateToSlug } from "@/lib/stateSlugs";
 import type { StateRequirements } from "@/lib/types";
 import { getMdxPosts } from "@/lib/blog-mdx";
@@ -38,7 +39,7 @@ const HAND_WRITTEN_POSTS: BlogPost[] = [
     slug: "do-i-need-a-will-if-i-dont-own-much",
     title: "Do I Need a Will If I Don't Own Much?",
     description:
-      "The 'I don't own enough to need a will' myth is the single biggest reason Americans die intestate. Here's why it's wrong, and what actually happens when you skip a will.",
+      "The 'I don't own enough to need a will' myth is a common reason people put off writing one. Here's why it's wrong, and what actually happens when you skip a will.",
     date: "2026-04-10",
     author: "I Don't Have a Will",
     readTime: "7 min read",
@@ -283,7 +284,7 @@ const HAND_WRITTEN_POSTS: BlogPost[] = [
 
 <h2>The Short Version</h2>
 
-<p>You can write a legally valid simple will for free in about ten minutes. It does not require a lawyer, a notary (in most states), or an online service fee. The only things you absolutely need are: a clear statement of who gets what, a named executor, your signature, and the signatures of two adult witnesses who are not beneficiaries. That's the core. Everything else is detail.</p>
+<p>You can write a legally valid simple will for free in about ten minutes. It does not require a lawyer, a notary, or an online service fee. Notarization is not required for a basic will in nearly every state; a notary is used only for an optional self-proving affidavit. The only things you absolutely need are: a clear statement of who gets what, a named executor, your signature, and the signatures of two adult witnesses who are not beneficiaries. That's the core. Everything else is detail.</p>
 
 <p>This article walks through the full process — the decisions you need to make, the legal requirements by state, the tools that make it easy, and the common mistakes that can invalidate an otherwise good will.</p>
 
@@ -436,7 +437,7 @@ const HAND_WRITTEN_POSTS: BlogPost[] = [
     faqs: [
       {
         q: "Can I write a will for free without a lawyer?",
-        a: "This is general legal information, not legal advice. For a simple estate, you can write a legally valid simple will for free in about ten minutes. It does not require a lawyer, a notary in most states, or an online service fee. For complex estates, blended families, or anything unusual, consult a licensed attorney.",
+        a: "This is general legal information, not legal advice. For a simple estate, you can write a legally valid simple will for free in about ten minutes. It does not require a lawyer, a notary, or an online service fee. Notarization is not required for a basic will in nearly every state. For complex estates, blended families, or anything unusual, consult a licensed attorney.",
       },
       {
         q: "What do I need for a valid simple will?",
@@ -483,7 +484,7 @@ const HAND_WRITTEN_POSTS: BlogPost[] = [
 <li><strong>Your wishes are straightforward.</strong> "Everything to my spouse, then to my kids equally" is the most common pattern, and it's trivially handled in a simple will.</li>
 <li><strong>You don't own a business.</strong> Businesses create complications — succession, valuation, operational control — that a simple will doesn't handle well.</li>
 <li><strong>You don't have unusual family dynamics.</strong> No blended family disputes, no estranged children, no disputes over who should inherit.</li>
-<li><strong>You don't expect estate tax issues.</strong> The federal estate tax exemption is high (over $13M per person in 2026), so most estates don't owe federal estate tax. But some states have lower thresholds.</li>
+<li><strong>You don't expect estate tax issues.</strong> The federal estate tax exemption is high ($15 million per person in 2026, per the IRS), so most estates don't owe federal estate tax. But some states have lower thresholds.</li>
 <li><strong>You don't have beneficiaries with special needs.</strong> Leaving money directly to someone on government benefits can disqualify them from those benefits. This needs a special-needs trust, which needs a lawyer.</li>
 <li><strong>You're not trying to exclude a spouse.</strong> Most states protect spouses from being fully disinherited. You generally cannot write a simple will that leaves your spouse nothing.</li>
 </ul>
@@ -492,7 +493,7 @@ const HAND_WRITTEN_POSTS: BlogPost[] = [
 
 <h2>When You Should See a Lawyer</h2>
 
-<p>There are real situations where the cost of a lawyer ($300-$1,500 for a standard estate plan in most markets) is worth it. These include:</p>
+<p>There are real situations where the cost of a lawyer is worth it. These include:</p>
 
 <h3>Blended Families With Inheritance Conflicts</h3>
 
@@ -604,7 +605,7 @@ const HAND_WRITTEN_POSTS: BlogPost[] = [
 
 <h2>Mistake 1: Signing Without Enough Witnesses</h2>
 
-<p>Almost every US state requires two witnesses for a valid will. A few require three. Some states allow a single witness in very limited circumstances (holographic wills, for example). Getting this number wrong is the single most common reason a will gets invalidated.</p>
+<p>Almost every US state requires two witnesses for a valid will. No state requires more than two. Some states allow a single witness in very limited circumstances (holographic wills, for example). Getting this number wrong is the single most common reason a will gets invalidated.</p>
 
 <p><strong>The fix:</strong> Check your <a href="/will-requirements">state's witness requirements</a> before you sign. Err on the side of more rather than fewer. Two adult witnesses who are not beneficiaries is the safest universal standard.</p>
 
@@ -743,7 +744,8 @@ function generateStatePostBody(s: StateRequirements): string {
   const notarizationRequired = s.notarization.required;
   const selfProving = s.self_proving_affidavit.available;
   const holographic = s.holographic_wills.recognized;
-  const electronic = s.electronic_wills.recognized;
+  const electronicStatus = electronicWillStatus(s.electronic_wills);
+  const electronic = electronicStatus === "in_effect";
   const minAge = s.minimum_age.standard;
 
   return `
@@ -791,13 +793,13 @@ function generateStatePostBody(s: StateRequirements): string {
 
 <p>${notarizationRequired ? `${stateName} requires notarization for a valid will. ${s.notarization.notes}` : `${stateName} does not require a will to be notarized to be valid. A signed and witnessed will is enough. ${s.notarization.notes}`}</p>
 
-<p>${selfProving ? `${stateName} does allow a self-proving affidavit, which is a short notarized document attached to the will where you and your witnesses swear under oath that everything was signed properly. It is optional, but it is strongly recommended &mdash; a self-proving affidavit means the probate court can admit the will without having to contact your witnesses later. ${s.self_proving_affidavit.requirements}` : `${stateName} does not currently recognize self-proving affidavits for wills.`}</p>
+<p>${selfProving && s.self_proving_affidavit.method === "attestation_clause" ? `${stateName} does not use a notarized self-proving affidavit. Instead, the witnesses sign an attestation clause declaring under penalty of perjury that the will was properly executed, which lets the probate court accept the will without contacting them later. No notary is needed. ${s.self_proving_affidavit.requirements}` : selfProving ? `${stateName} does allow a self-proving affidavit, which is a short notarized document attached to the will where you and your witnesses swear under oath that everything was signed properly. It is optional, but it is strongly recommended &mdash; a self-proving affidavit means the probate court can admit the will without having to contact your witnesses later. ${s.self_proving_affidavit.requirements}` : `${stateName} does not currently recognize self-proving affidavits for wills.`}</p>
 
 <h2>Holographic, Electronic, and Oral Wills in ${stateName}</h2>
 
 <p><strong>Holographic (handwritten) wills:</strong> ${holographic ? `Recognized in ${stateName}. ${s.holographic_wills.notes}` : `Not recognized in ${stateName}. A valid will must be typed or printed and signed in front of witnesses.`}</p>
 
-<p><strong>Electronic wills:</strong> ${electronic ? `Recognized in ${stateName} under specific conditions. ${s.electronic_wills.notes}` : `Not currently recognized in ${stateName}. Stick with a printed, physically signed will.`}</p>
+<p><strong>Electronic wills:</strong> ${electronic ? `Recognized in ${stateName} under specific conditions. ${s.electronic_wills.notes}` : electronicStatus === "enacted_pending" ? `Enacted but not yet in effect in ${stateName}. ${s.electronic_wills.notes} Until it takes effect, stick with a printed, physically signed will.` : `Not currently recognized in ${stateName}. Stick with a printed, physically signed will.`}</p>
 
 <p><strong>Nuncupative (oral) wills:</strong> ${s.nuncupative_wills.recognized ? `Recognized in ${stateName} under very limited circumstances. ${s.nuncupative_wills.notes}` : `Not recognized in ${stateName}.`}</p>
 

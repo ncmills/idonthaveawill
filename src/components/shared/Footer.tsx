@@ -63,11 +63,9 @@ export default function Footer() {
               <span
                 className="text-[var(--color-sage)] font-semibold"
                 style={{ fontSize: "1.3em", lineHeight: 0 }}
-                aria-hidden="true"
               >
                 .
               </span>
-              <span className="sr-only">.</span>
               com
             </p>
             <p className="mt-2 font-[family-name:var(--font-display)] italic text-[14px] text-[var(--color-ink-soft)]">
@@ -102,7 +100,7 @@ export default function Footer() {
 
         <div className="mt-8 border-t border-[var(--color-rule)] pt-5 flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
           <p className="text-[12px] text-[var(--color-ink-soft)]">
-            &copy; {new Date().getFullYear()} idonthaveawill.com
+            &copy; {new Date().getFullYear()} Imfrustrated.org, Inc.
           </p>
           <div className="flex items-center gap-7 text-[12px]">
             <Link
