@@ -29,7 +29,7 @@ export default function StateWillLawsReportPage() {
   const electronic = states.filter((s) => electronicWillStatus(s.electronic_wills) === "in_effect");
   const electronicPending = states.filter((s) => electronicWillStatus(s.electronic_wills) === "enacted_pending");
   const nuncupative = states.filter((s) => s.nuncupative_wills.recognized);
-  const selfProving = states.filter((s) => s.self_proving_affidavit.available);
+  const selfProving = states.filter((s) => s.self_proving_affidavit.available && s.self_proving_affidavit.method !== "attestation_clause");
   const witness2 = states.filter((s) => s.witness_requirements.count === 2);
   const witness3 = states.filter((s) => s.witness_requirements.count === 3);
   const minAge18 = states.filter((s) => s.minimum_age.standard === 18);

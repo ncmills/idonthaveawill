@@ -185,7 +185,7 @@ const CALIFORNIA: StateDeepDive = {
       {
         title: "Assuming a notary makes the will \"self-proving\"",
         body:
-          "Unlike many states, California has no traditional self-proving affidavit. Notarizing your will does not let your witnesses skip proving it after you die. California proves a will through a subscribing witness's sworn declaration — Judicial Council form DE-131, under Prob. Code § 8220 — completed after death. Keep a record of who your witnesses were and how to reach them; a notary stamp will not stand in for them.",
+          "Unlike many states, California has no traditional self-proving affidavit. Notarizing your will does not let your witnesses skip proving it after you die. California instead uses an attestation clause that the two witnesses sign under penalty of perjury (the Prob. Code § 6240 statutory-will form; Prob. Code § 8220 governs proof of a will). If your will lacks that clause, a witness's sworn declaration (Judicial Council form DE-131) is completed after death. Either way, keep a record of who your witnesses were and how to reach them; a notary stamp will not stand in for them.",
       },
       {
         title: "A \"holographic\" will that is typed or filled in on a form",
@@ -245,7 +245,7 @@ const CALIFORNIA: StateDeepDive = {
     {
       question: "Does a will need to be notarized in California?",
       answer:
-        "No. A California will is valid when you sign it and two witnesses, present at the same time, also sign it (Prob. Code § 6110). Notarization is not required, and it does not make the will \"self-proving\" the way it does in some states — California instead proves a will after death through a subscribing witness's sworn statement (form DE-131, Prob. Code § 8220). Notarizing adds nothing to a California will's validity and never replaces the two witnesses.",
+        "No. A California will is valid when you sign it and two witnesses, present at the same time, also sign it (Prob. Code § 6110). Notarization is not required, and it does not make the will \"self-proving\" the way it does in some states — California has no notarized self-proving affidavit and instead relies on an attestation clause the witnesses sign under penalty of perjury (Prob. Code § 6240 statutory form; Prob. Code § 8220 on proof of a will). Notarizing adds nothing to a California will's validity and never replaces the two witnesses.",
     },
     {
       question: "Can I write my own will by hand in California?",
