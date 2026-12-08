@@ -72,7 +72,6 @@ export function getReferralForState(stateAbbr: string, stateName: string) {
     url,
     barName: name,
     stateName,
-    costEstimate: "$150–$500",
     description: `Find an estate planning attorney through the ${name}'s lawyer referral service.`,
   };
 }

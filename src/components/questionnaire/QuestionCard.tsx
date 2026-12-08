@@ -14,6 +14,8 @@ interface QuestionCardProps {
   isLast: boolean;
   nextLabel?: string;
   nextDisabled?: boolean;
+  /** Shown when the person presses Continue while a required field is missing. */
+  disabledMessage?: string;
 }
 
 export default function QuestionCard({
@@ -27,8 +29,10 @@ export default function QuestionCard({
   isLast,
   nextLabel,
   nextDisabled = false,
+  disabledMessage = "Please fill in the required fields above to continue.",
 }: QuestionCardProps) {
   const [showWhy, setShowWhy] = useState(false);
+  const [showMissing, setShowMissing] = useState(false);
 
   return (
     <motion.div
@@ -93,8 +97,14 @@ export default function QuestionCard({
           )}
 
           <button
-            onClick={onNext}
-            disabled={nextDisabled}
+            onClick={() => {
+              if (nextDisabled) {
+                setShowMissing(true);
+                return;
+              }
+              onNext();
+            }}
+            aria-disabled={nextDisabled}
             className={`iha-seal ${nextDisabled ? "opacity-50 cursor-not-allowed" : ""}`}
           >
             <span className="iha-seal-mark" aria-hidden="true" />
@@ -104,6 +114,11 @@ export default function QuestionCard({
             </svg>
           </button>
         </div>
+        {nextDisabled && showMissing && (
+          <p role="alert" className="mt-4 text-right text-[14px] text-[#9b2c2c]">
+            {disabledMessage}
+          </p>
+        )}
       </div>
     </motion.div>
   );

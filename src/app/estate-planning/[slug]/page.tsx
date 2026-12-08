@@ -304,8 +304,8 @@ export default async function EstatePlanningStatePage({ params }: Props) {
               <li className="flex gap-2">
                 <span className="text-red-400 mt-1 shrink-0">&#10005;</span>
                 <span>
-                  <strong>Not having a will at all.</strong> 67% of Americans
-                  don&apos;t have one. Without it, {state.state}&apos;s
+                  <strong>Not having a will at all.</strong> Many Americans
+                  never make one. Without it, {state.state}&apos;s
                   default laws decide everything.
                 </span>
               </li>

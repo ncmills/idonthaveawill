@@ -3,6 +3,7 @@ import { buildOpenGraph } from "@/lib/og";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getAllStates } from "@/lib/stateData";
+import { electronicWillStatus } from "@/lib/ewillStatus";
 import { slugToState, stateToSlug, getStateUrl, getEstatePlanningUrl } from "@/lib/stateSlugs";
 import { COMMUNITY_PROPERTY_STATES } from "@/lib/types";
 import { getStateDeepDive } from "@/lib/stateDeepDives";
@@ -30,7 +31,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const witnesses = state.witness_requirements.count;
   const needsNotary = state.notarization.required;
   const holographic = state.holographic_wills.recognized;
-  const electronic = state.electronic_wills.recognized;
+  const electronic = electronicWillStatus(state.electronic_wills) === "in_effect";
 
   const hookParts: string[] = [];
   if (holographic) hookParts.push("Holographic Wills");
@@ -97,10 +98,9 @@ function ElectronicWillsBadge({
 }: {
   ew: { recognized: boolean; effective_date?: string | null };
 }) {
-  const eff = ew.effective_date ? new Date(`${ew.effective_date}T00:00:00Z`) : null;
-  const pending = ew.recognized && eff !== null && !Number.isNaN(eff.getTime()) && eff.getTime() > Date.now();
-  if (pending && eff) {
-    const when = eff.toLocaleDateString("en-US", { month: "long", year: "numeric", timeZone: "UTC" });
+  const pending = electronicWillStatus(ew) === "enacted_pending";
+  if (pending && ew.effective_date) {
+    const when = new Date(`${ew.effective_date}T00:00:00Z`).toLocaleDateString("en-US", { month: "long", year: "numeric", timeZone: "UTC" });
     return (
       <span className="inline-flex items-center gap-1 text-amber-800 bg-amber-50 px-2.5 py-1 rounded-full text-sm font-medium">
         <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2.5} aria-hidden="true">
@@ -176,7 +176,7 @@ export default async function StatePage({ params }: Props) {
           "@type": "Answer",
           text: state.holographic_wills.recognized
             ? `Yes, ${state.state} recognizes holographic wills. ${state.holographic_wills.notes}`
-            : `No, ${state.state} does not recognize holographic wills. ${state.holographic_wills.notes}`,
+            : `No, ${state.state} does not generally recognize holographic wills. ${state.holographic_wills.notes}`,
         },
       },
       {
@@ -519,8 +519,10 @@ export default async function StatePage({ params }: Props) {
               Electronic Wills
             </h2>
             <p className="mt-3 text-gray-600 leading-relaxed">
-              {state.electronic_wills.recognized ? (
+              {electronicWillStatus(state.electronic_wills) === "in_effect" ? (
                 <>{state.state} <strong>recognizes</strong> electronic wills. </>
+              ) : electronicWillStatus(state.electronic_wills) === "enacted_pending" ? (
+                <>{state.state} <strong>has enacted but not yet brought into effect</strong> an electronic wills law. </>
               ) : (
                 <>{state.state} <strong>does not currently recognize</strong> electronic wills. </>
               )}
@@ -594,7 +596,7 @@ export default async function StatePage({ params }: Props) {
                 );
               })}
             </ul>
-            <p className="mt-3 text-xs text-gray-400">Last verified {state.last_researched}</p>
+            <p className="mt-3 text-xs text-gray-400">Last researched {state.last_researched}</p>
           </section>
         </div>
 

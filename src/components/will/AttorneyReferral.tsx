@@ -21,12 +21,9 @@ export default function AttorneyReferral({ stateAbbr, stateName }: AttorneyRefer
         Want an attorney to review your draft?
       </h3>
       <p className="mt-4 text-[15px] leading-relaxed text-[var(--color-cream)]/85">
-        A licensed estate planning attorney can review your will for{" "}
-        <span className="font-[family-name:var(--font-display)] italic text-[var(--color-cream)]">
-          {referral.costEstimate}
-        </span>{" "}
-        (typical flat fee). They&apos;ll catch anything specific to your situation
-        that a general tool can&apos;t.
+        A licensed estate planning attorney can review your will, often for a flat
+        fee. They&apos;ll catch anything specific to your situation that a general
+        tool can&apos;t.
       </p>
       <p className="mt-3 text-[13px] leading-relaxed text-[var(--color-cream)]/60">
         {referral.description}

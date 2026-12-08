@@ -23,34 +23,34 @@ export default function Header() {
 
   return (
     <header className="no-print bg-[var(--color-cream)] border-b border-[var(--color-rule)]">
-      <div className="px-6 sm:px-10 lg:px-20 py-5 flex items-center justify-between">
+      <div className="px-4 sm:px-10 lg:px-20 py-5 flex items-center justify-between gap-3">
         <Link href="/" className="group" aria-label="idonthaveawill.com — home">
           <Wordmark className="text-[21px] md:text-[22px]" size={22} markSize={27} />
         </Link>
 
-        <div className="flex items-center gap-7">
+        <div className="flex items-center gap-4 md:gap-7 shrink-0">
           <Link
             href="/will-requirements"
-            className="text-[13px] text-[var(--color-ink-soft)] hover:text-[var(--color-ink)] transition-colors hidden sm:block"
+            className="text-[13px] text-[var(--color-ink-soft)] hover:text-[var(--color-ink)] transition-colors hidden sm:block whitespace-nowrap"
           >
             State Requirements
           </Link>
           <Link
             href="/estate-planning"
-            className="text-[13px] text-[var(--color-ink-soft)] hover:text-[var(--color-ink)] transition-colors hidden sm:block"
+            className="text-[13px] text-[var(--color-ink-soft)] hover:text-[var(--color-ink)] transition-colors hidden sm:block whitespace-nowrap"
           >
             Estate Planning
           </Link>
           <Link
             href="/blog"
-            className="text-[13px] text-[var(--color-ink-soft)] hover:text-[var(--color-ink)] transition-colors hidden sm:block"
+            className="text-[13px] text-[var(--color-ink-soft)] hover:text-[var(--color-ink)] transition-colors hidden sm:block whitespace-nowrap"
           >
             Blog
           </Link>
           <Link
             href="/create"
             onClick={() => trackCtaClicked("header_begin")}
-            className="font-[family-name:var(--font-display)] italic text-[14px] text-[var(--color-ink)] underline decoration-[var(--color-sage)] decoration-[1.5px] underline-offset-[5px] hover:decoration-[var(--color-ink)] transition-colors"
+            className="font-[family-name:var(--font-display)] italic text-[14px] text-[var(--color-ink)] underline decoration-[var(--color-sage)] decoration-[1.5px] underline-offset-[5px] hover:decoration-[var(--color-ink)] transition-colors whitespace-nowrap hidden min-[420px]:inline"
           >
             Begin a draft
           </Link>

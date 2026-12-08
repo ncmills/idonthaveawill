@@ -7,7 +7,7 @@ const features = [
   {
     roman: "ii",
     title: "Your will is always free",
-    description: "No hidden fees. Optional add-ons for related documents.",
+    description: "No hidden fees. No paid version.",
   },
   {
     roman: "iii",

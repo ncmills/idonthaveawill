@@ -226,8 +226,12 @@ export function generateWill(rawAnswers: WillAnswers): GeneratedWill {
 
   // Testimonium
   const minAge = stateReqs.minimum_age.standard;
+  // California proves a will by the witnesses' penalty-of-perjury attestation clause (Prob. Code 6240, 8220), not a notarized affidavit.
+  const notarizedAffidavit =
+    stateReqs.self_proving_affidavit.available &&
+    stateReqs.self_proving_affidavit.method !== "attestation_clause";
   const minAgeWord = minAge === 18 ? "eighteen (18)" : minAge === 16 ? "sixteen (16)" : minAge === 14 ? "fourteen (14)" : `${minAge}`;
-  const testimonium = `IN WITNESS WHEREOF, I, ${fullName}, the Testator, sign my name to this instrument this _______ day of _________________, 20_____, and being first duly sworn, do hereby declare to the undersigned authority that I sign and execute this instrument as my Last Will and Testament and that I sign it willingly, that I execute it as my free and voluntary act for the purposes therein expressed, and that I am ${minAgeWord} years of age or older, of sound mind, and under no constraint or undue influence.`;
+  const testimonium = `IN WITNESS WHEREOF, I, ${fullName}, the Testator, sign my name to this instrument this _______ day of _________________, 20_____, ${notarizedAffidavit ? "and being first duly sworn, do hereby declare to the undersigned authority that I sign" : "and I declare that I sign"} and execute this instrument as my Last Will and Testament and that I sign it willingly, that I execute it as my free and voluntary act for the purposes therein expressed, and that I am ${minAgeWord} years of age or older, of sound mind, and under no constraint or undue influence.`;
 
   // Signature block
   const signatureBlock = `
@@ -258,7 +262,7 @@ Address                                      Date
   // signature lines. Skip the affidavit entirely when there are no witnesses;
   // otherwise loop the witness signature lines to match the actual count.
   let selfProvingAffidavit: string | undefined;
-  if (stateReqs.self_proving_affidavit.available && witnessCount > 0) {
+  if (notarizedAffidavit && witnessCount > 0) {
     const witnessSignatureLines = Array.from({ length: witnessCount }, (_, i) =>
       `________________________________________    ________________________________________\nWitness ${i + 1} Signature                          Printed Name`
     ).join("\n\n");

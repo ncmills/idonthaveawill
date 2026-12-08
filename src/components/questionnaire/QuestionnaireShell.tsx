@@ -51,7 +51,8 @@ export default function QuestionnaireShell() {
     currentStep,
     currentStepIndex,
     direction,
-    totalSteps,
+    stepNumber,
+    stepTotal,
     progress,
     isFirst,
     isLast,
@@ -97,8 +98,8 @@ export default function QuestionnaireShell() {
       <div className="max-w-2xl mx-auto px-4 py-8">
         <ProgressBar
           progress={progress}
-          currentStep={currentStepIndex}
-          totalSteps={totalSteps}
+          stepNumber={stepNumber}
+          totalSteps={stepTotal}
         />
 
         <div className="mt-8 relative overflow-hidden">

@@ -16,7 +16,7 @@ export default function PreviewWill() {
             </h2>
             <p className="mt-6 text-[16px] text-[var(--color-ink-soft)] leading-relaxed max-w-md">
               A plainly formatted draft, prepared for your state, printed on
-              letter-sized paper. No watermarks. No branding. Just a document
+              letter-sized paper. Just a document
               you can take to an attorney, a notary, or a pair of witnesses.
             </p>
 

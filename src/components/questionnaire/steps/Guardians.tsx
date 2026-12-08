@@ -28,6 +28,7 @@ export default function Guardians({ answers, updateAnswers, onNext, onPrev, isFi
       isFirst={isFirst}
       isLast={isLast}
       nextDisabled={!canProceed}
+      disabledMessage="Please enter your guardian's name and relationship to continue."
       whyWeAsk="Naming a guardian is one of the most important things a will does for parents with young children. If both parents pass away (or if you're a single parent), a court decides who raises your kids. Without a will, the judge makes that choice based on state law and whoever petitions — which may not be the person you'd choose. By naming a guardian here, you tell the court your preference. Courts almost always honor the parent's choice unless there's a serious concern. We also ask for a backup guardian in case your first choice can't serve. The inheritance age question lets you control when your children actually receive money — many parents choose 21 or 25 instead of 18, because an 18-year-old suddenly receiving a large sum can be risky. Until that age, the money is managed by your executor or a court-appointed trustee for the child's care, education, and support."
     >
       <h2 >
@@ -46,7 +47,9 @@ export default function Guardians({ answers, updateAnswers, onNext, onPrev, isFi
       <div className="mt-6 space-y-6">
         <div className="space-y-3">
           <h3 className="font-medium text-gray-700">Primary Guardian</h3>
+          <label htmlFor="guardian-name" className="block text-[13px] text-gray-600">Full name</label>
           <input
+            id="guardian-name"
             type="text"
             placeholder="Full name"
             value={guardian.name}
@@ -75,7 +78,9 @@ export default function Guardians({ answers, updateAnswers, onNext, onPrev, isFi
           <h3 className="font-medium text-gray-700">
             Backup Guardian <span className="text-gray-400 font-normal">(recommended)</span>
           </h3>
+          <label htmlFor="alt-guardian-name" className="block text-[13px] text-gray-600">Full name</label>
           <input
+            id="alt-guardian-name"
             type="text"
             placeholder="Full name"
             value={altGuardian.name}

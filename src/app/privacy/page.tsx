@@ -117,8 +117,9 @@ export default function PrivacyPage() {
             Contact
           </h2>
           <p className="text-gray-600 leading-relaxed">
-            If you have questions about this privacy policy, contact us at
-            info@idonthaveawill.com.
+            idonthaveawill.com is operated by Imfrustrated.org, Inc., a New York
+            not-for-profit corporation. If you have questions about this privacy
+            policy, contact us at info@idonthaveawill.com.
           </p>
         </section>
       </div>

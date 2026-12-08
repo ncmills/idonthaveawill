@@ -26,6 +26,16 @@ export default function TermsPage() {
       <div className="prose prose-gray max-w-none space-y-6">
         <section>
           <h2 className="text-xl font-semibold text-[var(--color-brand)]">
+            Who Operates This Site
+          </h2>
+          <p className="text-gray-600 leading-relaxed">
+            idonthaveawill.com is operated by Imfrustrated.org, Inc., a New York
+            not-for-profit corporation.
+          </p>
+        </section>
+
+        <section>
+          <h2 className="text-xl font-semibold text-[var(--color-brand)]">
             Not Legal Advice
           </h2>
           <p className="text-gray-600 leading-relaxed">
@@ -43,7 +53,7 @@ export default function TermsPage() {
           </h2>
           <p className="text-gray-600 leading-relaxed">
             Use of this tool does not create an attorney-client relationship
-            between you and idonthaveawill.com or any of its operators. We do
+            between you and idonthaveawill.com or Imfrustrated.org, Inc. We do
             not review your answers for legal sufficiency, draw legal
             conclusions, provide specific legal advice, or apply the law to your
             individual circumstances.
@@ -82,7 +92,7 @@ export default function TermsPage() {
             Limitation of Liability
           </h2>
           <p className="text-gray-600 leading-relaxed">
-            idonthaveawill.com and its operators shall not be liable for any
+            Imfrustrated.org, Inc. shall not be liable for any
             damages arising from the use of this tool, including but not limited
             to direct, indirect, incidental, punitive, and consequential
             damages. Use this tool at your own risk.

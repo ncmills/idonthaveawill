@@ -1,4 +1,5 @@
 import type { StateRequirements, WillAnswers, ChecklistItem } from "./types";
+import { electronicWillStatus } from "./ewillStatus";
 
 export function generateExecutionChecklist(
   stateReqs: StateRequirements,
@@ -166,6 +167,21 @@ export function generateExecutionChecklist(
         .map((c) => ({ text: c })),
       required: true,
     });
+  } else if (stateReqs.self_proving_affidavit.available && stateReqs.self_proving_affidavit.method === "attestation_clause") {
+    items.push({
+      step: step++,
+      title: "Have both witnesses sign the attestation clause (no notary needed)",
+      requirement:
+        `${stateName} proves a will through the attestation clause that the witnesses sign, declaring under penalty of perjury that the will was properly executed. No notary or separate affidavit is needed.`,
+      howTo:
+        "Have both witnesses read the attestation clause on the signature page, then sign, print their names, and add their addresses and the date. Both witnesses must be present with you at the same time. Do not take the will to a notary in place of the witness signatures; notarization alone is not sufficient.",
+      why:
+        "When the will goes through probate, the court can accept the witnesses' signed attestation clause as proof of proper execution, so no witness has to be found to testify.",
+      citations: stateReqs.statute_citations
+        .filter((c) => c.toLowerCase().includes("6110"))
+        .map((c) => ({ text: c })),
+      required: true,
+    });
   } else if (stateReqs.self_proving_affidavit.available) {
     items.push({
       step: step++,
@@ -319,7 +335,7 @@ export function generateExecutionChecklist(
       : `${stateName} does not allow someone else to sign your will for you. ${sentence(sig.proxy_signing_rules)}`;
     const forms = [
       `Handwritten (holographic) wills: ${stateReqs.holographic_wills.recognized ? "recognized" : "not recognized"}. ${sentence(stateReqs.holographic_wills.notes)}`,
-      `Electronic wills: ${stateReqs.electronic_wills.recognized ? "recognized" : "not recognized"}. ${sentence(stateReqs.electronic_wills.notes)}`,
+      `Electronic wills: ${({ in_effect: "recognized", enacted_pending: "enacted but not yet in effect", none: "not recognized" } as const)[electronicWillStatus(stateReqs.electronic_wills)]}. ${sentence(stateReqs.electronic_wills.notes)}`,
       `Oral (nuncupative) wills: ${stateReqs.nuncupative_wills.recognized ? "recognized in limited circumstances" : "not recognized"}. ${sentence(stateReqs.nuncupative_wills.notes)}`,
     ].join(" ");
     items.push({
@@ -343,7 +359,7 @@ export function generateExecutionChecklist(
     requirement:
       "This is not required by law — you can sign and execute your will without an attorney. However, we strongly recommend having a licensed attorney in your state review your document before or after signing.",
     howTo:
-      "Find an estate planning attorney in your area. Many offer a flat fee for a simple will review — often $150–$500. You can search your state's bar association website for referrals, or use a service like your local legal aid society if cost is a concern. Bring a printed copy of your will (signed or unsigned) and be prepared to discuss your family situation and assets. An attorney can review it in a single meeting and flag any issues.",
+      "Find an estate planning attorney in your area. Many offer a flat fee for a simple will review; ask for the price up front. You can search your state's bar association website for referrals, or use a service like your local legal aid society if cost is a concern. Bring a printed copy of your will (signed or unsigned) and be prepared to discuss your family situation and assets. An attorney can review it in a single meeting and flag any issues.",
     why:
       "No state requires you to hire an attorney to make a valid will — this tool exists precisely because a simple will can be prepared without one. That said, an attorney can catch issues this tool can't: whether your estate would benefit from a trust, whether your beneficiary designations on retirement accounts or life insurance conflict with your will, whether your state has formalities or recent law changes we may not have fully addressed, or whether your specific family situation creates complications (like blended families or property in multiple states). Think of it as a second set of eyes. The cost of a review is small compared to the cost of a will that doesn't hold up.",
     citations: stateReqs.statute_citations
