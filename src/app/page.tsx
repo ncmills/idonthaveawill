@@ -49,7 +49,7 @@ const jsonLd = {
         "Self-proving affidavit generation",
         "Print-ready document output",
         "PDF and Word document export",
-        "100% client-side — no data stored on servers",
+        "Will generated in your browser — names, addresses and amounts stay on your device",
       ],
     },
     {
@@ -84,7 +84,7 @@ const jsonLd = {
           name: "Is this tool really free?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "Yes, idonthaveawill.com is completely free. No account is needed, no credit card, and no upsell. Your data stays entirely on your device — nothing is stored on our servers. There is no paid version.",
+            text: "Yes, idonthaveawill.com is completely free. No account is needed, no credit card, and no upsell. Your names, addresses and amounts stay on your device. There is no paid version.",
           },
         },
         {
@@ -116,7 +116,7 @@ const jsonLd = {
           name: "Is my data safe? Where is my information stored?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "Your data never leaves your browser. The entire will is generated client-side on your device. We do not store your name, address, beneficiaries, or any personal information on our servers. The only data we collect is anonymous usage statistics (like which state you selected).",
+            text: "Your names, addresses, beneficiaries and amounts never leave your device. The entire will is generated client-side in your browser. We do receive anonymous answers (such as your state, marital status and whether you have children) and step progress for statistics, your email only if you enter it, and analytics from PostHog and Vercel Web Analytics.",
           },
         },
         {

@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: "Privacy Policy",
   description:
-    "Privacy policy for idonthaveawill.com. Your will content never leaves your browser. We collect optional emails and anonymized usage statistics only.",
+    "Privacy policy for idonthaveawill.com. Your names, addresses and amounts never leave your device. We collect anonymous answers and step progress, an optional email, and analytics (PostHog and Vercel Web Analytics).",
   alternates: {
     canonical: "https://idonthaveawill.com/privacy",
   },
@@ -26,13 +26,15 @@ export default function PrivacyPage() {
       <div className="prose prose-gray max-w-none space-y-6">
         <section>
           <h2 className="text-xl font-semibold text-[var(--color-brand)]">
-            Your Data Stays on Your Device
+            Your Personal Details Stay on Your Device
           </h2>
           <p className="text-gray-600 leading-relaxed">
-            idonthaveawill.com is designed with privacy as a core principle. All
-            information you enter — your name, family details, beneficiaries, and
-            everything else — stays entirely on your device. We do not collect,
-            store, transmit, or have access to any of the data you provide.
+            idonthaveawill.com is designed with privacy as a core principle. The
+            names, addresses, beneficiaries, and dollar amounts you enter stay on
+            your device. We do not collect, store, or have access to them. We do
+            receive a small amount of anonymous information (your state, a few
+            yes/no choices, and which step you are on) and, only if you enter it,
+            your email address. Each is described below.
           </p>
         </section>
 
@@ -46,8 +48,8 @@ export default function PrivacyPage() {
             browser&apos;s session storage so you don&apos;t lose progress if you
             refresh the page. This data is automatically cleared when you close
             your browser tab. The text of your will, including every name and wish, stays on your
-            device and is never sent to our servers or any third party. The only
-            thing we receive is anonymous category counts, described below.
+            device and is not sent to us or any third party. The only
+            information we receive is what is listed under &ldquo;What We Collect&rdquo; below.
           </p>
         </section>
 
@@ -56,16 +58,29 @@ export default function PrivacyPage() {
             What We Collect
           </h2>
           <p className="text-gray-600 leading-relaxed mb-3">
-            <strong>Email (optional):</strong> If you opt in to annual will
-            review reminders, we store your email address and selected state.
-            Nothing else. You can unsubscribe at any time.
+            <strong>Email (optional):</strong> Only if you enter it to receive
+            annual will review reminders, we store your email address and
+            selected state (via /api/subscribe). Nothing else. You can
+            unsubscribe at any time.
+          </p>
+          <p className="text-gray-600 leading-relaxed mb-3">
+            <strong>Step progress:</strong> As you move through the form, we
+            record which step you reached and which step you left (via
+            /api/funnel) so we can see where people get stuck. This contains
+            no names, addresses, or amounts.
+          </p>
+          <p className="text-gray-600 leading-relaxed mb-3">
+            <strong>Analytics:</strong> We use two analytics tools, PostHog and
+            Vercel Web Analytics, to count visits and page views. Like any web
+            service, they receive standard request information such as your
+            browser type and IP address. PostHog also sets a first-party cookie.
           </p>
           <p className="text-gray-600 leading-relaxed">
-            <strong>Anonymous usage statistics:</strong> When you generate a
-            will, we collect anonymized, categorical data about your selections
+            <strong>Anonymous answers:</strong> When you generate a
+            will, we collect anonymized, categorical answers (via /api/stats)
             — for example, which state you selected, your marital status
-            category, and whether you included certain provisions (like digital
-            assets or pet care). This data contains no names, addresses,
+            category, whether you have children, and whether you included
+            certain provisions (like digital assets or pet care). This data contains no names, addresses,
             amounts, or any information that could identify you. We may share
             aggregate statistical reports with third parties.
           </p>
@@ -80,10 +95,9 @@ export default function PrivacyPage() {
             <li>Addresses, cities, or counties</li>
             <li>Specific bequest descriptions or dollar amounts</li>
             <li>Any free-text content you enter</li>
-            <li>Your IP address</li>
           </ul>
           <p className="text-gray-600 leading-relaxed mt-3">
-            <strong>Your will content never leaves your browser.</strong> The
+            <strong>The text of your will stays on your device.</strong> The
             will document is generated entirely on your device. We cannot see,
             access, or store your will.
           </p>

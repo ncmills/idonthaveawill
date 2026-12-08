@@ -126,7 +126,7 @@ const HAND_WRITTEN_POSTS: BlogPost[] = [
 <li><strong>Signatures and witnesses.</strong> Most states require the will to be signed in front of two witnesses.</li>
 </ul>
 
-<p>That's the core of a valid simple will. You can write one in ten minutes using our <a href="/create">free will drafting tool</a>, which walks you through the questions and generates a state-specific document. No account, no cost, no data stored on our servers.</p>
+<p>That's the core of a valid simple will. You can write one in ten minutes using our <a href="/create">free will drafting tool</a>, which walks you through the questions and generates a state-specific document. No account, no cost, and your names and addresses stay on your device.</p>
 
 <p>The single best thing you can do for the people you love — even if you don't own much — is leave them a plan instead of a problem.</p>
 `,
@@ -245,7 +245,7 @@ const HAND_WRITTEN_POSTS: BlogPost[] = [
 
 <p>People often assume intestate succession will produce roughly the same result a will would have produced, just with more paperwork. That is not true. Intestate succession ignores partners, stepchildren, friends, charities, specific wishes, guardianship preferences, and personal relationships. It can leave the people closest to you with nothing and give the people you barely speak to everything.</p>
 
-<p>The fix is a simple will. It does not have to be complicated, and it does not have to cost money. Use our <a href="/create">free will drafting tool</a> to write one in about ten minutes. State-specific, no account required, nothing stored on our servers. Whatever you decide, make it a decision — not a default.</p>
+<p>The fix is a simple will. It does not have to be complicated, and it does not have to cost money. Use our <a href="/create">free will drafting tool</a> to write one in about ten minutes. State-specific, no account required, your names and addresses stay on your device. Whatever you decide, make it a decision — not a default.</p>
 `,
     faqs: [
       {
@@ -350,7 +350,7 @@ const HAND_WRITTEN_POSTS: BlogPost[] = [
 
 <p>Here's where most people get stuck. You don't need a lawyer to draft a simple will — but you do need the document to be written in the right form and include the right language to be valid.</p>
 
-<p>The easiest way to handle this is with a free will drafting tool that walks you through the questions and generates a state-specific document. Our <a href="/create">free tool</a> does exactly this: you answer a series of questions (about ten minutes), and it produces a downloadable PDF tailored to your state. No account required, nothing stored on our servers. You read, sign, and keep it.</p>
+<p>The easiest way to handle this is with a free will drafting tool that walks you through the questions and generates a state-specific document. Our <a href="/create">free tool</a> does exactly this: you answer a series of questions (about ten minutes), and it produces a downloadable PDF tailored to your state. No account required, and your names and addresses stay on your device. You read, sign, and keep it.</p>
 
 <p>If you'd rather draft it yourself, a valid simple will typically includes:</p>
 
@@ -843,7 +843,7 @@ ${selfProving ? `<li><strong>Sign the self-proving affidavit</strong> in front o
 
 <h2>Start Your ${stateName} Will Now</h2>
 
-<p>The easiest way to get a valid ${stateName} will done today is our <a href="/create">free drafting tool</a>. It walks you through the questions, generates a ${stateName}-specific document with the correct clauses, and gives you signing instructions tailored to ${stateName}&rsquo;s requirements. No account, no cost, nothing stored on our servers. You&rsquo;ll have a draft ready in about ten minutes.</p>
+<p>The easiest way to get a valid ${stateName} will done today is our <a href="/create">free drafting tool</a>. It walks you through the questions, generates a ${stateName}-specific document with the correct clauses, and gives you signing instructions tailored to ${stateName}&rsquo;s requirements. No account, no cost, and your names and addresses stay on your device. You&rsquo;ll have a draft ready in about ten minutes.</p>
 
 <p>Whatever you decide, decide. A simple will is one of the most meaningful things you can leave the people you love &mdash; and it&rsquo;s one of the easiest things to put off until it&rsquo;s too late.</p>
 `;

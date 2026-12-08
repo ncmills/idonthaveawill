@@ -42,7 +42,7 @@ export const metadata: Metadata = {
     template: "%s | idonthaveawill.com",
   },
   description:
-    "A free self-help tool to draft a valid will in about 10 minutes. All 50 states + DC. No account, no cost — your data never leaves your browser.",
+    "A free self-help tool to draft a valid will in about 10 minutes. All 50 states + DC. No account, no cost — your names, addresses and amounts never leave your device.",
   // Icons come from the app-dir metadata files (icon.svg, favicon.ico,
   // apple-icon.png) so every surface renders the same "I." mark. An explicit
   // `icons` block here would override them — and the one it replaces pointed
@@ -67,7 +67,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "You Don't Have a Will. Let's Fix That.",
     description:
-      "A free self-help tool to draft a simple will in about 10 minutes. All 50 states + DC. No account, no cost, no data stored.",
+      "A free self-help tool to draft a simple will in about 10 minutes. All 50 states + DC. No account, no cost, no names or addresses stored.",
     type: "website",
     url: "https://idonthaveawill.com",
     siteName: "idonthaveawill.com",

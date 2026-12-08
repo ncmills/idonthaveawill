@@ -45,6 +45,9 @@ jobs:
       - name: unit tests
         run: npx tsx --test src/lib/__tests__/*.test.ts
 
+      - name: privacy claims guard
+        run: node scripts/check-privacy-claims.mjs
+
       - name: data guards (unsourced facts, stale datasets)
         run: |
           node scripts/validate-state-data.mjs
