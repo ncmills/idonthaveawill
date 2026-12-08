@@ -17,7 +17,7 @@ const features = [
   {
     roman: "iv",
     title: "Your data stays on your device",
-    description: "Nothing is sent to a server.",
+    description: "Names, addresses and amounts never leave your device.",
   },
   {
     roman: "v",

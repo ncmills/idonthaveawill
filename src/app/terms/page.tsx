@@ -104,10 +104,11 @@ export default function TermsPage() {
             Data Privacy
           </h2>
           <p className="text-gray-600 leading-relaxed">
-            Your will content is generated entirely within your web browser and
-            never leaves your device. We collect anonymized, aggregate usage
-            statistics (such as state selection and feature usage rates) that
-            contain no personally identifiable information. If you opt in to
+            Your will is generated entirely within your web browser, and the names,
+            addresses and amounts you enter never leave your device. We collect
+            anonymous answers (such as state selection and yes/no choices), step
+            progress and analytics (PostHog and Vercel Web Analytics) that
+            contain no names, addresses or amounts. If you opt in to
             email reminders, we store your email address and state only. See
             our Privacy Policy for full details.
           </p>

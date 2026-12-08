@@ -2,7 +2,7 @@ const stats = [
   { figure: "100%", label: "Free, forever" },
   { figure: "51", label: "Jurisdictions" },
   { figure: "10 min", label: "To complete" },
-  { figure: "0", label: "Data on our servers" },
+  { figure: "0", label: "Names or addresses sent to us" },
 ];
 
 export default function TrustSignals() {
