@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { getWillCount, type WillStatsClient } from "./logic";
+import { countResponseParts, getWillCount, type WillStatsClient } from "./logic";
 
 // Positive control: this test must FAIL on origin/main (no `.eq("is_test", false)`
 // filter, and a failed read returns `{ count: 0 }` indistinguishable from a real
@@ -67,4 +67,21 @@ test("getWillCount surfaces a thrown error as ok:false, never a disguised 0", as
   const result = await getWillCount(throwingClient);
 
   assert.deepEqual(result, { ok: false, error: "network down" });
+});
+
+test("countResponseParts returns a generic 500 body without the raw error", () => {
+  const { status, body } = countResponseParts({
+    ok: false,
+    error: 'relation "will_stats" does not exist (secret detail)',
+  });
+  assert.equal(status, 500);
+  assert.deepEqual(body, { error: "Server error" });
+  assert.ok(!JSON.stringify(body).includes("will_stats"));
+});
+
+test("countResponseParts keeps the { count } success shape", () => {
+  assert.deepEqual(countResponseParts({ ok: true, count: 7 }), {
+    status: 200,
+    body: { count: 7 },
+  });
 });
