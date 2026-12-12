@@ -11,11 +11,11 @@
  * letterform carries mass, so it survives 16px, which is the size a favicon
  * actually renders at.
  *
- * Two shapes and one dot, one fill each. Drawn as paths, never as <text>, so
+ * Three slabs (top serif, stem, foot serif) and one dot, one fill each. Drawn as paths, never as <text>, so
  * the mark is identical in the browser tab, in the Satori-rendered OG card and
  * on an iOS home screen — none of which can load Lora.
  *
- * Kept in sync by hand with `public/icon.svg`, `public/apple-touch-icon` and
+ * Kept in sync by hand with `src/app/icon.svg`, `src/app/apple-icon.png` and
  * `src/app/opengraph-image.tsx`. Any change to the geometry or the palette
  * must update all of them in the SAME commit.
  */
