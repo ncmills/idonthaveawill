@@ -43,7 +43,7 @@ jobs:
         run: node scripts/check-public-copy.mjs
 
       - name: unit tests
-        run: npx tsx --test src/lib/__tests__/*.test.ts
+        run: npx tsx --test src/lib/__tests__/*.test.ts src/app/api/stats/count/*.test.ts
 
       - name: privacy claims guard
         run: node scripts/check-privacy-claims.mjs
