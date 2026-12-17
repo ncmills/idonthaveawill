@@ -1069,7 +1069,7 @@ const OHIO: StateDeepDive = {
       heading: "The child you forgot, and the ex-spouse you didn't remove",
       body: [
         "If a child is born after the will (or a child is simply omitted and not provided for), Ohio does not revoke the will — instead the pretermitted child takes a share equal to what they would have received had the testator died intestate with no surviving spouse, funded by proportionate abatement of the other gifts (ORC § 2107.34). This is a floor the law inserts for an overlooked child.",
-        "Divorce works automatically the other way. A divorce, dissolution, or annulment revokes every disposition of property to the former spouse and any nomination of them as executor, trustee, or guardian; the property passes as though the ex-spouse had died first (ORC § 2107.33). Those provisions can be revived only by remarrying the same person. Still, the safe move is to redo the will after any marriage, divorce, or new child rather than rely on these defaults.",
+        "Divorce works automatically the other way. A divorce, dissolution, or annulment revokes any disposition of property to the former spouse made by the will, unless the will expressly provides otherwise (ORC § 2107.33(B)). Ohio also restores some of those provisions in later circumstances, so read § 2107.33(C) before relying on either result. Still, the safe move is to redo the will after any marriage, divorce, or new child rather than rely on these defaults.",
       ],
     },
     {
