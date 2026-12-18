@@ -21,23 +21,12 @@ export const CORRECTION_NOTICES: Record<string, CorrectionNotice> = {
       { label: "14 V.S.A. § 10", url: "https://legislature.vermont.gov/statutes/section/14/001/00010" },
     ],
   },
-  MA: {
-    topic: "when witnesses must sign, gifts to a witness and the spouse's share",
-    sources: [{ label: "M.G.L. c. 190B § 2-502", url: "https://malegislature.gov/Laws/GeneralLaws/PartII/TitleII/Chapter190B/Section2-502" },
-      { label: "M.G.L. c. 191 § 15", url: "https://malegislature.gov/Laws/GeneralLaws/PartII/TitleII/Chapter191/Section15" }],
-  },
   OH: {
     topic: "gifts to a witness, oral wills, the spouse's share, revocation and self-proving",
     sources: [
       { label: "ORC 2107.15", url: "https://codes.ohio.gov/ohio-revised-code/section-2107.15" },
       { label: "ORC 2106.01", url: "https://codes.ohio.gov/ohio-revised-code/section-2106.01" },
       { label: "ORC 2107.33", url: "https://codes.ohio.gov/ohio-revised-code/section-2107.33" },
-    ],
-  },
-  IN: {
-    topic: "self-proved wills, gifts to a witness and minors in military service",
-    sources: [
-      { label: "Ind. Code title 29 (see 29-1-5)", url: "https://iga.in.gov/ic/2026/Title_29.html" },
     ],
   },
   KY: {
