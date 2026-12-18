@@ -57,6 +57,7 @@ export default function PersonalInfo({ answers, updateAnswers, onNext, onPrev, i
               <label htmlFor="name-first" className="sr-only">First name</label>
               <input
                 id="name-first"
+                maxLength={60}
                 type="text"
                 placeholder="First"
                 value={fullName.first}
@@ -72,6 +73,7 @@ export default function PersonalInfo({ answers, updateAnswers, onNext, onPrev, i
               <label htmlFor="name-middle" className="sr-only">Middle name (optional)</label>
               <input
                 id="name-middle"
+                maxLength={60}
                 type="text"
                 placeholder="Middle (optional)"
                 value={fullName.middle}
@@ -87,6 +89,7 @@ export default function PersonalInfo({ answers, updateAnswers, onNext, onPrev, i
               <label htmlFor="name-last" className="sr-only">Last name</label>
               <input
                 id="name-last"
+                maxLength={60}
                 type="text"
                 placeholder="Last"
                 value={fullName.last}
@@ -111,6 +114,7 @@ export default function PersonalInfo({ answers, updateAnswers, onNext, onPrev, i
             </label>
             <input
               id="personal-city"
+                maxLength={80}
               type="text"
               placeholder="City"
               value={city}
@@ -124,6 +128,7 @@ export default function PersonalInfo({ answers, updateAnswers, onNext, onPrev, i
             </label>
             <input
               id="personal-county"
+                maxLength={80}
               type="text"
               placeholder="County"
               value={county}
