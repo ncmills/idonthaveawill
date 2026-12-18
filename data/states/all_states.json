@@ -1090,7 +1090,7 @@
     },
     "self_proving_affidavit": {
       "available": true,
-      "requirements": "Testator and witnesses sign a sworn affidavit before a notary public (Iowa Code \u00a7 633.279)"
+      "requirements": "Testator and witnesses sign a sworn affidavit before a person authorized to administer oaths under Iowa law (Iowa Code \u00a7 633.279)"
     },
     "electronic_wills": {
       "recognized": false,
@@ -2453,7 +2453,7 @@
     },
     "self_proving_affidavit": {
       "available": true,
-      "requirements": "Testator and witnesses sign a sworn affidavit before a notary public (NDCC \u00a7 30.1-08-04)"
+      "requirements": "Testator and witnesses sign a sworn affidavit before an officer authorized to administer oaths (NDCC \u00a7 30.1-08-04)"
     },
     "electronic_wills": {
       "recognized": true,
@@ -2847,9 +2847,9 @@
       "notes": "Holographic wills are not recognized in Rhode Island"
     },
     "nuncupative_wills": {
-      "recognized": true,
-      "notes": "Rhode Island has no statute expressly authorizing oral wills. R.I. Gen. Laws \u00a7 33-5-6 lets a soldier or airman in actual military service, or a mariner or sailor at sea, dispose of personal estate by will as he or she might heretofore have done."
-    },
+    "recognized": false,
+    "notes": "Oral wills are not generally recognized in Rhode Island. R.I. Gen. Laws § 33-5-6 only lets a soldier or airman in actual military service, or a mariner or sailor at sea, dispose of personal estate by will as he or she might heretofore have done; it does not authorize oral wills for other people"
+  },
     "revocation": {
       "methods": [
         "Executing a subsequent will or codicil",

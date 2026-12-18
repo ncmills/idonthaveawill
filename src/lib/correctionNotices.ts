@@ -21,21 +21,6 @@ export const CORRECTION_NOTICES: Record<string, CorrectionNotice> = {
       { label: "14 V.S.A. § 10", url: "https://legislature.vermont.gov/statutes/section/14/001/00010" },
     ],
   },
-  RI: {
-    topic: "gifts to a witness (they are void), which sections cover oral wills and revocation, self-proving and the spouse's share",
-    sources: [
-      { label: "R.I. Gen. Laws § 33-5-6 (military service and mariners)", url: "https://webserver.rilegislature.gov/Statutes/TITLE33/33-5/33-5-6.htm" },
-      { label: "R.I. Gen. Laws § 33-5-10 (revocation)", url: "https://webserver.rilegislature.gov/Statutes/TITLE33/33-5/33-5-10.htm" },
-      { label: "R.I. Gen. Laws § 33-6-1 (gifts to a witness)", url: "https://webserver.rilegislature.gov/Statutes/TITLE33/33-6/33-6-1.htm" },
-    ],
-  },
-  IA: {
-    topic: "minors, witnesses, gifts to a witness, revocation and the spouse's share",
-    sources: [
-      { label: "Iowa Code § 633.281", url: "https://www.legis.iowa.gov/docs/code/633.281.pdf" },
-      { label: "Iowa Code § 633.238", url: "https://www.legis.iowa.gov/docs/code/633.238.pdf" },
-    ],
-  },
   OH: {
     topic: "gifts to a witness, oral wills, the spouse's share, revocation and self-proving",
     sources: [
@@ -62,13 +47,6 @@ export const CORRECTION_NOTICES: Record<string, CorrectionNotice> = {
     sources: [
       { label: "KRS 394.040", url: "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=36237" },
       { label: "KRS 394.210", url: "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=36260" },
-    ],
-  },
-  ND: {
-    topic: "the spouse's elective share and notarized wills",
-    sources: [
-      { label: "N.D.C.C. chapter 30.1-05", url: "https://ndlegis.gov/cencode/t30-1c05.pdf" },
-      { label: "N.D.C.C. chapter 30.1-08", url: "https://ndlegis.gov/cencode/t30-1c08.pdf" },
     ],
   },
 };
