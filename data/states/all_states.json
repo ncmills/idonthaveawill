@@ -1900,7 +1900,7 @@
       "count": 2,
       "qualifications": "Must be competent individuals",
       "presence_rules": "At least two individuals must sign the will, each of whom witnessed either the signing or the testator's acknowledgment of the signature or of the will (Neb. Rev. Stat. \u00a7 30-2327)",
-      "interested_witness_rules": "An interested witness does not invalidate the will (Neb. Rev. Stat. \u00a7 30-2330)"
+      "interested_witness_rules": "An interested witness does not invalidate the will, but unless at least one witness is disinterested, the interested witness may take no more than their intestate share (Neb. Rev. Stat. \u00a7 30-2330)"
     },
     "notarization": {
       "required": false,
@@ -1908,7 +1908,7 @@
     },
     "self_proving_affidavit": {
       "available": true,
-      "requirements": "Testator and witnesses sign a sworn affidavit before a notary public (Neb. Rev. Stat. \u00a7 30-2329)"
+      "requirements": "Testator and witnesses sign a sworn affidavit before a notary public or other officer authorized to administer oaths (Neb. Rev. Stat. \u00a7 30-2329)"
     },
     "electronic_wills": {
       "recognized": false,
