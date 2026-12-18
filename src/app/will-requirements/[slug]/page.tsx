@@ -49,7 +49,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const electronicClause = electronic
     ? " Electronic wills are recognized."
     : "";
-  const templatedDescription = `${state.state} wills require ${notaryClause}. ${holographicClause}${electronicClause} Full guide to signing, self-proving affidavits, and revocation. Updated 2026.`;
+  const templatedDescription = `${state.state} wills require ${notaryClause}. ${holographicClause}${electronicClause} Self-proving and revocation rules.`;
 
   // A state with an editorial deep dive can override the templated description
   // with unique copy — part of de-duplicating these pages for search.
