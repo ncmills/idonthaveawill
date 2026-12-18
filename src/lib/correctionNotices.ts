@@ -83,13 +83,6 @@ export const CORRECTION_NOTICES: Record<string, CorrectionNotice> = {
       { label: "12 Del. C. chapter 9", url: "https://delcode.delaware.gov/title12/c009/index.html" },
     ],
   },
-  MD: {
-    topic: "electronic wills and handwritten wills",
-    sources: [
-      { label: "Md. Est. & Trusts § 4-102", url: "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=get&section=4-102&enactments=false" },
-      { label: "Md. Est. & Trusts § 4-103", url: "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=get&section=4-103&enactments=false" },
-    ],
-  },
   KY: {
     topic: "witnesses, gifts to a witness, electronic wills and handwritten wills",
     sources: [
