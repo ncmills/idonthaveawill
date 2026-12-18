@@ -1090,7 +1090,7 @@
     },
     "self_proving_affidavit": {
       "available": true,
-      "requirements": "Testator and witnesses sign a sworn affidavit before a notary public (Iowa Code \u00a7 633.279)"
+      "requirements": "Testator and witnesses sign a sworn affidavit before a person authorized to administer oaths under Iowa law (Iowa Code \u00a7 633.279)"
     },
     "electronic_wills": {
       "recognized": false,
