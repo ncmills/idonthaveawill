@@ -21,14 +21,6 @@ export const CORRECTION_NOTICES: Record<string, CorrectionNotice> = {
       { label: "14 V.S.A. § 10", url: "https://legislature.vermont.gov/statutes/section/14/001/00010" },
     ],
   },
-  OH: {
-    topic: "gifts to a witness, oral wills, the spouse's share, revocation and self-proving",
-    sources: [
-      { label: "ORC 2107.15", url: "https://codes.ohio.gov/ohio-revised-code/section-2107.15" },
-      { label: "ORC 2106.01", url: "https://codes.ohio.gov/ohio-revised-code/section-2106.01" },
-      { label: "ORC 2107.33", url: "https://codes.ohio.gov/ohio-revised-code/section-2107.33" },
-    ],
-  },
   KY: {
     topic: "witnesses, gifts to a witness, electronic wills and handwritten wills",
     sources: [
