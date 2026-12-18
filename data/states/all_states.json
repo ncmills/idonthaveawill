@@ -1090,7 +1090,7 @@
     },
     "self_proving_affidavit": {
       "available": true,
-      "requirements": "Testator and witnesses sign a sworn affidavit before a notary public (Iowa Code \u00a7 633.279)"
+      "requirements": "Testator and witnesses sign a sworn affidavit before a person authorized to administer oaths under Iowa law (Iowa Code \u00a7 633.279)"
     },
     "electronic_wills": {
       "recognized": false,
@@ -1356,7 +1356,7 @@
     "revocation": {
       "methods": [
         "Executing a subsequent will that revokes the previous will expressly or by inconsistency",
-        "Performing a revocatory act on the will (burning, tearing, canceling, obliterating, or destroying) by the testator or by another in the testator's conscious presence and at their direction"
+        "Performing a revocatory act on the will (burning, tearing, canceling, obliterating, or destroying) by the testator with intent to revoke, or by another in the testator's conscious presence and by the testator's direction"
       ],
       "notes": "18-C MRS \u00a7 2-506"
     },
@@ -1900,7 +1900,7 @@
       "count": 2,
       "qualifications": "Must be competent individuals",
       "presence_rules": "At least two individuals must sign the will, each of whom witnessed either the signing or the testator's acknowledgment of the signature or of the will (Neb. Rev. Stat. \u00a7 30-2327)",
-      "interested_witness_rules": "An interested witness does not invalidate the will (Neb. Rev. Stat. \u00a7 30-2330)"
+      "interested_witness_rules": "An interested witness does not invalidate the will, but unless at least one witness is disinterested, the interested witness may take no more than their intestate share (Neb. Rev. Stat. \u00a7 30-2330)"
     },
     "notarization": {
       "required": false,
@@ -1908,7 +1908,7 @@
     },
     "self_proving_affidavit": {
       "available": true,
-      "requirements": "Testator and witnesses sign a sworn affidavit before a notary public (Neb. Rev. Stat. \u00a7 30-2329)"
+      "requirements": "Testator and witnesses sign a sworn affidavit before a notary public or other officer authorized to administer oaths (Neb. Rev. Stat. \u00a7 30-2329)"
     },
     "electronic_wills": {
       "recognized": false,
@@ -2453,7 +2453,7 @@
     },
     "self_proving_affidavit": {
       "available": true,
-      "requirements": "Testator and witnesses sign a sworn affidavit before a notary public (NDCC \u00a7 30.1-08-04)"
+      "requirements": "Testator and witnesses sign a sworn affidavit before an officer authorized to administer oaths (NDCC \u00a7 30.1-08-04)"
     },
     "electronic_wills": {
       "recognized": true,
@@ -2847,9 +2847,9 @@
       "notes": "Holographic wills are not recognized in Rhode Island"
     },
     "nuncupative_wills": {
-      "recognized": true,
-      "notes": "Rhode Island has no statute expressly authorizing oral wills. R.I. Gen. Laws \u00a7 33-5-6 lets a soldier or airman in actual military service, or a mariner or sailor at sea, dispose of personal estate by will as he or she might heretofore have done."
-    },
+    "recognized": false,
+    "notes": "Oral wills are not generally recognized in Rhode Island. R.I. Gen. Laws § 33-5-6 only lets a soldier or airman in actual military service, or a mariner or sailor at sea, dispose of personal estate by will as he or she might heretofore have done; it does not authorize oral wills for other people"
+  },
     "revocation": {
       "methods": [
         "Executing a subsequent will or codicil",
@@ -3489,7 +3489,6 @@
     "statute_citations": [
       "W. Va. Code \u00a7 41-1-1 (Who may make a will)",
       "W. Va. Code \u00a7 41-1-3 (Execution of wills)",
-      "W. Va. Code \u00a7 41-1-4a (Electronic wills)",
       "W. Va. Code \u00a7 41-1-5 (Nuncupative wills)",
       "W. Va. Code \u00a7 41-1-7 (Revocation)",
       "W. Va. Code \u00a7 41-5-15 (Self-proved wills)",
