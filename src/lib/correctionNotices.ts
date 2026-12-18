@@ -32,14 +32,6 @@ export const CORRECTION_NOTICES: Record<string, CorrectionNotice> = {
       { label: "14 V.S.A. § 10", url: "https://legislature.vermont.gov/statutes/section/14/001/00010" },
     ],
   },
-  RI: {
-    topic: "gifts to a witness (they are void), which sections cover oral wills and revocation, self-proving and the spouse's share",
-    sources: [
-      { label: "R.I. Gen. Laws § 33-5-6 (military service and mariners)", url: "https://webserver.rilegislature.gov/Statutes/TITLE33/33-5/33-5-6.htm" },
-      { label: "R.I. Gen. Laws § 33-5-10 (revocation)", url: "https://webserver.rilegislature.gov/Statutes/TITLE33/33-5/33-5-10.htm" },
-      { label: "R.I. Gen. Laws § 33-6-1 (gifts to a witness)", url: "https://webserver.rilegislature.gov/Statutes/TITLE33/33-6/33-6-1.htm" },
-    ],
-  },
   NE: {
     topic: "the rules for handwritten (holographic) wills",
     sources: [{ label: "Neb. Rev. Stat. § 30-2328", url: "https://nebraskalegislature.gov/laws/statutes.php?statute=30-2328" }],
