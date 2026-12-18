@@ -82,13 +82,6 @@ export const CORRECTION_NOTICES: Record<string, CorrectionNotice> = {
       { label: "KRS 394.210", url: "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=36260" },
     ],
   },
-  ND: {
-    topic: "the spouse's elective share and notarized wills",
-    sources: [
-      { label: "N.D.C.C. chapter 30.1-05", url: "https://ndlegis.gov/cencode/t30-1c05.pdf" },
-      { label: "N.D.C.C. chapter 30.1-08", url: "https://ndlegis.gov/cencode/t30-1c08.pdf" },
-    ],
-  },
 };
 
 /**
