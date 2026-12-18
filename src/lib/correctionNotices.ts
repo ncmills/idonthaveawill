@@ -71,12 +71,6 @@ export const CORRECTION_NOTICES: Record<string, CorrectionNotice> = {
       { label: "RCW 11.12.025", url: "https://app.leg.wa.gov/RCW/default.aspx?cite=11.12.025" },
     ],
   },
-  IN: {
-    topic: "self-proved wills, gifts to a witness and minors in military service",
-    sources: [
-      { label: "Ind. Code title 29 (see 29-1-5)", url: "https://iga.in.gov/ic/2026/Title_29.html" },
-    ],
-  },
   DE: {
     topic: "the spouse's elective share",
     sources: [
