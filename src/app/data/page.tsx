@@ -1,11 +1,18 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { buildOpenGraph } from "@/lib/og";
 
 export const metadata: Metadata = {
   title: "Open Data on U.S. Will Laws | I Don't Have a Will",
   description:
     "Free, citable datasets on U.S. will-law requirements: witnesses, notarization, holographic wills, electronic wills, self-proving affidavits. All 50 states + DC, refreshed annually.",
   alternates: { canonical: "https://idonthaveawill.com/data" },
+  openGraph: buildOpenGraph({
+    title: "Open Data on U.S. Will Laws",
+    description:
+      "Free, citable datasets on U.S. will-law requirements. All 50 states + DC, refreshed annually.",
+    path: "/data",
+  }),
 };
 
 const DATASETS = [

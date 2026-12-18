@@ -18,5 +18,10 @@ export const metadata: Metadata = {
 };
 
 export default function CreatePage() {
-  return <QuestionnaireShell />;
+  return (
+    <>
+      <h1 className="sr-only">Draft your will: free questionnaire</h1>
+      <QuestionnaireShell />
+    </>
+  );
 }
