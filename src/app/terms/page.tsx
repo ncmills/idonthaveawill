@@ -1,9 +1,16 @@
 import type { Metadata } from "next";
+import { buildOpenGraph } from "@/lib/og";
 
 export const metadata: Metadata = {
   title: "Terms of Service & Legal Disclaimer",
   description:
     "Terms of service, legal disclaimer, and limitations for idonthaveawill.com. This tool is not legal advice and is not a substitute for an attorney.",
+  openGraph: buildOpenGraph({
+    title: "Terms of Service & Legal Disclaimer",
+    description:
+      "Terms of service, legal disclaimer, and limitations for idonthaveawill.com. This tool is not legal advice and is not a substitute for an attorney.",
+    path: "/terms",
+  }),
   alternates: {
     canonical: "https://idonthaveawill.com/terms",
   },
