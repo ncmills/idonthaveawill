@@ -14,17 +14,6 @@ export interface CorrectionNotice {
 }
 
 export const CORRECTION_NOTICES: Record<string, CorrectionNotice> = {
-  PA: {
-    topic: "who may make a will",
-    sources: [{ label: "20 Pa.C.S. § 2501", url: "https://www.legis.state.pa.us/WU01/LI/LI/CT/HTM/20/00.025.001.000..HTM" }],
-  },
-  ME: {
-    topic: "which sections cover self-proved wills and revocation",
-    sources: [
-      { label: "18-C M.R.S. § 2-503 (self-proved will)", url: "https://legislature.maine.gov/statutes/18-C/title18-Csec2-503.html" },
-      { label: "18-C M.R.S. § 2-506 (revocation)", url: "https://legislature.maine.gov/statutes/18-C/title18-Csec2-506.html" },
-    ],
-  },
   VT: {
     topic: "self-proved wills and gifts to a witness",
     sources: [
@@ -39,10 +28,6 @@ export const CORRECTION_NOTICES: Record<string, CorrectionNotice> = {
       { label: "R.I. Gen. Laws § 33-5-10 (revocation)", url: "https://webserver.rilegislature.gov/Statutes/TITLE33/33-5/33-5-10.htm" },
       { label: "R.I. Gen. Laws § 33-6-1 (gifts to a witness)", url: "https://webserver.rilegislature.gov/Statutes/TITLE33/33-6/33-6-1.htm" },
     ],
-  },
-  NE: {
-    topic: "the rules for handwritten (holographic) wills",
-    sources: [{ label: "Neb. Rev. Stat. § 30-2328", url: "https://nebraskalegislature.gov/laws/statutes.php?statute=30-2328" }],
   },
   IA: {
     topic: "minors, witnesses, gifts to a witness, revocation and the spouse's share",
@@ -59,23 +44,10 @@ export const CORRECTION_NOTICES: Record<string, CorrectionNotice> = {
       { label: "ORC 2107.33", url: "https://codes.ohio.gov/ohio-revised-code/section-2107.33" },
     ],
   },
-  WA: {
-    topic: "gifts to a witness and oral wills",
-    sources: [
-      { label: "RCW 11.12.160", url: "https://app.leg.wa.gov/RCW/default.aspx?cite=11.12.160" },
-      { label: "RCW 11.12.025", url: "https://app.leg.wa.gov/RCW/default.aspx?cite=11.12.025" },
-    ],
-  },
   IN: {
     topic: "self-proved wills, gifts to a witness and minors in military service",
     sources: [
       { label: "Ind. Code title 29 (see 29-1-5)", url: "https://iga.in.gov/ic/2026/Title_29.html" },
-    ],
-  },
-  DE: {
-    topic: "the spouse's elective share",
-    sources: [
-      { label: "12 Del. C. chapter 9", url: "https://delcode.delaware.gov/title12/c009/index.html" },
     ],
   },
   MD: {
