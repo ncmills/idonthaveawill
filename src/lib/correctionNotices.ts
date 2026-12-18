@@ -29,13 +29,6 @@ export const CORRECTION_NOTICES: Record<string, CorrectionNotice> = {
       { label: "ORC 2107.33", url: "https://codes.ohio.gov/ohio-revised-code/section-2107.33" },
     ],
   },
-  MD: {
-    topic: "electronic wills and handwritten wills",
-    sources: [
-      { label: "Md. Est. & Trusts § 4-102", url: "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=get&section=4-102&enactments=false" },
-      { label: "Md. Est. & Trusts § 4-103", url: "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=get&section=4-103&enactments=false" },
-    ],
-  },
   KY: {
     topic: "witnesses, gifts to a witness, electronic wills and handwritten wills",
     sources: [
