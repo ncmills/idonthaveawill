@@ -1,9 +1,16 @@
 import type { Metadata } from "next";
+import { buildOpenGraph } from "@/lib/og";
 
 export const metadata: Metadata = {
   title: "Privacy Policy",
   description:
     "Privacy policy for idonthaveawill.com. Your names, addresses and amounts never leave your device. We collect anonymous answers and step progress, an optional email, and analytics (PostHog and Vercel Web Analytics).",
+  openGraph: buildOpenGraph({
+    title: "Privacy Policy",
+    description:
+      "Privacy policy for idonthaveawill.com. Your names, addresses and amounts never leave your device. We collect anonymous answers and step progress, an optional email, and analytics (PostHog and Vercel Web Analytics).",
+    path: "/privacy",
+  }),
   alternates: {
     canonical: "https://idonthaveawill.com/privacy",
   },
