@@ -1467,7 +1467,7 @@
     },
     "self_proving_affidavit": {
       "available": true,
-      "requirements": "Testator and witnesses sign an affidavit before a notary public (MGL c. 190B \u00a7 2-504)"
+      "requirements": "Testator and witnesses sign an affidavit before an officer authorized to administer oaths (MGL c. 190B \u00a7 2-504)"
     },
     "electronic_wills": {
       "recognized": false,
