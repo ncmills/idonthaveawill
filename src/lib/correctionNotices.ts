@@ -29,12 +29,6 @@ export const CORRECTION_NOTICES: Record<string, CorrectionNotice> = {
       { label: "ORC 2107.33", url: "https://codes.ohio.gov/ohio-revised-code/section-2107.33" },
     ],
   },
-  IN: {
-    topic: "self-proved wills, gifts to a witness and minors in military service",
-    sources: [
-      { label: "Ind. Code title 29 (see 29-1-5)", url: "https://iga.in.gov/ic/2026/Title_29.html" },
-    ],
-  },
   MD: {
     topic: "electronic wills and handwritten wills",
     sources: [
