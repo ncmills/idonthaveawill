@@ -49,13 +49,6 @@ export const CORRECTION_NOTICES: Record<string, CorrectionNotice> = {
       { label: "ORC 2107.33", url: "https://codes.ohio.gov/ohio-revised-code/section-2107.33" },
     ],
   },
-  WA: {
-    topic: "gifts to a witness and oral wills",
-    sources: [
-      { label: "RCW 11.12.160", url: "https://app.leg.wa.gov/RCW/default.aspx?cite=11.12.160" },
-      { label: "RCW 11.12.025", url: "https://app.leg.wa.gov/RCW/default.aspx?cite=11.12.025" },
-    ],
-  },
   IN: {
     topic: "self-proved wills, gifts to a witness and minors in military service",
     sources: [
