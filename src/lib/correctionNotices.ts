@@ -55,12 +55,6 @@ export const CORRECTION_NOTICES: Record<string, CorrectionNotice> = {
       { label: "Ind. Code title 29 (see 29-1-5)", url: "https://iga.in.gov/ic/2026/Title_29.html" },
     ],
   },
-  DE: {
-    topic: "the spouse's elective share",
-    sources: [
-      { label: "12 Del. C. chapter 9", url: "https://delcode.delaware.gov/title12/c009/index.html" },
-    ],
-  },
   MD: {
     topic: "electronic wills and handwritten wills",
     sources: [
