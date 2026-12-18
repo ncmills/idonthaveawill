@@ -14,17 +14,6 @@ export interface CorrectionNotice {
 }
 
 export const CORRECTION_NOTICES: Record<string, CorrectionNotice> = {
-  PA: {
-    topic: "who may make a will",
-    sources: [{ label: "20 Pa.C.S. § 2501", url: "https://www.legis.state.pa.us/WU01/LI/LI/CT/HTM/20/00.025.001.000..HTM" }],
-  },
-  ME: {
-    topic: "which sections cover self-proved wills and revocation",
-    sources: [
-      { label: "18-C M.R.S. § 2-503 (self-proved will)", url: "https://legislature.maine.gov/statutes/18-C/title18-Csec2-503.html" },
-      { label: "18-C M.R.S. § 2-506 (revocation)", url: "https://legislature.maine.gov/statutes/18-C/title18-Csec2-506.html" },
-    ],
-  },
   VT: {
     topic: "self-proved wills and gifts to a witness",
     sources: [
