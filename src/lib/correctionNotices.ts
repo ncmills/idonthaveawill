@@ -26,13 +26,6 @@ export const CORRECTION_NOTICES: Record<string, CorrectionNotice> = {
     sources: [{ label: "M.G.L. c. 190B § 2-502", url: "https://malegislature.gov/Laws/GeneralLaws/PartII/TitleII/Chapter190B/Section2-502" },
       { label: "M.G.L. c. 191 § 15", url: "https://malegislature.gov/Laws/GeneralLaws/PartII/TitleII/Chapter191/Section15" }],
   },
-  IA: {
-    topic: "minors, witnesses, gifts to a witness, revocation and the spouse's share",
-    sources: [
-      { label: "Iowa Code § 633.281", url: "https://www.legis.iowa.gov/docs/code/633.281.pdf" },
-      { label: "Iowa Code § 633.238", url: "https://www.legis.iowa.gov/docs/code/633.238.pdf" },
-    ],
-  },
   OH: {
     topic: "gifts to a witness, oral wills, the spouse's share, revocation and self-proving",
     sources: [
