@@ -44,11 +44,6 @@ export const CORRECTION_NOTICES: Record<string, CorrectionNotice> = {
     topic: "the rules for handwritten (holographic) wills",
     sources: [{ label: "Neb. Rev. Stat. § 30-2328", url: "https://nebraskalegislature.gov/laws/statutes.php?statute=30-2328" }],
   },
-  MA: {
-    topic: "when witnesses must sign, gifts to a witness and the spouse's share",
-    sources: [{ label: "M.G.L. c. 190B § 2-502", url: "https://malegislature.gov/Laws/GeneralLaws/PartII/TitleII/Chapter190B/Section2-502" },
-      { label: "M.G.L. c. 191 § 15", url: "https://malegislature.gov/Laws/GeneralLaws/PartII/TitleII/Chapter191/Section15" }],
-  },
   IA: {
     topic: "minors, witnesses, gifts to a witness, revocation and the spouse's share",
     sources: [
