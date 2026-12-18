@@ -21,11 +21,6 @@ export const CORRECTION_NOTICES: Record<string, CorrectionNotice> = {
       { label: "14 V.S.A. § 10", url: "https://legislature.vermont.gov/statutes/section/14/001/00010" },
     ],
   },
-  MA: {
-    topic: "when witnesses must sign, gifts to a witness and the spouse's share",
-    sources: [{ label: "M.G.L. c. 190B § 2-502", url: "https://malegislature.gov/Laws/GeneralLaws/PartII/TitleII/Chapter190B/Section2-502" },
-      { label: "M.G.L. c. 191 § 15", url: "https://malegislature.gov/Laws/GeneralLaws/PartII/TitleII/Chapter191/Section15" }],
-  },
   OH: {
     topic: "gifts to a witness, oral wills, the spouse's share, revocation and self-proving",
     sources: [
