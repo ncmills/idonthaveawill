@@ -56,14 +56,6 @@ export const CORRECTION_NOTICES: Record<string, CorrectionNotice> = {
       { label: "Iowa Code § 633.238", url: "https://www.legis.iowa.gov/docs/code/633.238.pdf" },
     ],
   },
-  OH: {
-    topic: "gifts to a witness, oral wills, the spouse's share, revocation and self-proving",
-    sources: [
-      { label: "ORC 2107.15", url: "https://codes.ohio.gov/ohio-revised-code/section-2107.15" },
-      { label: "ORC 2106.01", url: "https://codes.ohio.gov/ohio-revised-code/section-2106.01" },
-      { label: "ORC 2107.33", url: "https://codes.ohio.gov/ohio-revised-code/section-2107.33" },
-    ],
-  },
   WA: {
     topic: "gifts to a witness and oral wills",
     sources: [
