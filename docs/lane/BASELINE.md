@@ -23,6 +23,13 @@ Checks run on this branch: `node scripts/validate-state-data.mjs` exit 0 ("state
 
 Next step for line 1 (not held): Pennsylvania. Read 20 Pa.C.S. §§ 2502, 2505, 3132.1 from palegis.gov in a run that can reach it, verify each PA data row against that text, then open a `law:` pull request for Control to merge. The lane does not merge it.
 
+## Run 2 (cloud lane, 2026-12-19 15:31 ET; branch lane/pa-line1-readblock-20261219-1531)
+
+- Line 1, Pennsylvania: step NOT DONE. The official text of 20 Pa.C.S. §§ 2502, 2505 and 3132.1 could not be read: the three WebFetch calls to legis.state.pa.us and palegis.us failed with PROVENANCE_REQUIRED (permission prompt unanswered in a scheduled run). No statute text was quoted or taken from memory, so no `law:` pull request was opened. See HELD.md (PA UNREADABLE).
+- Line 1 status unchanged: FAIL. PA still on GENERAL_NOTICE in src/lib/correctionNotices.ts.
+- Checks run on this branch (2026-12-19 15:31 ET): validate-state-data exit 0 ("state data OK — 51 states"); check-unsourced-facts exit 0 (45 pending disclosed); check-stale-datasets exit 0 (48 rows past 148 days, WARN). `npx tsc --noEmit` and `npm run build`: NOT RUN (no node_modules in the cloud clone).
+- Live pages: NOT MEASURED this run (WebFetch permission still gated; see HELD.md).
+
 ## Baseline (5 lines)
 
 1. Produces accurate documents.
