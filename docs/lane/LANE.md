@@ -39,3 +39,10 @@ the work.
 - Live pages are read with WebFetch, one page at a time. The shell cannot reach the site.
 - Nick does no work. A held item that only he can clear is one plain line in `HELD.md`; the lane then moves to the next item.
 - Plain claims only: "merged", "live", "fixed" need the command or page that shows it. Otherwise write NOT MEASURED.
+
+## Added by Control 2026-12-19 17:10 (Nick: "SN IS SUPPOSED TO DO ALL THE MANAGEMENT"; "are we there for any sites yet?")
+
+- **Hold less.** A line goes in `HELD.md` only for: law text, legal text, spending money, a message to a real person, a secret, or deleting data. Everything else the lane decides itself and does. "Needs Control" is not a reason to hold any other line; take the safest reasonable choice, write it in the PR body, and ship.
+- **Live pages when WebFetch is refused.** Read `docs/lane/LIVE.md`, written every morning from the Mac mini (status codes, sitemap URL counts, newest blog post, title and description per key page). Use it as the live proof and keep going. Never hold or skip a line only because WebFetch was refused.
+- **Code, not notes.** A run that changes only `docs/lane/` is allowed only when every FAIL line not held is waiting on a build already open. Otherwise the run's pull request must change the site itself (pages, copy, data, SEO, tests) toward the first FAIL line.
+- **Blog posts.** Posts publish without Nick's read (Nick, 2026-12-19: auto-publish). Facts in a post are checked against a source the lane opened that run; no invented numbers, quotes or testimonials.
