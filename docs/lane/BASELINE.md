@@ -9,6 +9,20 @@
 # BASELINE — IDHAW lane (I Dont Have a Will, idonthaveawill.com)
 Rewritten 2026-12-17 under IDHAW-AND-WPD-STANDARD (Control, 11:55 ET; Nick 11:32). The baseline is exactly these five lines. Everything else from earlier drafts is on the LATER LIST below and is not built. Proof measured 2026-12-17 ~11:1x ET unless noted.
 
+## Re-measure 2026-12-19 (cloud lane, run 1; origin/main 8fa6e39)
+
+Measured from the repo only. Live pages NOT MEASURED this run: the WebFetch permission prompt for idonthaveawill.com was not answered in a scheduled run (see HELD.md). Nothing below is claimed as live.
+
+- Line 1 (accurate documents): FAIL. Code proof: src/lib/correctionNotices.ts maps PA to GENERAL_NOTICE (no PA entry in CORRECTION_NOTICES), so the PA page carries the general "We are checking this page" notice. Stale rows: `node scripts/check-stale-datasets.mjs` WARN 48 rows past 148 days (PA among them, 2026-03-24). Unsourced: `node scripts/check-unsourced-facts.mjs` WARN 45 rows pending (PA among them).
+- Line 2 (captures emails): FAIL, unchanged. Round trip not run: needs a ruling (HELD.md).
+- Line 3 (good SEO): FAIL, unchanged. No scored audit run this session.
+- Line 4 (backend works and is checked): FAIL, unchanged. 48 stale rows past 148 days.
+- Line 5 (not practicing law): NOT MEASURED live this run. Last proof (2026-12-17, curl) stands until re-read.
+
+Checks run on this branch: `node scripts/validate-state-data.mjs` exit 0 ("state data OK — 51 states"); `node scripts/check-unsourced-facts.mjs` exit 0; `node scripts/check-stale-datasets.mjs` exit 0 (WARN printed, not a failure). `npx tsc --noEmit` and `npm run build`: NOT RUN (no node_modules in the cloud clone).
+
+Next step for line 1 (not held): Pennsylvania. Read 20 Pa.C.S. §§ 2502, 2505, 3132.1 from palegis.gov in a run that can reach it, verify each PA data row against that text, then open a `law:` pull request for Control to merge. The lane does not merge it.
+
 ## Baseline (5 lines)
 
 1. Produces accurate documents.
