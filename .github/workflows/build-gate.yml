@@ -48,6 +48,9 @@ jobs:
       - name: privacy claims guard
         run: node scripts/check-privacy-claims.mjs
 
+      - name: blog single-H1 guard
+        run: node scripts/check-blog-h1.mjs
+
       - name: data guards (unsourced facts, stale datasets)
         run: |
           node scripts/validate-state-data.mjs

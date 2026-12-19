@@ -38,6 +38,15 @@ Next step for line 1 (not held): Pennsylvania. Read 20 Pa.C.S. §§ 2502, 2505, 
 - Line 3 status unchanged: FAIL. No scored SEO audit run, live basics NOT MEASURED.
 - Checks run on this branch (2026-12-19 16:26 ET): validate-state-data exit 0 ("state data OK — 51 states"); check-unsourced-facts exit 0 (45 pending disclosed); check-stale-datasets exit 0 (48 rows past 148 days, WARN). `npx tsc --noEmit` and `npm run build`: NOT RUN (no node_modules in the cloud clone; CI typecheck is the check that runs on this pull request).
 
+## Run 4 (cloud lane, 2026-12-19 17:27 ET; branch lane/seo-h1-guard-20261219-1727)
+
+- Open lane pull requests at start: none (#99 to #104 all merged). Nothing red to fix.
+- Line 1 and 4: every remaining item is in HELD.md, so not the step this run.
+- Line 3, Good SEO: the one-H1 claim (three posts serving two H1s, 2026-12-17) still has no source in the repo: no `<h1` in content/ or src/lib/blog-posts.ts, no markdown `# ` body line in the 20 MDX posts, and the blog page strips only the leading H1. Added a build guard so the regression cannot return: `scripts/check-blog-h1.mjs` (fails on a second `# ` H1 in an MDX body outside code fences, or a literal `<h1` in post sources) and a CI step in `.github/workflows/build-gate.yml`. Proof: guard prints "OK — 20 MDX posts and 2 post source files, no second H1" on the branch; a planted `# Stray second title` in will-maker-free.mdx made it exit 1 with the line number; the file was restored and the guard passed again.
+- Live: NOT MEASURED. The proxy still refuses idonthaveawill.com (HELD.md). LIVE.md (Mac mini probe, 2026-12-19 17:00 ET) shows the home, blog, privacy, terms, robots and sitemap at 200 and 134 sitemap URLs. It does not report H1 counts. The /about 404 in LIVE.md is not a site bug: no route or link to /about exists in src/ (grep), so it was a probe path, not a page the site links to.
+- Line 3 status: FAIL, unchanged. The guard protects the repo; it does not prove the live pages have one H1.
+- Checks run on this branch (2026-12-19 17:27 ET): validate-state-data exit 0 ("state data OK — 51 states"); check-unsourced-facts exit 0 (45 pending disclosed); check-stale-datasets exit 0 (48 rows past 148 days, WARN); check-internal-links exit 0; check-public-copy exit 0; check-blog-h1 exit 0 (and exit 1 on the planted case). `npx tsc --noEmit` and `npm run build`: NOT RUN (no node_modules in the cloud clone; CI typecheck runs on this pull request).
+
 ## Baseline (5 lines)
 
 1. Produces accurate documents.
