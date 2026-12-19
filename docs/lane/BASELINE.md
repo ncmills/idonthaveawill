@@ -1,0 +1,50 @@
+> **Read first (Control, 2026-12-18 19:30 ET).** The text below was measured on 2026-12-17 on the Mac mini and is out of date.
+> Since then these `law:` pull requests were checked against the official state sites by Control and merged:
+> ME, NE (#84, #85), WV (#87), RI (#88), MA (#89), WA (#90), IN (#91), DE (#92), MD (#93), OH (#94), IA (#95), ND (#96).
+> Also merged on 12-18: #97 (terms and privacy share tags), #98 (name, city and county length limits).
+> Still open on line 1 as far as Control knows: PA, VT, KY, and the GA, MS, AR general notice (see HELD.md).
+> **The cloud lane's first run re-measures all five lines against `origin/main` and the live site and rewrites this file.**
+> Paths that start with `~/` below are on the mini and are not reachable from the cloud.
+
+# BASELINE — IDHAW lane (I Dont Have a Will, idonthaveawill.com)
+Rewritten 2026-12-17 under IDHAW-AND-WPD-STANDARD (Control, 11:55 ET; Nick 11:32). The baseline is exactly these five lines. Everything else from earlier drafts is on the LATER LIST below and is not built. Proof measured 2026-12-17 ~11:1x ET unless noted.
+
+## Baseline (5 lines)
+
+1. Produces accurate documents.
+   FAIL. 14 states still show a specific wrong-law notice with no correction on origin/main 9cd5e95 (PA ME VT RI NE MA IA OH WA IN DE MD KY ND): curl https://idonthaveawill.com/will-requirements/pennsylvania -> notice present. 48 statute rows are past 148 days (scripts/check-stale-datasets.mjs WARN). The Ohio correction (c052a70) and the H1 fix (066951a) are on branch idhaw/law-p0-1217, not live.
+
+2. Captures emails.
+   FAIL. Live home has an email field and "subscribe anytime" (curl). The capture round-trip is not proven: a test submission writes a subscriber and sends mail, which needs a ruling first (no test mail in an inbox Nick reads, rule 12-11). Not run.
+
+3. Good SEO.
+   FAIL. Basics present on live: title, meta description, self canonical, JSON-LD block, robots.txt allows crawling, sitemap 133/133 HTTP 200 (curl). No scored audit run today, and the END-STATES target (scored card >= 80/100) is not measured. Three blog posts still serve two H1 tags (curl); fix is on the branch, not live.
+
+4. The backend works and is checked for accuracy on a regular schedule.
+   FAIL. Works: site-flow-check (~/ops/logs/site-flow-check.log, 10:54 run) passes every idonthaveawill flow, 14 flows and 1 FAIL which is imfrustrated.org only. Not met: the accuracy schedule is behind (48 statute rows past 148 days; monthly re-research job on main, issue #68 open, not run to completion).
+
+5. Makes clear it is not practicing law.
+   PASS. Proof: curl https://idonthaveawill.com/ contains "not legal advice" and "not a law firm"; curl /will-requirements/pennsylvania contains "Not a law firm".
+
+Summary: 1 PASS (line 5), 4 FAIL.
+
+## Work order (FAIL lines only, parallel helpers, cheapest model)
+1. Line 1 and 4: push branch idhaw/law-p0-1217, open PR, CI green, merge (Bash refused calls earlier; confirm first), re-curl the three posts.
+2. Line 1: work the 14 listed states plus WV, GA, MS, AR in batches, each change quoting the official text; re-run check-stale-datasets.
+3. Line 4: freshness, 48 statute rows, primary-source read per state, no API spend.
+4. Line 2: needs a ruling for a live test submission (writes a subscriber, sends mail). Ask Control; until then, FAIL.
+5. Line 3: run a scored SEO audit (read-only), then fix only what the audit fails.
+
+## LATER LIST (not built; from earlier drafts; wait until the five lines pass)
+- Traffic measurement for a working free tool (earlier A1).
+- Light-touch email: questions and troubleshooting only (A3, [10-05]).
+- Hooked into the verified-law work (A5, [12-14]).
+- Conversion tracking, SEO playbook applied, weekly user-view audit (A6-A8, [11-02, 10-15, 12-04]).
+- No self-undermining wording (R8, [12-08]); logo consistency (R9, [12-08]); inbox readable and inbound mail watched (R10, [11-19, 12-04]); API spend measured (R4, [12-04, 12-12]).
+- Prose to make clear the situations covered; "Other sites" expansion scope (Nick 12-14 22:4x; Q3 in questions-idhaw.md).
+- Will-draft persistence, save and email (PROJECTS.md row, proposed 11-15).
+- Weekly blog cadence; scored card >= 80; broken internal links (END-STATES.md line 23).
+- Auto-reply test for idonthaveawill (Nick 11-24 19:33; needs ruling, sends mail).
+- Quote-vs-sentence checker across all legal sites (IDHAW-WRONG-LAW-P0 item 4) — spec only.
+- Remaining "interred at" wording (Q1, WAITS on Nick).
+- Ohio-type and other rule-by-rule corrections beyond the 14 listed states.
