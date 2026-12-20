@@ -258,3 +258,5 @@ Summary: 1 PASS (line 5), 4 FAIL.
 ## Run 26 (2026-12-20 4:25pm schedule, cloud lane, origin/main f51b0d8)
 - Line 1, 2, 3, 4: all FAIL, all in HELD.md. Live pages NOT MEASURED: `curl https://idonthaveawill.com/` returned 000 (agent proxy CONNECT 403, connect_rejected). Line 5: last proof stands (2026-12-17 curl), not re-measured.
 - Status: Line 1 FAIL, Line 2 FAIL, Line 3 FAIL, Line 4 FAIL, Line 5 PASS (last proof). Summary: 1 PASS, 4 FAIL, all FAIL lines held or blocked. Docs-only run: no unheld step exists without a live read, a statute source, or a Control ruling.
+
+- Run 27 (2026-12-20 17:25 schedule time): proxy still refuses idonthaveawill.com:443 (CONNECT 403, connect_rejected; curl 000); live pages still NOT MEASURED. Lines 1 to 4 remain blocked on the items in HELD.md (run 26). No unheld step found that is safe to ship without a Control ruling, so docs-only; this conflicts with LANE "Code, not notes" and is flagged for Control. Guards: validate-state-data OK (51); check-unsourced-facts OK (45 pending); check-stale-datasets OK (48 WARN, exit 0); check-blog-h1 OK; check-seo-titles OK (20/20 unique). tsc and build NOT RUN (no site change).
