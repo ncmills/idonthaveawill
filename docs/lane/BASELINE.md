@@ -113,3 +113,11 @@ Summary: 1 PASS (line 5), 4 FAIL.
 - Line 5 (not practicing law): last proof stands (2026-12-17 curl). Not re-measured this run.
 - Checks on this branch (2026-12-20 02:26 UTC): `node scripts/validate-state-data.mjs` exit 0 ("state data OK — 51 states"); `node scripts/check-unsourced-facts.mjs` exit 0 ("OK (51 rows, 45 disclosed pending)"); `node scripts/check-stale-datasets.mjs` exit 0 ("OK (51 rows, 48 past warn threshold)"); `node scripts/check-blog-h1.mjs` exit 0 ("OK — 20 MDX posts and 2 post source files, no second H1"). `npx tsc --noEmit` and `npm run build`: NOT RUN (no node_modules in the cloud clone).
 - Status: Line 1 FAIL, Line 2 FAIL, Line 3 FAIL, Line 4 FAIL, Line 5 PASS (last proof). Summary: 1 PASS, 4 FAIL, all FAIL lines held.
+
+## Run 9 (cloud lane, 2026-12-19 22:26 ET; branch lane/hold-recheck-20261219-2226)
+
+- Open lane pull requests at start: none (`gh api repos/ncmills/idonthaveawill/pulls?state=open` returned an empty list). Nothing red to fix.
+- Every FAIL line (1, 2, 3, 4) is already in HELD.md. The unheld fallback is the live read (USER-TESTS script 1, then the SEO-INDEX measure step), and it cannot run: `curl https://idonthaveawill.com/` failed with CONNECT 403 from the session proxy (connect_rejected, "this session's network settings don't allow this host"). Live pages NOT MEASURED. LIVE.md (Mac mini, 2026-12-19 17:00 ET) remains the newest live proof and is not re-verified here.
+- Line 5 (not practicing law): last proof stands (2026-12-17 curl). Not re-measured this run.
+- Checks on this branch (2026-12-19 22:26 ET): `node scripts/validate-state-data.mjs` "state data OK — 51 states, shapes intact, no reviewer annotations"; `node scripts/check-unsourced-facts.mjs` "OK (51 rows, 45 disclosed pending)"; `node scripts/check-stale-datasets.mjs` "OK (51 rows, 48 past warn threshold)"; `node scripts/check-blog-h1.mjs` "OK — 20 MDX posts and 2 post source files, no second H1". `npx tsc --noEmit` and `npm run build`: NOT RUN (no node_modules in the cloud clone).
+- Status: Line 1 FAIL, Line 2 FAIL, Line 3 FAIL, Line 4 FAIL, Line 5 PASS (last proof). Summary: 1 PASS, 4 FAIL, all FAIL lines held. Docs-only run: no site code changed, because no FAIL line has an unheld step this run that can be taken without a live read or a statute source.
