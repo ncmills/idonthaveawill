@@ -202,3 +202,12 @@ Summary: 1 PASS (line 5), 4 FAIL.
 - NOT covered by this guard, still open for Control (HELD.md, rule conflict line): unique-word counts under 300 (needs a rendered-HTML rule), and the state-templated pages (will-requirements, estate-planning) whose titles come from state data.
 - Line 3 status: FAIL, unchanged. Live basics NOT MEASURED this run (not re-probed; last live proof is LIVE.md, 2026-12-20 06:47 ET).
 - Checks run on this branch (2026-12-20 18:26 ET): validate-state-data exit 0 ("state data OK — 51 states"); check-unsourced-facts exit 0 (45 pending disclosed); check-stale-datasets exit 0 (48 rows past 148 days, WARN); check-blog-h1 exit 0; check-seo-titles exit 0 (and exit 1 on the planted duplicate). `npm ci` exit 0; `npx tsc --noEmit` exit 0; `npm run build` exit 0 (202 static pages; the placeholder.supabase.co ENOTFOUND line is the known build-time message).
+
+## Run 19 (cloud lane, 2026-12-20 13:26 UTC; branch lane/hold-recheck-20261220-1326)
+
+- Open lane pull requests at start: none (`gh api repos/ncmills/idonthaveawill/pulls?state=open` returned length 0). Nothing red to fix.
+- Live: `curl https://idonthaveawill.com/` refused by the session proxy (CONNECT tunnel 403, connect_rejected). Live pages NOT MEASURED.
+- Line 1, 2, 3, 4: FAIL, unchanged. Each unheld step still needs a live read or a statute source this run cannot reach, or the word-count source-of-truth ruling for SEO-INDEX 2(c) (HELD.md run 18).
+- Line 5 (not practicing law): last proof stands (2026-12-17 curl). Not re-measured this run.
+- Checks on this branch (2026-12-20 13:26 UTC): `node scripts/validate-state-data.mjs` exit 0 ("state data OK — 51 states"); `node scripts/check-unsourced-facts.mjs` exit 0 ("OK (51 rows, 45 disclosed pending)"); `node scripts/check-stale-datasets.mjs` exit 0 ("OK (51 rows, 48 past warn threshold)"); `node scripts/check-blog-h1.mjs` exit 0 ("OK — 20 MDX posts and 2 post source files, no second H1"); `node scripts/check-seo-titles.mjs` exit 0 ("OK — 20 blog posts, 20 unique titles, 20 unique descriptions"). `npx tsc --noEmit` and `npm run build`: NOT RUN (no node_modules in this run's clone).
+- Status: Line 1 FAIL, Line 2 FAIL, Line 3 FAIL, Line 4 FAIL, Line 5 PASS (last proof). Summary: 1 PASS, 4 FAIL, all FAIL lines held or blocked. Docs-only run: no site code changed, because the only unheld Line 3 step (word-count guard) has no source of truth in the repo.
