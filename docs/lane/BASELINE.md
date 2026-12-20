@@ -164,3 +164,14 @@ Summary: 1 PASS (line 5), 4 FAIL.
 - No statute source readable from the cloud and no build already open, so no site change is made this run. Docs-only: this note and the HELD run-14 line.
 - Line 5 (not practicing law): last proof stands (2026-12-17 curl). Not re-measured this run.
 - Status: Line 1 FAIL, Line 2 FAIL, Line 3 FAIL, Line 4 FAIL, Line 5 PASS (last proof). Summary: 1 PASS, 4 FAIL, all FAIL lines held.
+
+## Run 15 (2026-12-20 09:26 UTC, cloud lane)
+- Measured from origin/main e3c1a93: validate-state-data OK (51 states); check-unsourced-facts OK (51 rows, 45 disclosed pending); check-stale-datasets WARN 48 rows past 148 days (exit 0); check-blog-h1 OK (20 MDX posts, 2 source files).
+- Line 1 (accurate documents): FAIL, unchanged. PA still GENERAL_NOTICE; statute text unreadable (HELD.md).
+- Line 2 (captures emails): FAIL, unchanged. Round trip needs a ruling (HELD.md).
+- Line 3 (good SEO): FAIL, unchanged. Live H1 and scored audit NOT MEASURED (HELD.md).
+- Line 4 (backend works and is checked): FAIL, unchanged. 48 stale rows need statute sources (HELD.md).
+- Line 5 (not practicing law): last proof stands (2026-12-17 curl). Not re-measured.
+- Live: `curl https://idonthaveawill.com/` refused, CONNECT 403 connect_rejected from the session proxy. NOT MEASURED. No route around the proxy attempted.
+- Docs-only: this note, the HELD run-15 line and the LOG line. No site change, because every unheld step needs a live read or a statute source this run cannot reach.
+- Status: Line 1 FAIL, Line 2 FAIL, Line 3 FAIL, Line 4 FAIL, Line 5 PASS (last proof). Summary: 1 PASS, 4 FAIL, all FAIL lines held.
