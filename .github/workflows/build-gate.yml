@@ -51,6 +51,9 @@ jobs:
       - name: blog single-H1 guard
         run: node scripts/check-blog-h1.mjs
 
+      - name: blog unique title and description guard
+        run: node scripts/check-seo-titles.mjs
+
       - name: data guards (unsourced facts, stale datasets)
         run: |
           node scripts/validate-state-data.mjs
