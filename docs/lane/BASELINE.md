@@ -156,3 +156,11 @@ Summary: 1 PASS (line 5), 4 FAIL.
 - Line 5 (not practicing law): last proof stands (2026-12-17 curl). Not re-measured this run.
 - Checks (2026-12-20 02:25 UTC): validate-state-data OK (51 states); check-unsourced-facts OK (51 rows, 45 disclosed pending); check-stale-datasets OK (51 rows, 48 past warn threshold); check-blog-h1 OK (20 MDX posts, no second H1). `npx tsc --noEmit` and `npm run build`: NOT RUN (no node_modules in this clone).
 - Status: Line 1 FAIL, Line 2 FAIL, Line 3 FAIL, Line 4 FAIL, Line 5 PASS (last proof). Summary: 1 PASS, 4 FAIL, all FAIL lines held.
+
+## Run 14 (cloud lane, 2026-12-20 08:26 UTC; branch lane/hold-recheck-20261220-0826)
+
+- Open lane pull requests at start: none (`gh api repos/ncmills/idonthaveawill/pulls?state=open` length 0). Nothing red to fix.
+- Every FAIL line (1, 2, 3, 4) is in HELD.md. Live probe `curl https://idonthaveawill.com/` refused by the session proxy (CONNECT 403, connect_rejected), so no live read. Live NOT MEASURED.
+- No statute source readable from the cloud and no build already open, so no site change is made this run. Docs-only: this note and the HELD run-14 line.
+- Line 5 (not practicing law): last proof stands (2026-12-17 curl). Not re-measured this run.
+- Status: Line 1 FAIL, Line 2 FAIL, Line 3 FAIL, Line 4 FAIL, Line 5 PASS (last proof). Summary: 1 PASS, 4 FAIL, all FAIL lines held.
