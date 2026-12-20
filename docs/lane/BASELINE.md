@@ -140,3 +140,11 @@ Summary: 1 PASS (line 5), 4 FAIL.
 - Checks on this branch (2026-12-20 05:26 UTC): `node scripts/validate-state-data.mjs` exit 0 ("state data OK — 51 states, shapes intact, no reviewer annotations"); `node scripts/check-unsourced-facts.mjs` exit 0 ("OK (51 rows, 45 disclosed pending)"); `node scripts/check-stale-datasets.mjs` exit 0 ("OK (51 rows, 48 past warn threshold)"); `node scripts/check-blog-h1.mjs` exit 0 ("OK — 20 MDX posts and 2 post source files, no second H1").
 - `npm ci` exit 0; `npx tsc --noEmit` exit 0 (no output); `npm run build` exit 0. The build log shows a `getaddrinfo ENOTFOUND placeholder.supabase.co` message during the build; the build still exited 0. Postbuild IndexNow printed "skipped — local build (no VERCEL_ENV)".
 - Status: Line 1 FAIL, Line 2 FAIL, Line 3 FAIL, Line 4 FAIL, Line 5 PASS (last proof). Summary: 1 PASS, 4 FAIL, all FAIL lines held. No site code changed.
+
+## Run 12 (cloud lane, 2026-12-20 01:25 UTC; branch lane/hold-recheck-20261220-0125)
+
+- Open lane pull requests at start: none (`gh api repos/ncmills/idonthaveawill/pulls?state=open` returned length 0). Nothing red to fix.
+- Every FAIL line (1, 2, 3, 4) is already in HELD.md. The unheld fallback needs a live read, and the session proxy still refuses idonthaveawill.com (`curl https://idonthaveawill.com/` → CONNECT tunnel failed, 403, connect_rejected). Live pages NOT MEASURED. No route around the proxy was attempted.
+- Line 5 (not practicing law): last proof stands (2026-12-17 curl). Not re-measured this run.
+- Checks on this branch (2026-12-20 01:25 UTC): validate-state-data exit 0 ("state data OK — 51 states"); check-unsourced-facts exit 0 ("OK (51 rows, 45 disclosed pending)"); check-stale-datasets exit 0 ("OK (51 rows, 48 past warn threshold)"); check-blog-h1 exit 0 ("OK — 20 MDX posts and 2 post source files, no second H1"). `npx tsc --noEmit` and `npm run build`: NOT RUN (this run did not install node_modules).
+- Status: Line 1 FAIL, Line 2 FAIL, Line 3 FAIL, Line 4 FAIL, Line 5 PASS (last proof). Summary: 1 PASS, 4 FAIL, all FAIL lines held.
