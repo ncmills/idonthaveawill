@@ -148,3 +148,11 @@ Summary: 1 PASS (line 5), 4 FAIL.
 - Line 5 (not practicing law): last proof stands (2026-12-17 curl). Not re-measured this run.
 - Checks on this branch (2026-12-20 01:25 UTC): validate-state-data exit 0 ("state data OK — 51 states"); check-unsourced-facts exit 0 ("OK (51 rows, 45 disclosed pending)"); check-stale-datasets exit 0 ("OK (51 rows, 48 past warn threshold)"); check-blog-h1 exit 0 ("OK — 20 MDX posts and 2 post source files, no second H1"). `npx tsc --noEmit` and `npm run build`: NOT RUN (this run did not install node_modules).
 - Status: Line 1 FAIL, Line 2 FAIL, Line 3 FAIL, Line 4 FAIL, Line 5 PASS (last proof). Summary: 1 PASS, 4 FAIL, all FAIL lines held.
+
+## Run 13 (cloud lane, 2026-12-20 02:25 UTC; branch lane/hold-recheck-20261220-0225)
+
+- Open lane pull requests at start: none. Nothing red to fix.
+- Every FAIL line (1, 2, 3, 4) is in HELD.md. Live read retried once via the web-fetch agent: PROVENANCE_REQUIRED, permission prompt not answered in the scheduled run. Live NOT MEASURED. No site change made.
+- Line 5 (not practicing law): last proof stands (2026-12-17 curl). Not re-measured this run.
+- Checks (2026-12-20 02:25 UTC): validate-state-data OK (51 states); check-unsourced-facts OK (51 rows, 45 disclosed pending); check-stale-datasets OK (51 rows, 48 past warn threshold); check-blog-h1 OK (20 MDX posts, no second H1). `npx tsc --noEmit` and `npm run build`: NOT RUN (no node_modules in this clone).
+- Status: Line 1 FAIL, Line 2 FAIL, Line 3 FAIL, Line 4 FAIL, Line 5 PASS (last proof). Summary: 1 PASS, 4 FAIL, all FAIL lines held.
