@@ -86,3 +86,12 @@ Summary: 1 PASS (line 5), 4 FAIL.
 - Quote-vs-sentence checker across all legal sites (IDHAW-WRONG-LAW-P0 item 4) — spec only.
 - Remaining "interred at" wording (Q1, WAITS on Nick).
 - Ohio-type and other rule-by-rule corrections beyond the 14 listed states.
+
+## Run 6 (cloud lane, 2026-12-19 19:25 UTC; branch lane/hold-recheck-20261219-1925)
+
+- Open lane pull requests at start: none (`gh api repos/ncmills/idonthaveawill/pulls?state=open` returned an empty list). Nothing red to fix.
+- Every FAIL line (1, 2, 3, 4) is already in HELD.md, so no line was advanced by a new site change this run.
+- Re-probed the two blocked reads once each from the shell: `curl https://idonthaveawill.com/` and `curl https://www.legis.state.pa.us/cfdocs/legis/LI/consCheck.cfm?...` both fail with CONNECT tunnel 403 from the session proxy ("this session's network settings don't allow this host"). Live pages NOT MEASURED; PA statute text NOT READ.
+- Line 5 (not practicing law): last proof stands (2026-12-17 curl). Not re-measured this run.
+- Checks on this branch (2026-12-19 19:25 UTC): validate-state-data "state data OK — 51 states"; check-unsourced-facts "OK (51 rows, 45 disclosed pending)"; check-stale-datasets "OK (51 rows, 48 past warn threshold)"; check-blog-h1 "OK — 20 MDX posts and 2 post source files, no second H1". `npx tsc --noEmit` and `npm run build`: NOT RUN (no node_modules in the cloud clone).
+- Status: Line 1 FAIL, Line 2 FAIL, Line 3 FAIL, Line 4 FAIL, Line 5 PASS (last proof). Summary: 1 PASS, 4 FAIL, all FAIL lines held.
