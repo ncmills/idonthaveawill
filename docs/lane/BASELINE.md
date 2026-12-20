@@ -95,3 +95,12 @@ Summary: 1 PASS (line 5), 4 FAIL.
 - Line 5 (not practicing law): last proof stands (2026-12-17 curl). Not re-measured this run.
 - Checks on this branch (2026-12-19 19:25 UTC): validate-state-data "state data OK — 51 states"; check-unsourced-facts "OK (51 rows, 45 disclosed pending)"; check-stale-datasets "OK (51 rows, 48 past warn threshold)"; check-blog-h1 "OK — 20 MDX posts and 2 post source files, no second H1". `npx tsc --noEmit` and `npm run build`: NOT RUN (no node_modules in the cloud clone).
 - Status: Line 1 FAIL, Line 2 FAIL, Line 3 FAIL, Line 4 FAIL, Line 5 PASS (last proof). Summary: 1 PASS, 4 FAIL, all FAIL lines held.
+
+## Run 7 (cloud lane, 2026-12-19 20:30 ET; branch lane/seo-sitemap-noindex-audit-20261219-2030)
+
+- Open lane pull requests at start: none. Nothing red to fix.
+- Lines 1, 2 and 4: every remaining item is in HELD.md (PA, KY, VT, GA/MS/AR sources; line 2 ruling; stale rows).
+- Line 3, Good SEO: repo-side scan only. Sitemap (src/app/sitemap.ts) already excludes estate-planning pages by design and lists no noindex URL (terms and privacy are noindex and are not in the sitemap). Only noindex pages in src are review layout, not-found, terms and privacy. No defect found. The scored audit and live H1 count remain NOT MEASURED (live host refused, HELD.md).
+- Line 3 status: FAIL, unchanged. No site code changed this run because the scan found no defect to fix; this is a docs-only pull request and it says so.
+- Checks on this branch (2026-12-19 20:30 ET): validate-state-data exit 0 ("state data OK — 51 states"); check-unsourced-facts exit 0 (51 rows, 45 disclosed pending); check-stale-datasets exit 0 (51 rows, 48 past warn threshold); check-blog-h1 exit 0. `npx tsc --noEmit` and `npm run build`: NOT RUN (no node_modules in the cloud clone).
+- Live pages: NOT MEASURED this run (session proxy refuses idonthaveawill.com; see HELD.md).
