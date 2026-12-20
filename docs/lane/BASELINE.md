@@ -104,3 +104,12 @@ Summary: 1 PASS (line 5), 4 FAIL.
 - Line 3 status: FAIL, unchanged. No site code changed this run because the scan found no defect to fix; this is a docs-only pull request and it says so.
 - Checks on this branch (2026-12-19 20:30 ET): validate-state-data exit 0 ("state data OK — 51 states"); check-unsourced-facts exit 0 (51 rows, 45 disclosed pending); check-stale-datasets exit 0 (51 rows, 48 past warn threshold); check-blog-h1 exit 0. `npx tsc --noEmit` and `npm run build`: NOT RUN (no node_modules in the cloud clone).
 - Live pages: NOT MEASURED this run (session proxy refuses idonthaveawill.com; see HELD.md).
+
+## Run 8 (cloud lane, 2026-12-19 21:26 ET / 2026-12-20 02:26 UTC; branch lane/hold-recheck-20261220-0226)
+
+- Open lane pull requests at start: none (`gh api repos/ncmills/idonthaveawill/pulls?state=open` returned an empty list). Nothing red to fix.
+- Every FAIL line (1, 2, 3, 4) is already in HELD.md, and the only unheld step for them needs a live read or a statute source this run cannot reach. No site change was made.
+- Live re-probe: `curl https://idonthaveawill.com/` failed with CONNECT tunnel 403 from the session proxy (connect_rejected, "this session's network settings don't allow this host"). Live pages NOT MEASURED. LIVE.md (Mac mini, 2026-12-19 17:00 ET) is the newest live proof and is not re-verified here.
+- Line 5 (not practicing law): last proof stands (2026-12-17 curl). Not re-measured this run.
+- Checks on this branch (2026-12-20 02:26 UTC): `node scripts/validate-state-data.mjs` exit 0 ("state data OK — 51 states"); `node scripts/check-unsourced-facts.mjs` exit 0 ("OK (51 rows, 45 disclosed pending)"); `node scripts/check-stale-datasets.mjs` exit 0 ("OK (51 rows, 48 past warn threshold)"); `node scripts/check-blog-h1.mjs` exit 0 ("OK — 20 MDX posts and 2 post source files, no second H1"). `npx tsc --noEmit` and `npm run build`: NOT RUN (no node_modules in the cloud clone).
+- Status: Line 1 FAIL, Line 2 FAIL, Line 3 FAIL, Line 4 FAIL, Line 5 PASS (last proof). Summary: 1 PASS, 4 FAIL, all FAIL lines held.
