@@ -56,6 +56,9 @@ jobs:
       - name: blog unique title and description guard
         run: node scripts/check-seo-titles.mjs
 
+      - name: state page unique title and description guard
+        run: node scripts/check-state-seo-titles.mjs
+
       - name: data guards (unsourced facts, stale datasets)
         run: |
           node scripts/validate-state-data.mjs
