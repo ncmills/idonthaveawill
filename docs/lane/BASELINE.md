@@ -248,3 +248,9 @@ Summary: 1 PASS (line 5), 4 FAIL.
 - Line 5 (not practicing law): last proof stands (2026-12-17 curl). Not re-measured.
 - Checks on this branch: validate-state-data exit 0 ("state data OK — 51 states"); check-unsourced-facts exit 0 ("OK (51 rows, 45 disclosed pending)"); check-stale-datasets exit 0 ("OK (51 rows, 48 past warn threshold)"); check-blog-h1 exit 0; check-seo-titles exit 0 ("20 unique titles, 20 unique descriptions"). check-seo-wordcount NOT RUN (needs `npm run build` output, not built in this run). `npx tsc --noEmit` and `npm run build`: NOT RUN.
 - Status: Line 1 FAIL, Line 2 FAIL, Line 3 FAIL, Line 4 FAIL, Line 5 PASS (last proof). Summary: 1 PASS, 4 FAIL, all FAIL lines held. Docs-only run: no site change, because every unheld step needs a live read or a statute source this run cannot reach.
+
+## Run 25 (cloud lane, 2026-12-20 20:25 UTC; branch lane/hold-recheck-20261220-2025; origin/main 64f10dd)
+
+- Open lane pull requests at start: none. Nothing red to fix.
+- Line 1, 2, 3, 4: all FAIL, all in HELD.md. Live pages NOT MEASURED (proxy refusal, HELD.md run 25). Line 5: last proof stands (2026-12-17 curl), not re-measured.
+- Status: Line 1 FAIL, Line 2 FAIL, Line 3 FAIL, Line 4 FAIL, Line 5 PASS (last proof). Summary: 1 PASS, 4 FAIL, all FAIL lines held. Docs-only; no site code changed.
