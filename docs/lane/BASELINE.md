@@ -175,3 +175,11 @@ Summary: 1 PASS (line 5), 4 FAIL.
 - Live: `curl https://idonthaveawill.com/` refused, CONNECT 403 connect_rejected from the session proxy. NOT MEASURED. No route around the proxy attempted.
 - Docs-only: this note, the HELD run-15 line and the LOG line. No site change, because every unheld step needs a live read or a statute source this run cannot reach.
 - Status: Line 1 FAIL, Line 2 FAIL, Line 3 FAIL, Line 4 FAIL, Line 5 PASS (last proof). Summary: 1 PASS, 4 FAIL, all FAIL lines held.
+
+## Run 16 (cloud lane, 2026-12-20 10:26 UTC; branch lane/hold-recheck-20261220-1026)
+
+- Open lane pull requests at start: none (`gh api repos/ncmills/idonthaveawill/pulls?state=open` length 0). Nothing red to fix.
+- Every FAIL line (1, 2, 3, 4) is in HELD.md. No unheld step exists: the live read needs idonthaveawill.com, and the statute text needs legis.state.pa.us, palegis.us or another readable source. Neither is reachable from this run, and no line has a build already open to wait on.
+- Live re-probe: `curl https://idonthaveawill.com/` → CONNECT tunnel failed, 403 (connect_rejected). Live pages NOT MEASURED. LIVE.md (Mac mini, 2026-12-19 17:00 ET) remains the newest live proof and is not re-verified here.
+- Line 5 (not practicing law): last proof stands (2026-12-17 curl). Not re-measured this run.
+- Status: Line 1 FAIL, Line 2 FAIL, Line 3 FAIL, Line 4 FAIL, Line 5 PASS (last proof). Summary: 1 PASS, 4 FAIL, all FAIL lines held. Docs-only: no site code changed.
