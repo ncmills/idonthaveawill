@@ -231,3 +231,12 @@ Summary: 1 PASS (line 5), 4 FAIL.
 - Line 5 (not practicing law): last proof stands (2026-12-17 curl). Not re-measured this run.
 - Checks on this branch (2026-12-20 16:25 UTC): validate-state-data exit 0 ("state data OK — 51 states"); check-unsourced-facts exit 0 ("OK (51 rows, 45 disclosed pending)"); check-stale-datasets exit 0 ("OK (51 rows, 48 past warn threshold)"); check-blog-h1 exit 0; check-seo-titles exit 0 ("OK — 20 blog posts, 20 unique titles, 20 unique descriptions"). `npx tsc --noEmit` and `npm run build`: NOT RUN (docs-only, node_modules not installed this run).
 - Status: Line 1 FAIL, Line 2 FAIL, Line 3 FAIL, Line 4 FAIL, Line 5 PASS (last proof). Summary: 1 PASS, 4 FAIL, all FAIL lines held or blocked. Docs-only run: no unheld step exists for any FAIL line, so no site change.
+
+## Run 23 (cloud lane, 2026-12-20 12:25 UTC; branch lane/hold-recheck-20261220-1225; origin/main 6c4f5ca)
+
+- Open lane PRs: 0 (`gh api repos/ncmills/idonthaveawill/pulls?state=open`). Nothing red to fix.
+- Line 1 (accurate documents): FAIL, unchanged. PA, KY, VT, GA/MS/AR statute sources still unreadable (HELD.md). 48 stale rows; 45 unsourced pending.
+- Line 2 (captures emails): FAIL, unchanged. Round trip needs Control's ruling (HELD.md).
+- Line 3 (good SEO): FAIL, unchanged. Repo guards pass; live NOT MEASURED (proxy 403). Word-count source of truth still open (HELD.md run 18 and 21).
+- Line 4 (backend works and is checked): FAIL, unchanged. 48 stale rows need statute sources (HELD.md).
+- Line 5 (not practicing law): last proof stands (2026-12-17 curl). Not re-measured this run.
