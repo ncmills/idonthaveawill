@@ -222,3 +222,12 @@ Summary: 1 PASS (line 5), 4 FAIL.
 - Line 1, 2, 4: every remaining item is in HELD.md. Line 5: last proof stands (2026-12-17 curl), not re-measured.
 - Live pages: NOT MEASURED (session proxy refuses idonthaveawill.com; HELD.md).
 - Checks on this branch: validate-state-data OK (51 states); check-unsourced-facts OK (51 rows, 45 disclosed pending); check-stale-datasets OK (51 rows, 48 past warn threshold); check-blog-h1 OK (20 MDX posts, no second H1); check-seo-titles OK (20 unique titles, 20 unique descriptions); `npx tsc --noEmit` exit 0; `npm run build` exit 0 with the word-count WARN line printed from postbuild.
+
+## Run 22 (cloud lane, 2026-12-20 16:25 UTC; branch lane/hold-recheck-20261220-1625)
+
+- Open lane pull requests at start: none (`gh api repos/ncmills/idonthaveawill/pulls?state=open` length 0). Nothing red to fix.
+- Every FAIL line (1, 2, 3, 4) is in HELD.md. The unheld fallback (USER-TESTS script 1, then the SEO-INDEX measure step) needs the live site, and the session proxy still refuses it. Probe: `curl https://idonthaveawill.com/` → `HTTP-probe result: 000` above. Live pages NOT MEASURED. LIVE.md (Mac mini, 2026-12-20 06:47 ET) remains the newest live proof and is not re-verified here.
+- Line 3's remaining code step (build-out of the 28 thin will-requirements pages) needs readable statute text, which is blocked. Line 1 (PA, KY, VT, GA/MS/AR) and Line 4 (48 stale rows) need statute sources, also blocked.
+- Line 5 (not practicing law): last proof stands (2026-12-17 curl). Not re-measured this run.
+- Checks on this branch (2026-12-20 16:25 UTC): validate-state-data exit 0 ("state data OK — 51 states"); check-unsourced-facts exit 0 ("OK (51 rows, 45 disclosed pending)"); check-stale-datasets exit 0 ("OK (51 rows, 48 past warn threshold)"); check-blog-h1 exit 0; check-seo-titles exit 0 ("OK — 20 blog posts, 20 unique titles, 20 unique descriptions"). `npx tsc --noEmit` and `npm run build`: NOT RUN (docs-only, node_modules not installed this run).
+- Status: Line 1 FAIL, Line 2 FAIL, Line 3 FAIL, Line 4 FAIL, Line 5 PASS (last proof). Summary: 1 PASS, 4 FAIL, all FAIL lines held or blocked. Docs-only run: no unheld step exists for any FAIL line, so no site change.
