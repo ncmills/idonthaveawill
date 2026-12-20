@@ -254,3 +254,7 @@ Summary: 1 PASS (line 5), 4 FAIL.
 - Open lane pull requests at start: none. Nothing red to fix.
 - Line 1, 2, 3, 4: all FAIL, all in HELD.md. Live pages NOT MEASURED (proxy refusal, HELD.md run 25). Line 5: last proof stands (2026-12-17 curl), not re-measured.
 - Status: Line 1 FAIL, Line 2 FAIL, Line 3 FAIL, Line 4 FAIL, Line 5 PASS (last proof). Summary: 1 PASS, 4 FAIL, all FAIL lines held. Docs-only; no site code changed.
+
+## Run 26 (2026-12-20 4:25pm schedule, cloud lane, origin/main f51b0d8)
+- Line 1, 2, 3, 4: all FAIL, all in HELD.md. Live pages NOT MEASURED: `curl https://idonthaveawill.com/` returned 000 (agent proxy CONNECT 403, connect_rejected). Line 5: last proof stands (2026-12-17 curl), not re-measured.
+- Status: Line 1 FAIL, Line 2 FAIL, Line 3 FAIL, Line 4 FAIL, Line 5 PASS (last proof). Summary: 1 PASS, 4 FAIL, all FAIL lines held or blocked. Docs-only run: no unheld step exists without a live read, a statute source, or a Control ruling.
