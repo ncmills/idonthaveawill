@@ -121,3 +121,13 @@ Summary: 1 PASS (line 5), 4 FAIL.
 - Line 5 (not practicing law): last proof stands (2026-12-17 curl). Not re-measured this run.
 - Checks on this branch (2026-12-19 22:26 ET): `node scripts/validate-state-data.mjs` "state data OK — 51 states, shapes intact, no reviewer annotations"; `node scripts/check-unsourced-facts.mjs` "OK (51 rows, 45 disclosed pending)"; `node scripts/check-stale-datasets.mjs` "OK (51 rows, 48 past warn threshold)"; `node scripts/check-blog-h1.mjs` "OK — 20 MDX posts and 2 post source files, no second H1". `npx tsc --noEmit` and `npm run build`: NOT RUN (no node_modules in the cloud clone).
 - Status: Line 1 FAIL, Line 2 FAIL, Line 3 FAIL, Line 4 FAIL, Line 5 PASS (last proof). Summary: 1 PASS, 4 FAIL, all FAIL lines held. Docs-only run: no site code changed, because no FAIL line has an unheld step this run that can be taken without a live read or a statute source.
+
+## Run 10 (cloud lane, 2026-12-20 04:26 UTC; branch lane/build-verify-20261220-0426)
+
+- Open lane pull requests at start: none (`gh api repos/ncmills/idonthaveawill/pulls?state=open` returned an empty list). Nothing red to fix.
+- Dependencies now install in the cloud clone (`npm ci` exit 0), so the two checks that earlier runs marked NOT RUN were run this time.
+- `npx tsc --noEmit`: exit 0, no output.
+- `npm run build`: exit 0. Postbuild IndexNow step printed "skipped — local build (no VERCEL_ENV)", as designed.
+- Guards on this branch: validate-state-data exit 0 ("state data OK — 51 states, shapes intact, no reviewer annotations"); check-unsourced-facts exit 0 ("OK (51 rows, 45 disclosed pending)"); check-stale-datasets exit 0 ("OK (51 rows, 48 past warn threshold)"); check-blog-h1 exit 0 ("OK — 20 MDX posts and 2 post source files, no second H1").
+- Status: Line 1 FAIL, Line 2 FAIL, Line 3 FAIL, Line 4 FAIL, Line 5 PASS (last proof). Summary: 1 PASS, 4 FAIL, all FAIL lines held. No site code changed; every unheld step for these lines needs a live read or a statute source this run cannot reach (HELD.md).
+- Live pages: NOT MEASURED this run (session proxy refuses idonthaveawill.com; see HELD.md).
