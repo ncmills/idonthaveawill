@@ -20,7 +20,7 @@ const LINE_HEIGHT = 16;
  *   document's validity while making it visually obvious where a character was
  *   lost, rather than silently corrupting the name).
  */
-function sanitizeForWinAnsi(text: string): string {
+export function sanitizeForWinAnsi(text: string): string {
   return text
     .replace(/—/g, "--")
     .replace(/–/g, "-")
@@ -32,6 +32,11 @@ function sanitizeForWinAnsi(text: string): string {
 }
 
 export function downloadPdf(will: GeneratedWill) {
+  buildPdfDocument(will).save("Last-Will-and-Testament.pdf");
+}
+
+/** Builds the PDF without saving it, so tests can open the real file. */
+export function buildPdfDocument(will: GeneratedWill): jsPDF {
   const doc = new jsPDF({ unit: "pt", format: "letter" });
   let y = MARGIN;
 
@@ -127,5 +132,5 @@ export function downloadPdf(will: GeneratedWill) {
     writeLines(will.notarialAttestation);
   }
 
-  doc.save("Last-Will-and-Testament.pdf");
+  return doc;
 }
