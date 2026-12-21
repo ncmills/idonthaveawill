@@ -280,3 +280,11 @@ Summary: 1 PASS (line 5), 4 FAIL.
 - Line 5 (legal disclaimer): PASS (last proof, run 1).
 - Live: NOT MEASURED from the cloud (proxy CONNECT 403, HELD.md). Last live proof is LIVE.md (Mac mini, 2026-12-20 06:47 ET). That file lists /about as 404; the repo has no about route under src/app. Not on any FAIL line; flagged for Control, not changed.
 - Summary: 1 PASS, 4 FAIL, all FAIL lines held or blocked. Docs-only run: no site code changed.
+
+## Run 30 (2026-12-21 01:25 UTC; branch lane/hold-recheck-20261221-0125)
+
+- Open lane pull requests at start: none (`gh api repos/ncmills/idonthaveawill/pulls?state=open --jq length` returned 0). Nothing red to fix.
+- Every FAIL line (1, 2, 3, 4) is in HELD.md. No unheld step for them exists without a live read or a statute source this run cannot reach. No site change was made.
+- Live: `curl https://idonthaveawill.com/` returned `000` (curl exit 56, proxy CONNECT 403 connect_rejected). Live pages NOT MEASURED. LIVE.md (Mac mini, 2026-12-20 06:47 ET) is the newest live proof and is not re-verified here.
+- Line 5 (not practicing law): last proof stands (2026-12-17 curl). Not re-measured this run.
+- Status: Line 1 FAIL, Line 2 FAIL, Line 3 FAIL, Line 4 FAIL, Line 5 PASS (last proof). Summary: 1 PASS, 4 FAIL, all FAIL lines held.
