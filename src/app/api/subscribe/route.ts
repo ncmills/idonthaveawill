@@ -61,11 +61,12 @@ export async function POST(request: Request) {
           email,
           state: validState,
           subscribed_at: new Date().toISOString(),
-          // Stamped, never skipped (same rule as /api/funnel and /api/stats).
-          // isReservedTestEmail above only rejects reserved/throwaway DOMAINS; a
-          // harness or e2e run using an ordinary-looking address walks straight
-          // into lead inventory. The header is the only signal that catches that.
-          is_test: isTestRequest(request),
+          // No is_test here: email_subscribers has no such column (its migration,
+          // 20260925_idhw_email_subscribers_is_test.sql, was never applied), and
+          // PostgREST rejects the whole row on an unknown column (42703). That
+          // silently dropped every sign-up from 2026-11-24 to 2026-12-20.
+          // Test-flagged requests already return above, so a stored row is never
+          // a test row.
         },
         { onConflict: "email" }
       );
@@ -100,6 +101,14 @@ export async function POST(request: Request) {
         ? `[LEAD] subscribe email=${email} ${outcomes}`
         : `[LEAD] subscribe ${outcomes}`
     );
+    // email_subscribers is the primary store. If the write failed, say so:
+    // answering "signed up" when nothing was stored hid a month of lost sign-ups.
+    if (!stored) {
+      return NextResponse.json(
+        { error: "Failed to subscribe. Please try again." },
+        { status: 500 }
+      );
+    }
     return NextResponse.json({ success: true });
   } catch (error) {
     console.error("[subscribe] error:", error);

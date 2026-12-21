@@ -64,7 +64,8 @@ for (const [name, opts] of [
 ] as const) {
   test(`${name}: no console call carries the address; [LEAD] line remains`, async () => {
     const { POST } = load(opts);
-    assert.equal((await POST(post())).status, 200);
+    // A failed primary write now answers 500, never "signed up" (Control 2026-12-20).
+    assert.equal((await POST(post())).status, opts.upsertError ? 500 : 200);
     assert.ok(!logged().includes(EMAIL), "leaked email");
     const line = leadLine();
     assert.ok(line);
@@ -75,7 +76,8 @@ for (const [name, opts] of [
 for (const audience of ["off", "throw", "error"] as const) {
   test(`upsert fails + audience ${audience}: log is the only record, keeps email`, async () => {
     const { POST } = load({ upsertError: true, audience });
-    assert.equal((await POST(post())).status, 200);
+    // A failed primary write now answers 500, never "signed up" (Control 2026-12-20).
+    assert.equal((await POST(post())).status, 500);
     const line = leadLine();
     assert.ok(line);
     assert.ok(String(line[1]).includes(`email=${EMAIL}`));
