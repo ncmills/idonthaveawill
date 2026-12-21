@@ -1,6 +1,6 @@
 # LIVE (written by the Mac mini live probe, not by hand)
 
-Read https://idonthaveawill.com from the Mac mini at 2026-12-20 06:47 ET. Plain HTTPS GET, no browser, no form submitted.
+Read https://idonthaveawill.com from the Mac mini at 2026-12-21 06:47 ET. Plain HTTPS GET, no browser, no form submitted.
 
 | path | status | final URL | title | description | robots meta |
 |---|---|---|---|---|---|
@@ -13,7 +13,7 @@ Read https://idonthaveawill.com from the Mac mini at 2026-12-20 06:47 ET. Plain 
 | /sitemap.xml | 200 | /sitemap.xml | - | - | - |
 
 Sitemap: 134 URLs (76 under /blog/).
-Newest sitemap lastmod: 2026-12-20.
+Newest sitemap lastmod: 2026-12-21.
 
 Sample of 15 sitemap URLs (status, title, robots):
 
