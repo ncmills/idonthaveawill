@@ -270,3 +270,13 @@ Summary: 1 PASS (line 5), 4 FAIL.
 - Line 1, 2, 4: FAIL, all items still held in HELD.md. Line 5: PASS (last proof 2026-12-17 curl, not re-measured this run).
 - Checks on this branch (2026-12-20 23:26 UTC): validate-state-data exit 0 ("state data OK — 51 states, shapes intact, no reviewer annotations"); check-unsourced-facts exit 0 ("OK (51 rows, 45 disclosed pending)"); check-stale-datasets exit 0 ("OK (51 rows, 48 past warn threshold)"); check-blog-h1 exit 0 ("OK — 20 MDX posts and 2 post source files, no second H1"); check-seo-titles exit 0 ("OK — 20 blog posts, 20 unique titles, 20 unique descriptions"); check-state-seo-titles exit 0 (above). `npx tsc --noEmit` and `npm run build`: NOT RUN (no TypeScript or Next source changed; this run did not install node_modules).
 - Status: Line 1 FAIL, Line 2 FAIL, Line 3 FAIL, Line 4 FAIL, Line 5 PASS (last proof). Summary: 1 PASS, 4 FAIL.
+
+## Run 29 (cloud lane, 2026-12-20 ~23:30 UTC; branch lane/hold-recheck-run29-20261220; origin/main 10595d0)
+
+- Line 1 (accurate documents): FAIL, unchanged. PA, KY, VT, GA/MS/AR statute sources still unreadable (HELD.md). 48 stale rows past 148 days (check-stale-datasets WARN, exit 0); 45 unsourced pending (check-unsourced-facts, exit 0).
+- Line 2 (captures emails): FAIL, unchanged. Round trip needs Control's ruling (HELD.md).
+- Line 3 (good SEO): FAIL, unchanged. Repo guards pass: check-seo-titles OK (20/20 unique), check-state-seo-titles OK (51 names, 18 editorial descriptions unique). Word-count source of truth still open (HELD.md run 18, 21). Live NOT MEASURED.
+- Line 4 (backend works and is checked): FAIL, unchanged. 48 stale rows need statute sources (HELD.md).
+- Line 5 (legal disclaimer): PASS (last proof, run 1).
+- Live: NOT MEASURED from the cloud (proxy CONNECT 403, HELD.md). Last live proof is LIVE.md (Mac mini, 2026-12-20 06:47 ET). That file lists /about as 404; the repo has no about route under src/app. Not on any FAIL line; flagged for Control, not changed.
+- Summary: 1 PASS, 4 FAIL, all FAIL lines held or blocked. Docs-only run: no site code changed.
