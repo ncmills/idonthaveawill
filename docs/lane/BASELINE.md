@@ -288,3 +288,10 @@ Summary: 1 PASS (line 5), 4 FAIL.
 - Live: `curl https://idonthaveawill.com/` returned `000` (curl exit 56, proxy CONNECT 403 connect_rejected). Live pages NOT MEASURED. LIVE.md (Mac mini, 2026-12-20 06:47 ET) is the newest live proof and is not re-verified here.
 - Line 5 (not practicing law): last proof stands (2026-12-17 curl). Not re-measured this run.
 - Status: Line 1 FAIL, Line 2 FAIL, Line 3 FAIL, Line 4 FAIL, Line 5 PASS (last proof). Summary: 1 PASS, 4 FAIL, all FAIL lines held.
+
+## Run 31 (2026-12-21 02:31 UTC; cloud lane; branch lane/hold-recheck-20261221-0900)
+
+- Open lane pull requests at start: none checked against REST first (see PR body). Nothing red to fix.
+- Line 1, Pennsylvania (the first unheld-but-blocked step): one WebFetch of the official palegis.gov statute page for 20 Pa.C.S. § 2502 returned PROVENANCE_REQUIRED (permission prompt unanswered in a scheduled run). No retry, no text taken from memory. Line 1 stays FAIL, PA notice stays up.
+- Lines 1 to 4: FAIL, live NOT MEASURED (proxy CONNECT 403 per runs 8 to 30). Line 5: PASS (last proof 2026-12-17).
+- Docs-only run: no unheld step can be taken without a statute or live read this run cannot make.
