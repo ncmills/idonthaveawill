@@ -10,6 +10,13 @@ import { saveAs } from "file-saver";
 import type { GeneratedWill } from "@/lib/types";
 
 export async function downloadWord(will: GeneratedWill) {
+  const doc = buildWordDocument(will);
+  const blob = await Packer.toBlob(doc);
+  saveAs(blob, "Last-Will-and-Testament.docx");
+}
+
+/** Builds the Word document without saving it, so tests can open the real file. */
+export function buildWordDocument(will: GeneratedWill): Document {
   const children: Paragraph[] = [];
 
   // Title
@@ -152,7 +159,7 @@ export async function downloadWord(will: GeneratedWill) {
     }
   }
 
-  const doc = new Document({
+  return new Document({
     sections: [
       {
         properties: {
@@ -170,9 +177,6 @@ export async function downloadWord(will: GeneratedWill) {
       },
     ],
   });
-
-  const blob = await Packer.toBlob(doc);
-  saveAs(blob, "Last-Will-and-Testament.docx");
 }
 
 function textToParagraphs(text: string): Paragraph[] {
