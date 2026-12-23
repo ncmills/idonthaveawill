@@ -77,10 +77,29 @@ export async function POST(request: Request) {
         { onConflict: "email" }
       );
       let stored = false;
+      let cleanupFailed = false;
       if (!written.error) {
-        const back = await supabaseAdmin.from("email_subscribers").select("email").eq("email", email).maybeSingle();
-        stored = back.data?.email === email;
-        await supabaseAdmin.from("email_subscribers").delete().eq("email", email);
+        try {
+          const back = await supabaseAdmin.from("email_subscribers").select("email").eq("email", email).maybeSingle();
+          stored = back.data?.email === email;
+        } catch (err) {
+          console.error("[subscribe] test read-back threw:", err);
+          stored = false;
+          cleanupFailed = true;
+        } finally {
+          // Always remove the test row, even if the read-back threw.
+          try {
+            const del = await supabaseAdmin.from("email_subscribers").delete().eq("email", email);
+            if (del?.error) {
+              console.error("[subscribe] test row delete failed:", del.error);
+              cleanupFailed = true;
+            }
+          } catch (err) {
+            console.error("[subscribe] test row delete threw:", err);
+            cleanupFailed = true;
+          }
+        }
+        if (cleanupFailed) stored = false;
       }
       return stored
         ? NextResponse.json({ success: true, stored: true })

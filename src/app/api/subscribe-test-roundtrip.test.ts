@@ -13,7 +13,7 @@ function stub(id: string, exports: unknown) {
   const filename = require.resolve(id);
   require.cache[filename] = { id: filename, filename, loaded: true, exports, children: [], paths: [] } as unknown as NodeJS.Module;
 }
-function load(opts: { breakWrite?: boolean } = {}) {
+function load(opts: { breakWrite?: boolean; selectThrows?: boolean; deleteFails?: boolean } = {}) {
   table = new Map(); calls.length = 0; rows.length = 0;
   stub("@/lib/supabase", { supabaseAdmin: { from: () => ({
     upsert: async (row: Record<string, unknown>) => {
@@ -22,8 +22,8 @@ function load(opts: { breakWrite?: boolean } = {}) {
       if (opts.breakWrite || bad) return { error: { code: "42703", message: "column does not exist" } };
       table.set(String(row.email), row); return { error: null };
     },
-    select: () => ({ eq: (_c: string, v: string) => ({ maybeSingle: async () => { calls.push("select"); return { data: table.get(v) ?? null, error: null }; } }) }),
-    delete: () => ({ eq: async (_c: string, v: string) => { calls.push("delete"); table.delete(v); return { error: null }; } }),
+    select: () => ({ eq: (_c: string, v: string) => ({ maybeSingle: async () => { calls.push("select"); if (opts.selectThrows) throw new Error("network down"); return { data: table.get(v) ?? null, error: null }; } }) }),
+    delete: () => ({ eq: async (_c: string, v: string) => { calls.push("delete"); if (opts.deleteFails) return { error: { message: "delete denied" } }; table.delete(v); return { error: null }; } }),
   }) } });
   delete require.cache[require.resolve("./subscribe/route")];
   return require("./subscribe/route") as typeof import("./subscribe/route");
@@ -75,4 +75,20 @@ test("the test path and the real path write the SAME row shape (same columns, sa
   const { subscribed_at: b, ...restReal } = realRow;
   assert.equal(typeof a, "string"); assert.equal(typeof b, "string");
   assert.deepEqual(restTest, restReal);
+});
+
+test("read-back that THROWS still deletes the test row and answers 500", async () => {
+  const { POST } = load({ selectThrows: true });
+  const res = await POST(post(ADDR));
+  assert.equal(res.status, 500);
+  assert.notEqual((await res.json()).stored, true);
+  assert.ok(calls.includes("delete"), "delete must run even when select throws");
+  assert.equal(table.size, 0, "the test row must not be left behind");
+});
+
+test("a failed delete never answers stored:true", async () => {
+  const { POST } = load({ deleteFails: true });
+  const res = await POST(post(ADDR));
+  assert.equal(res.status, 500);
+  assert.notEqual((await res.json()).stored, true);
 });
