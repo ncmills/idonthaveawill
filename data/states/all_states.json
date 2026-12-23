@@ -1188,7 +1188,7 @@
     "abbreviation": "KY",
     "minimum_age": {
       "standard": 18,
-      "exceptions": "No statutory exceptions for minors"
+      "exceptions": "A person under 18 cannot make a will, except in pursuance of a power specially given for that purpose, and a parent under 18 may by will appoint a guardian for the parent's child (KRS 394.030)"
     },
     "testamentary_capacity": "The testator must be of sound mind and 18 years of age or older (KRS 394.020)",
     "writing_requirement": "Must be in writing. Can be typed, printed, or handwritten",
@@ -1209,15 +1209,15 @@
     },
     "self_proving_affidavit": {
       "available": true,
-      "requirements": "Testator and witnesses sign a sworn affidavit before a notary public (KRS 394.225)"
+      "requirements": "The testator acknowledges the will and the witnesses make affidavits, each before an officer authorized to administer oaths under Kentucky law, evidenced by the officer's certificate (KRS 394.225)"
     },
     "electronic_wills": {
       "recognized": true,
-      "notes": "Since July 15, 2026, Kentucky recognizes electronic wills (KRS 394.702). An electronic will must be readable as text at signing, signed by the testator (or by another person in the testator's name, in the testator's physical presence and at the testator's direction), and signed by at least two witnesses in the testator's physical or electronic presence, each a Kentucky resident physically located in Kentucky at the time of signing (KRS 394.706)"
+      "notes": "Kentucky's electronic-will sections (KRS 394.700 to 394.715) took effect July 15, 2026 and apply to the will of a decedent who dies on or after that date (KRS 394.715). An electronic will is a will for all purposes of Kentucky law (KRS 394.702). An electronic will must be readable as text at signing, signed by the testator (or by another person in the testator's name, in the testator's physical presence and at the testator's direction), and signed by at least two witnesses in the testator's physical or electronic presence, each a Kentucky resident physically located in Kentucky at the time of signing (KRS 394.706)"
     },
     "holographic_wills": {
       "recognized": true,
-      "notes": "Valid if wholly in the testator's handwriting and signed by the testator. Must be proven by two witnesses to the testator's handwriting (KRS 394.040)"
+      "notes": "A will wholly written by the testator needs the testator's name subscribed to it; the requirement of at least two credible witnesses in KRS 394.040 applies only if the will is not wholly written by the testator (KRS 394.040)"
     },
     "nuncupative_wills": {
       "recognized": false,
@@ -1225,21 +1225,57 @@
     },
     "revocation": {
       "methods": [
-        "Executing a subsequent will or codicil",
-        "Physical destruction (burning, tearing, canceling, obliterating) by the testator or by another at the testator's direction"
+        "A subsequent will or codicil",
+        "A writing declaring an intention to revoke the will or codicil, executed in the manner in which a will is required to be executed",
+        "Cutting, tearing, burning, obliterating, canceling, or destroying the will or codicil, or the signature to it, with the intent to revoke, by the testator or by some person in the testator's presence and by the testator's direction"
       ],
       "notes": "KRS 394.080"
     },
     "special_provisions": "Kentucky is a separate property/common law state. Surviving spouse has a dower/curtesy interest and may renounce the will and take a statutory share (KRS 392.020). Kentucky also has a state inheritance tax (rates vary by class of beneficiary). Kentucky is one of only a few states with both an inheritance tax and dower rights",
     "statute_citations": [
       "KRS 394.020 (Who may make a will)",
-      "KRS 394.040 (Execution of wills; holographic wills)",
+      "KRS 394.030 (Minor can make will, when)",
+      "KRS 394.040 (Requisites of a valid will)",
       "KRS 394.080 (Revocation)",
       "KRS 394.210 (Interested witnesses)",
-      "KRS 394.225 (Self-proved wills)",
+      "KRS 394.225 (Self-proved will)",
       "KRS 392.020 (Renunciation by surviving spouse)",
       "KRS 394.706 (Electronic wills)",
       "KRS 394.702 (Electronic wills)"
+    ],
+    "statute_sources": [
+      {
+        "citation": "KRS 394.020 (Who may make a will)",
+        "url": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=36234"
+      },
+      {
+        "citation": "KRS 394.030 (Minor can make will, when)",
+        "url": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=36235"
+      },
+      {
+        "citation": "KRS 394.040 (Requisites of a valid will)",
+        "url": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=36237"
+      },
+      {
+        "citation": "KRS 394.080 (Revocation)",
+        "url": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=36244"
+      },
+      {
+        "citation": "KRS 394.210 (Interested witnesses)",
+        "url": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=36260"
+      },
+      {
+        "citation": "KRS 394.225 (Self-proved will)",
+        "url": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=36262"
+      },
+      {
+        "citation": "KRS 394.706 (Electronic wills)",
+        "url": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57699"
+      },
+      {
+        "citation": "KRS 394.702 (Electronic wills)",
+        "url": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57697"
+      }
     ],
     "last_researched": "2026-03-24",
     "sourcePendingSince": "2026-11-27"
@@ -3202,19 +3238,19 @@
     "abbreviation": "VT",
     "minimum_age": {
       "standard": 18,
-      "exceptions": "Emancipated minors may make a will (14 V.S.A. \u00a7 1)"
+      "exceptions": "A person emancipated by court order may make a will (14 V.S.A. \u00a7 1)"
     },
-    "testamentary_capacity": "The testator must be of sound mind, understanding the nature and extent of their property, the natural objects of their bounty, and the disposition being made",
+    "testamentary_capacity": "The testator must be 18 years of age or over, or emancipated by court order, and of sound mind (14 V.S.A. \u00a7 1)",
     "writing_requirement": "Must be in writing. Can be typed, printed, or handwritten",
     "signature_requirement": {
       "testator_must_sign": true,
       "proxy_signing_allowed": true,
-      "proxy_signing_rules": "Another person may sign in the testator's presence and by the testator's direction"
+      "proxy_signing_rules": "Another person may sign in the testator's name, in the testator's presence and by the testator's express direction (14 V.S.A. \u00a7 5(a)(2))"
     },
     "witness_requirements": {
       "count": 2,
-      "qualifications": "Must be credible witnesses",
-      "presence_rules": "Witnesses must sign in the presence of the testator AND in the presence of each other \u2014 Vermont is one of the few states requiring witnesses to sign in each other's presence",
+      "qualifications": "Must be credible witnesses (14 V.S.A. \u00a7 5(a)(2))",
+      "presence_rules": "The will must be signed in the presence of two or more credible witnesses, and attested and subscribed by the witnesses in the presence of the testator and in the presence of each other (14 V.S.A. \u00a7 5(a))",
       "interested_witness_rules": "A bequest to an attesting witness or the witness's spouse is voidable unless there are two other competent, subscribing witnesses to the will (14 V.S.A. \u00a7 10)"
     },
     "notarization": {
@@ -3239,14 +3275,16 @@
     },
     "revocation": {
       "methods": [
-        "Executing a subsequent will or codicil",
-        "Physical destruction (burning, tearing, canceling, obliterating) by the testator or someone in the testator's presence and at their direction"
+        "Executing a subsequent will that revokes the previous will expressly or by inconsistency",
+        "Burning, tearing, canceling, obliterating, or destroying the will or any part of it, done by the testator with the intent and for the purpose of revoking it, or by another individual in the testator's conscious presence and by the testator's direction"
       ],
       "notes": "14 V.S.A. \u00a7 11"
     },
-    "special_provisions": "Vermont is a separate property/common law state. Surviving spouse has an elective share. Vermont requires witnesses to sign in each other's presence, which is stricter than most states. Vermont also recognizes civil unions and extends spousal rights to civil union partners",
+    "special_provisions": "Vermont is a separate property/common law state. Surviving spouse has an elective share. Vermont also recognizes civil unions and extends spousal rights to civil union partners",
     "statute_citations": [
       "14 V.S.A. \u00a7 1 (Who may make a will)",
+      "14 V.S.A. \u00a7 5 (Execution of will; requisites)",
+      "14 V.S.A. \u00a7 10 (Devise or legacy to witness)",
       "14 V.S.A. \u00a7 108 (Self-proved wills)",
       "14 V.S.A. \u00a7 11 (Revocation)",
       "14 V.S.A. \u00a7 319 (Waiver of will)"
@@ -3257,6 +3295,22 @@
       {
         "citation": "14 V.S.A. \u00a7 1 (Who may make a will)",
         "url": "https://legislature.vermont.gov/statutes/section/14/001/00001"
+      },
+      {
+        "citation": "14 V.S.A. \u00a7 5 (Execution of will; requisites)",
+        "url": "https://legislature.vermont.gov/statutes/section/14/001/00005"
+      },
+      {
+        "citation": "14 V.S.A. \u00a7 10 (Devise or legacy to witness)",
+        "url": "https://legislature.vermont.gov/statutes/section/14/001/00010"
+      },
+      {
+        "citation": "14 V.S.A. \u00a7 108 (Self-proved wills)",
+        "url": "https://legislature.vermont.gov/statutes/section/14/003/00108"
+      },
+      {
+        "citation": "14 V.S.A. \u00a7 11 (Revocation)",
+        "url": "https://legislature.vermont.gov/statutes/section/14/001/00011"
       }
     ]
   },

@@ -75,7 +75,7 @@ test("blog state posts put the notice HTML ahead of the body", () => {
 // SN 17:04 should-fix 1: a corrected state never returns to CORRECTION_NOTICES.
 // Monotonic: append a state here in the PR that corrects it and removes its notice.
 // (Removing a still-pending state stays undetectable by design.)
-const CORRECTED = ["MO", "HI", "MI", "MN", "NC", "NH", "TX", "VA", "DC", "SD", "KS", "SC", "AK", "NV", "OK", "CT", "IL", "FL", "MT", "NY", "UT"];
+const CORRECTED = ["MO", "HI", "MI", "MN", "NC", "NH", "TX", "VA", "DC", "SD", "KS", "SC", "AK", "NV", "OK", "CT", "IL", "FL", "MT", "NY", "UT", "VT", "KY"];
 
 test("no corrected state is back in CORRECTION_NOTICES", () => {
   const back = CORRECTED.filter((st) => st in CORRECTION_NOTICES);

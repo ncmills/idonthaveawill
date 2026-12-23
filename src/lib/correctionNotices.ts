@@ -2,7 +2,7 @@
  * IDHAW-WRONG-LAW-P0 (CONTROL ruling, 2026-11-28): states where a context-free review against the
  * official statute text found this page states the law wrongly (REVIEW-1325/idhaw56.md section 2).
  * A notice sits at the top of each listed state page until its correction lands. Corrected and
- * independently audited on 2026-11-28 (PR 61, now the general notice): MO HI MI MN NC NH TX VA DC SD KS SC AK NV OK CT IL FL MT NY; PR 63: UT. Additive only:
+ * independently audited on 2026-11-28 (PR 61, now the general notice): MO HI MI MN NC NH TX VA DC SD KS SC AK NV OK CT IL FL MT NY; PR 63: UT; 2026-12-23: VT KY (checked word for word against the statute sections the notice linked, plus 14 V.S.A. 1, 11, 108 and KRS 394.020, .030, .080, .225, .700 to .715). Additive only:
  * nothing on the page is removed by this file. Remove a state from this list in the same PR that
  * lands its correction, never before.
  */
@@ -13,22 +13,7 @@ export interface CorrectionNotice {
   sources: { label: string; url: string }[];
 }
 
-export const CORRECTION_NOTICES: Record<string, CorrectionNotice> = {
-  VT: {
-    topic: "self-proved wills and gifts to a witness",
-    sources: [
-      { label: "14 V.S.A. § 5", url: "https://legislature.vermont.gov/statutes/section/14/001/00005" },
-      { label: "14 V.S.A. § 10", url: "https://legislature.vermont.gov/statutes/section/14/001/00010" },
-    ],
-  },
-  KY: {
-    topic: "witnesses, gifts to a witness, electronic wills and handwritten wills",
-    sources: [
-      { label: "KRS 394.040", url: "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=36237" },
-      { label: "KRS 394.210", url: "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=36260" },
-    ],
-  },
-};
+export const CORRECTION_NOTICES: Record<string, CorrectionNotice> = {};
 
 /**
  * Every other state: the review found errors in most states it checked (43 states confirmed by 2026-11-28; WV and parts of GA MS AR not yet verified against the official text), so
