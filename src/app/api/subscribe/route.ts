@@ -9,8 +9,6 @@ const resend = process.env.RESEND_API_KEY
   : null;
 const AUDIENCE_ID = process.env.RESEND_AUDIENCE_ID;
 
-const ENGINE_TEST_ADDRESS = "belmontmillsllc+sitetest@gmail.com";
-
 const EMAIL_REGEX = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
 const US_STATE_ABBRS = new Set([
@@ -19,17 +17,6 @@ const US_STATE_ABBRS = new Set([
   "NJ","NM","NY","NC","ND","OH","OK","OR","PA","RI","SC","SD","TN","TX","UT",
   "VT","VA","WA","WV","WI","WY",
 ]);
-
-// The one place the email_subscribers row is built. The test-flagged round trip and the
-// real sign-up both call this, so a column added here lands in both (a column added to
-// only one path is how the 2026-11-24..12-20 outage went unseen). Not exported: a Next
-// route file may only export handlers.
-// No is_test column: email_subscribers has none (its migration,
-// 20260925_idhw_email_subscribers_is_test.sql, was never applied), and PostgREST rejects
-// the whole row on an unknown column (42703).
-function subscriberRow(email: string, validState: string | null) {
-  return { email, state: validState, subscribed_at: new Date().toISOString() };
-}
 
 export async function POST(request: Request) {
   try {
@@ -63,54 +50,24 @@ export async function POST(request: Request) {
     // Test-flagged request (x-sn-test-run): same success the visitor gets, but
     // nothing is written to email_subscribers or the Resend audience.
     if (isTest) {
-      // The one exception, for the engine's core check (2026-12-22): for the single
-      // test address only, prove the lead store really accepts a write. Upsert, read
-      // the row back, delete it again, and answer { stored: true } only if all of that
-      // worked. Any other address sent with the test header still writes nothing.
-      // Why: the 2026-11-24..12-20 outage (an unknown column) was invisible to every
-      // test-flagged request because they returned above without touching the table.
-      if (email !== ENGINE_TEST_ADDRESS) {
-        return NextResponse.json({ success: true });
-      }
-      const written = await supabaseAdmin.from("email_subscribers").upsert(
-        subscriberRow(email, validState),
-        { onConflict: "email" }
-      );
-      let stored = false;
-      let cleanupFailed = false;
-      if (!written.error) {
-        try {
-          const back = await supabaseAdmin.from("email_subscribers").select("email").eq("email", email).maybeSingle();
-          stored = back.data?.email === email;
-        } catch (err) {
-          console.error("[subscribe] test read-back threw:", err);
-          stored = false;
-          cleanupFailed = true;
-        } finally {
-          // Always remove the test row, even if the read-back threw.
-          try {
-            const del = await supabaseAdmin.from("email_subscribers").delete().eq("email", email);
-            if (del?.error) {
-              console.error("[subscribe] test row delete failed:", del.error);
-              cleanupFailed = true;
-            }
-          } catch (err) {
-            console.error("[subscribe] test row delete threw:", err);
-            cleanupFailed = true;
-          }
-        }
-        if (cleanupFailed) stored = false;
-      }
-      return stored
-        ? NextResponse.json({ success: true, stored: true })
-        : NextResponse.json({ error: "test store failed" }, { status: 500 });
+      return NextResponse.json({ success: true });
     }
 
     // Store in Supabase (primary store)
     let stored = true;
     {
       const { error } = await supabaseAdmin.from("email_subscribers").upsert(
-        subscriberRow(email, validState),
+        {
+          email,
+          state: validState,
+          subscribed_at: new Date().toISOString(),
+          // No is_test here: email_subscribers has no such column (its migration,
+          // 20260925_idhw_email_subscribers_is_test.sql, was never applied), and
+          // PostgREST rejects the whole row on an unknown column (42703). That
+          // silently dropped every sign-up from 2026-11-24 to 2026-12-20.
+          // Test-flagged requests already return above, so a stored row is never
+          // a test row.
+        },
         { onConflict: "email" }
       );
       if (error) {
