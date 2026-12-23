@@ -8,7 +8,7 @@ import { noticeFor, GENERAL_NOTICE } from "../correctionNotices";
 import { presenceMode } from "../attestation";
 import { generateWill } from "../willGenerator";
 import { EMPTY_ANSWERS } from "../types";
-import type { WillAnswers } from "../types";
+import type { StateRequirements, WillAnswers } from "../types";
 
 const VT = getStateByAbbreviation("VT")!;
 const KY = getStateByAbbreviation("KY")!;
@@ -61,9 +61,14 @@ test("generated wills carry mutual-presence attestation and a witness block for 
 });
 
 test("every VT and KY citation has an official https source", () => {
-  for (const [s, skip] of [[VT, ["14 V.S.A. \u00a7 319 (Waiver of will)"]], [KY, ["KRS 392.020 (Renunciation by surviving spouse)"]]] as const) {
-    const linked = new Set((s as any).statute_sources.map((x: any) => x.citation));
-    for (const c of (s as any).statute_citations) if (!skip.includes(c)) assert.ok(linked.has(c), `${s.abbreviation}: ${c}`);
-    for (const x of (s as any).statute_sources) assert.match(x.url, /^https:\/\/(legislature\.vermont\.gov|apps\.legislature\.ky\.gov)\//);
+  const cases: [StateRequirements, string[]][] = [
+    [VT, ["14 V.S.A. \u00a7 319 (Waiver of will)"]],
+    [KY, ["KRS 392.020 (Renunciation by surviving spouse)"]],
+  ];
+  for (const [s, skip] of cases) {
+    const sources = s.statute_sources!;
+    const linked = new Set(sources.map((x) => x.citation));
+    for (const c of s.statute_citations) if (!skip.includes(c)) assert.ok(linked.has(c), `${s.abbreviation}: ${c}`);
+    for (const x of sources) assert.match(x.url, /^https:\/\/(legislature\.vermont\.gov|apps\.legislature\.ky\.gov)\//);
   }
 });
