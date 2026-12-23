@@ -20,6 +20,17 @@ const US_STATE_ABBRS = new Set([
   "VT","VA","WA","WV","WI","WY",
 ]);
 
+// The one place the email_subscribers row is built. The test-flagged round trip and the
+// real sign-up both call this, so a column added here lands in both (a column added to
+// only one path is how the 2026-11-24..12-20 outage went unseen). Not exported: a Next
+// route file may only export handlers.
+// No is_test column: email_subscribers has none (its migration,
+// 20260925_idhw_email_subscribers_is_test.sql, was never applied), and PostgREST rejects
+// the whole row on an unknown column (42703).
+function subscriberRow(email: string, validState: string | null) {
+  return { email, state: validState, subscribed_at: new Date().toISOString() };
+}
+
 export async function POST(request: Request) {
   try {
     const { email: rawEmail, state } = await request.json();
@@ -62,7 +73,7 @@ export async function POST(request: Request) {
         return NextResponse.json({ success: true });
       }
       const written = await supabaseAdmin.from("email_subscribers").upsert(
-        { email, state: validState, subscribed_at: new Date().toISOString() },
+        subscriberRow(email, validState),
         { onConflict: "email" }
       );
       let stored = false;
@@ -80,17 +91,7 @@ export async function POST(request: Request) {
     let stored = true;
     {
       const { error } = await supabaseAdmin.from("email_subscribers").upsert(
-        {
-          email,
-          state: validState,
-          subscribed_at: new Date().toISOString(),
-          // No is_test here: email_subscribers has no such column (its migration,
-          // 20260925_idhw_email_subscribers_is_test.sql, was never applied), and
-          // PostgREST rejects the whole row on an unknown column (42703). That
-          // silently dropped every sign-up from 2026-11-24 to 2026-12-20.
-          // Test-flagged requests already return above, so a stored row is never
-          // a test row.
-        },
+        subscriberRow(email, validState),
         { onConflict: "email" }
       );
       if (error) {

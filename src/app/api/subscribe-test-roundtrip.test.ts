@@ -7,16 +7,17 @@ const ADDR = "belmontmillsllc+sitetest@gmail.com";
 const COLS = new Set(["email", "state", "subscribed_at"]);
 let table = new Map<string, Record<string, unknown>>();
 const calls: string[] = [];
+const rows: Record<string, unknown>[] = [];
 
 function stub(id: string, exports: unknown) {
   const filename = require.resolve(id);
   require.cache[filename] = { id: filename, filename, loaded: true, exports, children: [], paths: [] } as unknown as NodeJS.Module;
 }
 function load(opts: { breakWrite?: boolean } = {}) {
-  table = new Map(); calls.length = 0;
+  table = new Map(); calls.length = 0; rows.length = 0;
   stub("@/lib/supabase", { supabaseAdmin: { from: () => ({
     upsert: async (row: Record<string, unknown>) => {
-      calls.push("upsert");
+      calls.push("upsert"); rows.push(row);
       const bad = Object.keys(row).find((k) => !COLS.has(k));
       if (opts.breakWrite || bad) return { error: { code: "42703", message: "column does not exist" } };
       table.set(String(row.email), row); return { error: null };
@@ -61,4 +62,17 @@ test("the test address WITHOUT the header is a normal subscribe (stored, not rem
   const res = await POST(post(ADDR, false));
   assert.equal(res.status, 200);
   assert.equal(table.has(ADDR), true);
+});
+
+test("the test path and the real path write the SAME row shape (same columns, same values but the time)", async () => {
+  const { POST } = load();
+  await POST(post(ADDR, true));
+  await POST(post(ADDR, false));
+  assert.equal(rows.length, 2, "one upsert from each path");
+  const [testRow, realRow] = rows;
+  assert.deepEqual(Object.keys(testRow).sort(), Object.keys(realRow).sort(), "the two paths must write the same columns");
+  const { subscribed_at: a, ...restTest } = testRow;
+  const { subscribed_at: b, ...restReal } = realRow;
+  assert.equal(typeof a, "string"); assert.equal(typeof b, "string");
+  assert.deepEqual(restTest, restReal);
 });
