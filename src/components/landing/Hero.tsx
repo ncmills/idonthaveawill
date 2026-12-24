@@ -29,7 +29,10 @@ export default function Hero() {
         <div className="grid gap-12 lg:grid-cols-[1.1fr_0.9fr] lg:items-center lg:gap-16">
           {/* Headline block — left. Sized against this column, which the lg: grid narrows. */}
           <div className="@container">
-            <h1 className="font-[family-name:var(--font-display)] font-semibold text-[var(--color-ink)] leading-[1.08] tracking-[-0.015em] text-[clamp(2.75rem,11cqw,4.5rem)]">
+            <p className="mb-6 text-[13px] text-[var(--color-ink-soft)]">
+              Free public-interest tool by Imfrustrated.org, Inc., a New York nonprofit
+            </p>
+            <h1className="font-[family-name:var(--font-display)] font-semibold text-[var(--color-ink)] leading-[1.08] tracking-[-0.015em] text-[clamp(2.75rem,11cqw,4.5rem)]">
               You Don&apos;t Have a Will.
               <br />
               <span className="italic font-medium">Let&apos;s Fix That.</span>
