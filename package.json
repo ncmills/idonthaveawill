@@ -22,7 +22,7 @@
     "gray-matter": "^4.0.3",
     "jspdf": "^4.2.1",
     "motion": "^12.12.1",
-    "next": "^15.3.2",
+    "next": "15.5.31",
     "next-mdx-remote": "^6.0.0",
     "posthog-js": "^1.364.2",
     "react": "^19.1.0",
@@ -38,7 +38,7 @@
     "@types/react": "^19.1.2",
     "@types/react-dom": "^19.1.2",
     "eslint": "^9",
-    "eslint-config-next": "^15.3.2",
+    "eslint-config-next": "15.5.31",
     "tailwindcss": "^4.1.4",
     "typescript": "^5.8.3"
   }
