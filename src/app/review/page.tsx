@@ -7,6 +7,7 @@ import DisclaimerBanner from "@/components/shared/DisclaimerBanner";
 import WillPreview from "@/components/will/WillPreview";
 import ExecutionChecklist from "@/components/will/ExecutionChecklist";
 import DownloadButton from "@/components/will/DownloadButton";
+import StateNotice from "@/components/will/StateNotice";
 import AttorneyReferral from "@/components/will/AttorneyReferral";
 import EmailCapture from "@/components/will/EmailCapture";
 import { sendAnonymizedStats } from "@/lib/analytics";
@@ -133,6 +134,7 @@ function ReviewContent() {
             <DownloadButton will={will} stateAbbr={answers?.state} />
           </div>
         </div>
+        <StateNotice stateAbbr={answers?.state} />
         {answers && (
           <div className="-mt-4 mb-10 text-center md:text-right no-print">
             <SaveAnswersButton answers={answers} />
