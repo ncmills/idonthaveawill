@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useRef } from "react";
+import { useEffect } from "react";
 import { AnimatePresence } from "motion/react";
 import { useQuestionnaire } from "@/hooks/useQuestionnaire";
 import ProgressBar from "./ProgressBar";
@@ -64,15 +64,13 @@ export default function QuestionnaireShell() {
   } = useQuestionnaire();
 
   const StepComponent = STEP_COMPONENTS[currentStep.component];
-  const prevStepRef = useRef(currentStep.id);
-
   // Track step views
   useEffect(() => {
     trackStepViewed(currentStep.id, currentStepIndex);
   }, [currentStep.id, currentStepIndex]);
 
   const handleNext = () => {
-    trackStepCompleted(prevStepRef.current, currentStepIndex, {
+    trackStepCompleted(currentStep.id, currentStepIndex, {
       state: answers.state || undefined,
     });
     if (isLast) {
@@ -89,7 +87,6 @@ export default function QuestionnaireShell() {
     } else {
       next();
     }
-    prevStepRef.current = currentStep.id;
   };
 
   return (
