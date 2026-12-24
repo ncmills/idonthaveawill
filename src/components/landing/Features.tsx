@@ -12,7 +12,7 @@ const features = [
   {
     roman: "iii",
     title: "No account needed",
-    description: "We don't store your data. Period.",
+    description: "We store your email with your state only if you ask for annual reminders. We also keep anonymous answers, such as your state, marital status, counts of children and bequests, and yes or no choices.",
   },
   {
     roman: "iv",
