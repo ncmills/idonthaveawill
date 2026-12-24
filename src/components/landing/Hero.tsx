@@ -32,7 +32,7 @@ export default function Hero() {
             <p className="mb-6 text-[13px] text-[var(--color-ink-soft)]">
               Free public-interest tool by Imfrustrated.org, Inc., a New York nonprofit
             </p>
-            <h1className="font-[family-name:var(--font-display)] font-semibold text-[var(--color-ink)] leading-[1.08] tracking-[-0.015em] text-[clamp(2.75rem,11cqw,4.5rem)]">
+            <h1 className="font-[family-name:var(--font-display)] font-semibold text-[var(--color-ink)] leading-[1.08] tracking-[-0.015em] text-[clamp(2.75rem,11cqw,4.5rem)]">
               You Don&apos;t Have a Will.
               <br />
               <span className="italic font-medium">Let&apos;s Fix That.</span>
