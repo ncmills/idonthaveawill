@@ -16,7 +16,7 @@ const reasons = [
   {
     number: "03",
     title: "Your family deserves clarity, not a courtroom.",
-    body: "Dying without a will can mean months of probate court, legal fees, and family arguments. A simple will prevents all of that.",
+    body: "Dying without a will can mean months of probate court, legal fees, and family arguments. A simple will puts your wishes in writing, so your family isn't left guessing.",
   },
   {
     number: "04",
