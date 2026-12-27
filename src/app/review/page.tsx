@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import type { WillAnswers, GeneratedWill } from "@/lib/types";
-import { generateWill } from "@/lib/willGenerator";
+import { generateWill, IncompleteAnswersError } from "@/lib/willGenerator";
 import DisclaimerBanner from "@/components/shared/DisclaimerBanner";
 import WillPreview from "@/components/will/WillPreview";
 import ExecutionChecklist from "@/components/will/ExecutionChecklist";
@@ -22,6 +22,7 @@ function ReviewContent() {
   const [will, setWill] = useState<GeneratedWill | null>(null);
   const [answers, setAnswers] = useState<WillAnswers | null>(null);
   const [error, setError] = useState<string | null>(null);
+  const [problems, setProblems] = useState<string[]>([]);
   const didRun = useRef(false);
 
   // fromFile: a will resumed from a saved answers file was already counted when it was
@@ -37,7 +38,15 @@ function ReviewContent() {
         trackResultShown(parsedAnswers.state);
       }
     } catch (e) {
+      if (e instanceof IncompleteAnswersError) {
+        setWill(null);
+        setError("Your will was not made. Go back and fill in or fix these:");
+        setProblems(e.problems);
+        trackFormError("generate", "validation");
+        return;
+      }
       setError("Something went wrong generating your will. Please try again.");
+      setProblems([]);
       trackFormError("generate", "api");
       console.error(e);
     }
@@ -80,6 +89,11 @@ function ReviewContent() {
         <p className="mt-4 font-[family-name:var(--font-display)] italic text-[18px] text-[var(--color-ink)]">
           {error}
         </p>
+        {problems.length > 0 && (
+          <ul className="mt-4 inline-block list-disc pl-5 text-left text-[15px] text-[var(--color-ink)]">
+            {problems.map((m) => <li key={m}>{m}</li>)}
+          </ul>
+        )}
         <Link
           href="/create"
           className="inline-block mt-6 font-[family-name:var(--font-display)] italic text-[16px] text-[var(--color-ink)] underline decoration-[var(--color-sage)] decoration-[1.5px] underline-offset-[6px] hover:decoration-[var(--color-ink)] transition-colors"

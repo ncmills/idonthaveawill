@@ -2,6 +2,7 @@
 
 import type { WillAnswers } from "@/lib/types";
 import QuestionCard from "../QuestionCard";
+import { stepProblems } from "@/lib/peopleRules";
 
 interface Props {
   answers: WillAnswers;
@@ -16,9 +17,13 @@ interface Props {
 export default function DigitalAssets({ answers, updateAnswers, onNext, onPrev, isFirst, isLast, direction }: Props) {
   const { includeDigitalAssets, digitalExecutor, digitalInstructions, hasPasswordManager, passwordManagerLocation } = answers;
 
+  const problems = stepProblems(answers, "digital");
+
   return (
     <QuestionCard
       stepKey="digital"
+      nextDisabled={problems.length > 0}
+      disabledMessage={`Please fill in or fix: ${problems.join("; ")}.`}
       direction={direction}
       onNext={onNext}
       onPrev={onPrev}

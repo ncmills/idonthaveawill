@@ -41,6 +41,7 @@ test("F1: stale spouse disinheritance and simultaneous-death clause drop when no
   const a = base({
     maritalStatus: "single", spouseName: undefined, hasChildren: false, children: [],
     guardian: undefined, inheritanceAge: undefined,
+    executor: { name: "Sam Roe", relationship: "friend", cityState: "Dallas, TX" },
     disinheritances: [{ name: "Chris Whitfield", relationship: "spouse" }],
     simultaneousDeathBeneficiary: { name: "Sam", relationship: "brother" },
     residuaryType: "split",

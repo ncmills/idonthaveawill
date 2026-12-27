@@ -2,6 +2,7 @@
 
 import type { WillAnswers, SpecificBequest, Person } from "@/lib/types";
 import QuestionCard from "../QuestionCard";
+import { stepProblems } from "@/lib/peopleRules";
 
 interface Props {
   answers: WillAnswers;
@@ -23,7 +24,8 @@ const emptyBequest: SpecificBequest = {
 export default function SpecificBequests({ answers, updateAnswers, onNext, onPrev, isFirst, isLast, direction }: Props) {
   const { hasSpecificBequests, specificBequests } = answers;
 
-  const canProceed =
+  const problems = stepProblems(answers, "bequests");
+  const complete =
     hasSpecificBequests === false ||
     (hasSpecificBequests === true &&
       specificBequests.length > 0 &&
@@ -34,6 +36,7 @@ export default function SpecificBequests({ answers, updateAnswers, onNext, onPre
           (b.alternateDisposition !== "specific_person" ||
             !!b.alternatePerson?.name?.trim())
       ));
+  const canProceed = complete && problems.length === 0;
 
   function addBequest() {
     updateAnswers({ specificBequests: [...specificBequests, { ...emptyBequest }] });
@@ -59,7 +62,7 @@ export default function SpecificBequests({ answers, updateAnswers, onNext, onPre
       isFirst={isFirst}
       isLast={isLast}
       nextDisabled={!canProceed}
-      disabledMessage="Please complete each gift (what it is and who gets it), or choose No, to continue."
+      disabledMessage={complete && problems.length > 0 ? `Please fill in or fix: ${problems.join("; ")}.` : "Please complete each gift (what it is and who gets it), or choose No, to continue."}
       whyWeAsk="Specific gifts (lawyers call them 'specific bequests') let you say exactly which items go to exactly which people. Without them, everything goes into one big pot and gets divided according to the percentages you set in the next step. Examples of specific gifts: 'My diamond engagement ring to my daughter Sarah,' '$10,000 to my brother Mike,' 'My 2022 Toyota Camry to my nephew James,' or 'My savings account at Chase Bank ending in 4521 to my sister.' You can give away physical items, dollar amounts, specific bank accounts, real estate, or anything else you own. For each gift, we also ask what happens if that person dies before you do — because if they're gone and you haven't said what to do, the gift may fall back into your general estate or get tied up in court. For real estate, we ask for the full address so the property is clearly identified in the will — vague descriptions can cause disputes."
     >
       <h2 >

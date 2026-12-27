@@ -4,6 +4,7 @@ import { useReducer, useEffect, useCallback, useMemo } from "react";
 import type { WillAnswers } from "@/lib/types";
 import { EMPTY_ANSWERS } from "@/lib/types";
 import { getActiveSteps, ALL_STEPS } from "@/lib/questionFlow";
+import { clearOldFamily } from "@/lib/peopleRules";
 
 const STORAGE_KEY = "idonthaveawill_answers";
 
@@ -11,6 +12,8 @@ interface QState {
   answers: WillAnswers;
   currentStepIndex: number;
   direction: 1 | -1;
+  /** Choices removed because the family member they named was removed. */
+  cleared: string[];
 }
 
 type QAction =
@@ -18,13 +21,14 @@ type QAction =
   | { type: "NEXT_STEP" }
   | { type: "PREV_STEP" }
   | { type: "GO_TO_STEP"; payload: number }
-  | { type: "RESTORE"; payload: WillAnswers };
+  | { type: "RESTORE"; payload: WillAnswers }
+  | { type: "DISMISS_CLEARED" };
 
 function reducer(state: QState, action: QAction): QState {
   switch (action.type) {
     case "UPDATE_ANSWERS": {
-      const answers = { ...state.answers, ...action.payload };
-      return { ...state, answers };
+      const { answers, cleared } = clearOldFamily(state.answers, { ...state.answers, ...action.payload });
+      return { ...state, answers, cleared: [...new Set([...state.cleared, ...cleared])] };
     }
     case "NEXT_STEP": {
       const steps = getActiveSteps(state.answers);
@@ -42,7 +46,9 @@ function reducer(state: QState, action: QAction): QState {
         direction: action.payload > state.currentStepIndex ? 1 : -1,
       };
     case "RESTORE":
-      return { ...state, answers: action.payload };
+      return { ...state, answers: action.payload, cleared: [] };
+    case "DISMISS_CLEARED":
+      return { ...state, cleared: [] };
     default:
       return state;
   }
@@ -53,6 +59,7 @@ export function useQuestionnaire() {
     answers: EMPTY_ANSWERS,
     currentStepIndex: 0,
     direction: 1 as const,
+    cleared: [],
   });
 
   // Restore from sessionStorage on mount
@@ -114,6 +121,10 @@ export function useQuestionnaire() {
     }
   }, []);
 
+  const dismissCleared = useCallback(() => {
+    dispatch({ type: "DISMISS_CLEARED" });
+  }, []);
+
   const isFirst = state.currentStepIndex === 0;
   const isLast = state.currentStepIndex === activeSteps.length - 1;
   // The step counter is computed against the FULL step list, once, so it never
@@ -144,5 +155,7 @@ export function useQuestionnaire() {
     goToStep,
     reset,
     restore,
+    cleared: state.cleared,
+    dismissCleared,
   };
 }

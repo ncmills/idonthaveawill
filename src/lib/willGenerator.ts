@@ -1,11 +1,18 @@
 import type { WillAnswers, GeneratedWill, WillArticle } from "./types";
 import { getStateByAbbreviation, isCommunityPropertyState } from "./stateData";
 import { generateLouisianaWill } from "./louisiana";
-import { relationshipPhrase } from "./residuaryAlternate";
+import { relationshipPhrase, relationshipAside } from "./residuaryAlternate";
 import { generateExecutionChecklist } from "./executionChecklist";
 import { dropInactiveAnswers, findIncompleteAnswers } from "./answerConsistency";
 import { attestationWitnessClause, affidavitWitnessStatement } from "./attestation";
 import { hasMinorOrUnknownChild } from "./questionFlow";
+import { findPeopleProblems } from "./peopleRules";
+
+export class IncompleteAnswersError extends Error {
+  constructor(readonly problems: string[]) {
+    super(`Incomplete answers: ${problems.join(", ")}`);
+  }
+}
 
 export function generateWill(rawAnswers: WillAnswers): GeneratedWill {
   const stateReqs = getStateByAbbreviation(rawAnswers?.state);
@@ -14,7 +21,11 @@ export function generateWill(rawAnswers: WillAnswers): GeneratedWill {
   // Refuse to typeset a will from blank or implausible answers (a stale or
   // half-filled session can reach /review without passing the step checks).
   const problems = findIncompleteAnswers(rawAnswers, stateReqs.minimum_age.standard);
-  if (problems.length > 0) throw new Error(`Incomplete answers: ${problems.join(", ")}`);
+  if (problems.length > 0) throw new IncompleteAnswersError(problems);
+
+  // Never print a sentence with an empty name, or one the family answers contradict.
+  const people = findPeopleProblems(rawAnswers);
+  if (people.length > 0) throw new IncompleteAnswersError(people.map((p) => p.message));
 
   // Drop answers whose step is no longer active (e.g. guardian after "No children").
   const answers = dropInactiveAnswers(rawAnswers);
@@ -84,7 +95,7 @@ export function generateWill(rawAnswers: WillAnswers): GeneratedWill {
   if (answers.specificBequests.length > 0) {
     let content = "";
     answers.specificBequests.forEach((b, i) => {
-      content += `${i + 1}. I give ${b.item}${b.isRealEstate && b.propertyAddress ? ` (located at ${b.propertyAddress})` : ""} to ${b.recipient.name}, my ${b.recipient.relationship}. `;
+      content += `${i + 1}. I give ${b.item}${b.isRealEstate && b.propertyAddress ? ` (located at ${b.propertyAddress})` : ""} to ${b.recipient.name}${relationshipPhrase(b.recipient.relationship)}. `;
       if (b.alternateDisposition === "their_children") {
         content += `If ${b.recipient.name} predeceases me, this gift shall pass to the then-living descendants of ${b.recipient.name}, per stirpes. `;
       } else if (b.alternateDisposition === "specific_person" && b.alternatePerson?.name) {
@@ -101,14 +112,14 @@ export function generateWill(rawAnswers: WillAnswers): GeneratedWill {
     let content = "I give, devise, and bequeath all the rest, residue, and remainder of my estate, both real and personal, of whatever kind and wherever situated, which I may own or have the right to dispose of at the time of my death (my \"residuary estate\"), ";
     if (answers.residuaryType === "single" && answers.residuaryBeneficiaries[0]) {
       const b = answers.residuaryBeneficiaries[0];
-      content += `to ${b.name}, my ${b.relationship}. `;
+      content += `to ${b.name}${relationshipPhrase(b.relationship)}. `;
       if (answers.residuaryAlternate?.name) {
         content += `If ${b.name} predeceases me, I give my residuary estate to ${answers.residuaryAlternate.name}${relationshipPhrase(answers.residuaryAlternate.relationship)}. `;
       }
     } else if (answers.residuaryType === "split") {
       content += "in the following shares: ";
       answers.residuaryBeneficiaries.forEach((b) => {
-        content += `${b.percentage}% to ${b.name}, my ${b.relationship}; `;
+        content += `${b.percentage}% to ${b.name}${relationshipPhrase(b.relationship)}; `;
       });
       const rule = answers.residuaryAlternateRule ?? "split_among_others";
       if (rule === "split_among_others") {
@@ -130,7 +141,7 @@ export function generateWill(rawAnswers: WillAnswers): GeneratedWill {
 
   // Article — Digital Assets
   if (answers.includeDigitalAssets && answers.digitalExecutor?.name) {
-    let content = `I appoint ${answers.digitalExecutor.name}, my ${answers.digitalExecutor.relationship}, as my digital executor with authority to access, manage, distribute, and dispose of my digital assets, including but not limited to email accounts, social media accounts, digital photographs, digital financial accounts, cryptocurrency, domain names, and other online accounts. `;
+    let content = `I appoint ${answers.digitalExecutor.name}${relationshipAside(answers.digitalExecutor.relationship)} as my digital executor with authority to access, manage, distribute, and dispose of my digital assets, including but not limited to email accounts, social media accounts, digital photographs, digital financial accounts, cryptocurrency, domain names, and other online accounts. `;
     if (answers.digitalInstructions) {
       content += `I direct the following specific instructions regarding my digital assets: ${answers.digitalInstructions} `;
     }
@@ -144,7 +155,7 @@ export function generateWill(rawAnswers: WillAnswers): GeneratedWill {
   if (answers.pets.length > 0) {
     let content = "";
     answers.pets.forEach((p) => {
-      content += `I request that ${p.caretaker.name}, my ${p.caretaker.relationship}, assume the care and custody of ${p.description}. `;
+      content += `I request that ${p.caretaker.name}${relationshipAside(p.caretaker.relationship)} assume the care and custody of ${p.description}. `;
       if (p.careFund && p.careFundAmount) {
         content += `I direct my Executor to set aside the sum of $${p.careFundAmount.toLocaleString()} from my estate for the care and maintenance of said pet. `;
       }
@@ -154,18 +165,18 @@ export function generateWill(rawAnswers: WillAnswers): GeneratedWill {
 
   // Article — Guardian of Minor Children
   if (answers.guardian?.name && hasMinorOrUnknownChild(answers)) {
-    let content = `In the event that I am the sole surviving parent of my minor children, or if both parents are deceased, I nominate and appoint ${answers.guardian.name}, my ${answers.guardian.relationship}, of ${answers.guardian.cityState || "address on file"}, as guardian of the person and property of my minor children. `;
+    let content = `In the event that I am the sole surviving parent of my minor children, or if both parents are deceased, I nominate and appoint ${answers.guardian.name}${relationshipPhrase(answers.guardian.relationship)}, of ${answers.guardian.cityState || "address on file"}, as guardian of the person and property of my minor children. `;
     if (answers.alternateGuardian?.name) {
-      content += `If ${answers.guardian.name} is unable or unwilling to serve, I nominate ${answers.alternateGuardian.name}, my ${answers.alternateGuardian.relationship}, as alternate guardian. `;
+      content += `If ${answers.guardian.name} is unable or unwilling to serve, I nominate ${answers.alternateGuardian.name}${relationshipAside(answers.alternateGuardian.relationship)} as alternate guardian. `;
     }
     articles.push({ heading: `ARTICLE ${toRoman(articleNum++)} — GUARDIAN OF MINOR CHILDREN`, content });
   }
 
   // Article — Executor
   {
-    let content = `I nominate and appoint ${answers.executor.name}, my ${answers.executor.relationship}, of ${answers.executor.cityState || "address on file"}, as Executor of this my Last Will and Testament. `;
+    let content = `I nominate and appoint ${answers.executor.name}${relationshipPhrase(answers.executor.relationship)}, of ${answers.executor.cityState || "address on file"}, as Executor of this my Last Will and Testament. `;
     if (answers.alternateExecutor.name) {
-      content += `If ${answers.executor.name} is unable or unwilling to serve, I nominate ${answers.alternateExecutor.name}, my ${answers.alternateExecutor.relationship}, as alternate Executor. `;
+      content += `If ${answers.executor.name} is unable or unwilling to serve, I nominate ${answers.alternateExecutor.name}${relationshipAside(answers.alternateExecutor.relationship)} as alternate Executor. `;
     }
     if (answers.waiveBond) {
       content += "I direct that my Executor shall serve without bond. ";
@@ -180,7 +191,7 @@ export function generateWill(rawAnswers: WillAnswers): GeneratedWill {
   // Article — Simultaneous Death
   if (answers.simultaneousDeathBeneficiary?.name) {
     const primaryBeneficiary = answers.maritalStatus === "married" ? answers.spouseName : answers.residuaryBeneficiaries[0]?.name;
-    const content = `If ${primaryBeneficiary || "my primary beneficiary"} and I shall die simultaneously, or under circumstances that make it impossible to determine which of us survived the other, it shall be conclusively presumed for purposes of this Will that I survived ${primaryBeneficiary || "said beneficiary"}. In such event, my estate shall pass to ${answers.simultaneousDeathBeneficiary.name}, my ${answers.simultaneousDeathBeneficiary.relationship}.`;
+    const content = `If ${primaryBeneficiary || "my primary beneficiary"} and I shall die simultaneously, or under circumstances that make it impossible to determine which of us survived the other, it shall be conclusively presumed for purposes of this Will that I survived ${primaryBeneficiary || "said beneficiary"}. In such event, my estate shall pass to ${answers.simultaneousDeathBeneficiary.name}${relationshipPhrase(answers.simultaneousDeathBeneficiary.relationship)}.`;
     articles.push({ heading: `ARTICLE ${toRoman(articleNum++)} — SIMULTANEOUS DEATH`, content });
   }
 
@@ -188,7 +199,7 @@ export function generateWill(rawAnswers: WillAnswers): GeneratedWill {
   if (answers.disinheritances.length > 0) {
     let content = "I have intentionally and with full knowledge omitted to provide for the following individual(s): ";
     answers.disinheritances.forEach((d, i) => {
-      content += `${d.name}, my ${d.relationship}${i < answers.disinheritances.length - 1 ? "; " : ". "}`;
+      content += `${d.name}${relationshipPhrase(d.relationship)}${i < answers.disinheritances.length - 1 ? "; " : ". "}`;
     });
     content += "This omission is intentional and not the result of accident or mistake. ";
     articles.push({ heading: `ARTICLE ${toRoman(articleNum++)} — INTENTIONAL OMISSION`, content });

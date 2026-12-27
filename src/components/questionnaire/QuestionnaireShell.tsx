@@ -61,6 +61,8 @@ export default function QuestionnaireShell() {
     prev,
     goToStep,
     restore,
+    cleared,
+    dismissCleared,
   } = useQuestionnaire();
 
   const StepComponent = STEP_COMPONENTS[currentStep.component];
@@ -98,6 +100,16 @@ export default function QuestionnaireShell() {
           stepNumber={stepNumber}
           totalSteps={stepTotal}
         />
+
+        {cleared.length > 0 && (
+          <div role="status" className="mt-6 rounded-xl border-2 border-amber-500 bg-amber-50 p-4 text-[14px] text-gray-900">
+            <p><strong>Your family answers changed, so we cleared these choices:</strong></p>
+            <ul className="mt-2 list-disc pl-5">
+              {cleared.map((c) => <li key={c}>{c}</li>)}
+            </ul>
+            <button type="button" onClick={dismissCleared} className="mt-2 underline min-h-[44px]">OK</button>
+          </div>
+        )}
 
         <div className="mt-8 relative overflow-hidden">
           <AnimatePresence mode="wait" initial={false}>

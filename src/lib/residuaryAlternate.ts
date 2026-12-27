@@ -33,3 +33,20 @@ export function relationshipPhrase(relationship: string | undefined): string {
   const r = (relationship ?? "").trim();
   return r ? `, my ${r}` : "";
 }
+
+/** relationshipPhrase for the middle of a sentence: closes its comma too. */
+export function relationshipAside(relationship: string | undefined): string {
+  const phrase = relationshipPhrase(relationship);
+  return phrase ? `${phrase},` : "";
+}
+
+/** The Louisiana forms: ", <relationship> of the Testator", or "" when blank. */
+export function ofTestator(relationship: string | undefined): string {
+  const r = (relationship ?? "").trim();
+  return r ? `, ${r} of the Testator` : "";
+}
+
+export function ofTestatorAside(relationship: string | undefined): string {
+  const phrase = ofTestator(relationship);
+  return phrase ? `${phrase},` : "";
+}

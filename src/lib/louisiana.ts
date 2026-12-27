@@ -1,5 +1,6 @@
 import type { WillAnswers, GeneratedWill, WillArticle, StateRequirements } from "./types";
 import { generateExecutionChecklist } from "./executionChecklist";
+import { ofTestator, ofTestatorAside } from "./residuaryAlternate";
 import { getAge, hasMinorOrUnknownChild } from "./questionFlow";
 
 export function generateLouisianaWill(
@@ -65,7 +66,7 @@ export function generateLouisianaWill(
   if (answers.specificBequests.length > 0) {
     let content = "";
     answers.specificBequests.forEach((b, i) => {
-      content += `${i + 1}. The Testator bequeaths ${b.item} to ${b.recipient.name}, ${b.recipient.relationship} of the Testator. `;
+      content += `${i + 1}. The Testator bequeaths ${b.item} to ${b.recipient.name}${ofTestator(b.recipient.relationship)}. `;
       if (b.alternateDisposition === "their_children") {
         content += `Should ${b.recipient.name} predecease the Testator, this legacy shall pass to the descendants of ${b.recipient.name}. `;
       } else if (b.alternateDisposition === "specific_person" && b.alternatePerson?.name) {
@@ -81,7 +82,7 @@ export function generateLouisianaWill(
   {
     let content = "The Testator bequeaths the residue of the disposable portion of the estate, including all property not otherwise disposed of herein, ";
     if (answers.residuaryType === "single" && answers.residuaryBeneficiaries[0]) {
-      content += `to ${answers.residuaryBeneficiaries[0].name}, ${answers.residuaryBeneficiaries[0].relationship} of the Testator. `;
+      content += `to ${answers.residuaryBeneficiaries[0].name}${ofTestator(answers.residuaryBeneficiaries[0].relationship)}. `;
       if (answers.residuaryAlternate?.name) {
         content += `Should the above legatee predecease the Testator, the residuary estate shall pass to ${answers.residuaryAlternate.name}. `;
       }
@@ -127,7 +128,7 @@ export function generateLouisianaWill(
       (d) => !forcedHeirs.some((fh) => fh.name === d.name)
     );
     if (nonForcedDisinherited.length > 0) {
-      const content = `The Testator intentionally omits the following: ${nonForcedDisinherited.map((d) => `${d.name} (${d.relationship})`).join("; ")}. This omission is deliberate and not the result of error.`;
+      const content = `The Testator intentionally omits the following: ${nonForcedDisinherited.map((d) => d.relationship.trim() ? `${d.name} (${d.relationship})` : d.name).join("; ")}. This omission is deliberate and not the result of error.`;
       articles.push({ heading: `ARTICLE ${articleNum++} — INTENTIONAL OMISSION`, content });
     }
   }
@@ -140,7 +141,7 @@ export function generateLouisianaWill(
 
   // Digital Assets
   if (answers.includeDigitalAssets && answers.digitalExecutor?.name) {
-    let content = `The Testator appoints ${answers.digitalExecutor.name}, ${answers.digitalExecutor.relationship} of the Testator, as digital executor with authority to access, manage, distribute, and dispose of the Testator's digital assets, including but not limited to email accounts, social media accounts, digital photographs, digital financial accounts, cryptocurrency, domain names, and other online accounts. `;
+    let content = `The Testator appoints ${answers.digitalExecutor.name}${ofTestatorAside(answers.digitalExecutor.relationship)} as digital executor with authority to access, manage, distribute, and dispose of the Testator's digital assets, including but not limited to email accounts, social media accounts, digital photographs, digital financial accounts, cryptocurrency, domain names, and other online accounts. `;
     if (answers.digitalInstructions) {
       content += `The Testator directs the following specific instructions regarding digital assets: ${answers.digitalInstructions} `;
     }
@@ -154,7 +155,7 @@ export function generateLouisianaWill(
   if (answers.pets.length > 0) {
     let content = "";
     answers.pets.forEach((p) => {
-      content += `The Testator requests that ${p.caretaker.name}, ${p.caretaker.relationship} of the Testator, assume the care and custody of ${p.description}. `;
+      content += `The Testator requests that ${p.caretaker.name}${ofTestatorAside(p.caretaker.relationship)} assume the care and custody of ${p.description}. `;
       if (p.careFund && p.careFundAmount) {
         content += `The Testator directs the Executor to set aside the sum of $${p.careFundAmount.toLocaleString()} from the estate for the care and maintenance of said pet. `;
       }
@@ -165,7 +166,7 @@ export function generateLouisianaWill(
   // Simultaneous Death
   if (answers.simultaneousDeathBeneficiary?.name) {
     const primaryBeneficiary = answers.maritalStatus === "married" ? answers.spouseName : answers.residuaryBeneficiaries[0]?.name;
-    const content = `If ${primaryBeneficiary || "the primary beneficiary"} and the Testator shall die simultaneously, or under circumstances that make it impossible to determine which survived the other, it shall be conclusively presumed for purposes of this testament that the Testator survived ${primaryBeneficiary || "said beneficiary"}. In such event, the estate shall pass to ${answers.simultaneousDeathBeneficiary.name}, ${answers.simultaneousDeathBeneficiary.relationship} of the Testator.`;
+    const content = `If ${primaryBeneficiary || "the primary beneficiary"} and the Testator shall die simultaneously, or under circumstances that make it impossible to determine which survived the other, it shall be conclusively presumed for purposes of this testament that the Testator survived ${primaryBeneficiary || "said beneficiary"}. In such event, the estate shall pass to ${answers.simultaneousDeathBeneficiary.name}${ofTestator(answers.simultaneousDeathBeneficiary.relationship)}.`;
     articles.push({ heading: `ARTICLE ${articleNum++} — SIMULTANEOUS DEATH`, content });
   }
 

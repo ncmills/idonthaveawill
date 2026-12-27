@@ -2,6 +2,7 @@
 
 import type { WillAnswers, Pet } from "@/lib/types";
 import QuestionCard from "../QuestionCard";
+import { stepProblems } from "@/lib/peopleRules";
 
 interface Props {
   answers: WillAnswers;
@@ -22,8 +23,10 @@ export default function PetCare({ answers, updateAnswers, onNext, onPrev, isFirs
   function updatePet(i: number, partial: Partial<Pet>) { updateAnswers({ pets: pets.map((p, j) => j === i ? { ...p, ...partial } : p) }); }
   function removePet(i: number) { updateAnswers({ pets: pets.filter((_, j) => j !== i) }); }
 
+  const problems = stepProblems(answers, "pets");
+
   return (
-    <QuestionCard stepKey="pets" direction={direction} onNext={onNext} onPrev={onPrev} isFirst={isFirst} isLast={isLast} whyWeAsk="Under the law, pets are considered property — they can't inherit money or be named as beneficiaries. But you can do two important things: (1) name a specific person to take care of your pet, so they don't end up at a shelter, and (2) set aside a dollar amount from your estate to cover the pet's food, vet bills, and other expenses. Without this, your pet's fate is up to whoever ends up handling your estate, and they may not be an animal person. Some states also allow formal 'pet trusts' for ongoing care, but naming a caretaker and setting aside funds in your will is the simplest approach and works in every state.">
+    <QuestionCard stepKey="pets" nextDisabled={problems.length > 0} disabledMessage={`Please fill in or fix: ${problems.join("; ")}.`} direction={direction} onNext={onNext} onPrev={onPrev} isFirst={isFirst} isLast={isLast} whyWeAsk="Under the law, pets are considered property — they can't inherit money or be named as beneficiaries. But you can do two important things: (1) name a specific person to take care of your pet, so they don't end up at a shelter, and (2) set aside a dollar amount from your estate to cover the pet's food, vet bills, and other expenses. Without this, your pet's fate is up to whoever ends up handling your estate, and they may not be an animal person. Some states also allow formal 'pet trusts' for ongoing care, but naming a caretaker and setting aside funds in your will is the simplest approach and works in every state.">
       <h2 >Do you have any pets you want to make plans for?</h2>
 
       {hasPets === null && (
