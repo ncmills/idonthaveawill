@@ -1,8 +1,9 @@
 "use client";
 
-import { useEffect } from "react";
+import { useEffect, useRef } from "react";
 import { AnimatePresence } from "motion/react";
 import { useQuestionnaire } from "@/hooks/useQuestionnaire";
+import { stepScrollTarget } from "@/lib/stepScroll";
 import ProgressBar from "./ProgressBar";
 import DisclaimerBanner from "@/components/shared/DisclaimerBanner";
 import { trackStepViewed, trackStepCompleted } from "@/lib/tracking";
@@ -71,6 +72,18 @@ export default function QuestionnaireShell() {
     trackStepViewed(currentStep.id, currentStepIndex);
   }, [currentStep.id, currentStepIndex]);
 
+  // Open each new step at its heading. Only when the step id changes, not on first load.
+  const stepRef = useRef<HTMLDivElement>(null);
+  const lastStepId = useRef(currentStep.id);
+  useEffect(() => {
+    if (lastStepId.current === currentStep.id) return;
+    lastStepId.current = currentStep.id;
+    const el = stepRef.current;
+    if (!el) return;
+    const sectionTop = el.getBoundingClientRect().top;
+    window.scrollTo({ top: stepScrollTarget(sectionTop, window.scrollY) });
+  }, [currentStep.id]);
+
   const handleNext = () => {
     trackStepCompleted(currentStep.id, currentStepIndex, {
       state: answers.state || undefined,
@@ -111,7 +124,7 @@ export default function QuestionnaireShell() {
           </div>
         )}
 
-        <div className="mt-8 relative overflow-hidden">
+        <div ref={stepRef} className="mt-8 relative overflow-hidden">
           <AnimatePresence mode="wait" initial={false}>
             {StepComponent && (
               <StepComponent
