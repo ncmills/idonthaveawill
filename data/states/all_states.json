@@ -622,7 +622,6 @@
       "12 Del. C. \u00a7 1305 (Self-proved wills)"
     ],
     "last_researched": "2026-03-24",
-    "sourcePendingSince": "2026-11-27",
     "statute_sources": [
       {
         "citation": "12 Del. C. \u00a7 202 (Execution of wills)",
@@ -631,6 +630,21 @@
       {
         "citation": "12 Del. C. \u00a7 1305 (Self-proved wills)",
         "url": "https://delcode.delaware.gov/title12/c013/index.html",
+        "checked": "2026-12-28"
+      },
+      {
+        "citation": "12 Del. C. \u00a7 201 (Who may make a will)",
+        "url": "https://delcode.delaware.gov/title12/c002/sc01/index.html",
+        "checked": "2026-12-28"
+      },
+      {
+        "citation": "12 Del. C. \u00a7 208 (Revocation)",
+        "url": "https://delcode.delaware.gov/title12/c002/sc01/index.html",
+        "checked": "2026-12-28"
+      },
+      {
+        "citation": "12 Del. C. \u00a7 901 (Elective share)",
+        "url": "https://delcode.delaware.gov/title12/c009/index.html",
         "checked": "2026-12-28"
       }
     ]
@@ -720,6 +734,11 @@
       {
         "citation": "DC Code 18-908 (Electronic will self-proving)",
         "url": "https://code.dccouncil.gov/us/dc/council/code/sections/18-908",
+        "checked": "2026-12-28"
+      },
+      {
+        "citation": "DC Code 18-901 et seq. (Electronic wills)",
+        "url": "https://code.dccouncil.gov/us/dc/council/code/sections/18-905",
         "checked": "2026-12-28"
       }
     ]
@@ -1207,6 +1226,31 @@
         "citation": "IC 29-1-5-3.1 (Self-proved wills)",
         "url": "https://iga.in.gov/ic/2026/Title_29/Article_1/Chapter_5.pdf",
         "checked": "2026-12-28"
+      },
+      {
+        "citation": "IC 29-1-5-1 (Who may make a will)",
+        "url": "https://iga.in.gov/ic/2026/Title_29/Article_1/Chapter_5.pdf",
+        "checked": "2026-12-28"
+      },
+      {
+        "citation": "IC 29-1-5-4 (Nuncupative wills)",
+        "url": "https://iga.in.gov/ic/2026/Title_29/Article_1/Chapter_5.pdf",
+        "checked": "2026-12-28"
+      },
+      {
+        "citation": "IC 29-1-5-6 (Revocation)",
+        "url": "https://iga.in.gov/ic/2026/Title_29/Article_1/Chapter_5.pdf",
+        "checked": "2026-12-28"
+      },
+      {
+        "citation": "IC 29-1-21 (Electronic wills)",
+        "url": "https://iga.in.gov/ic/2026/Title_29/Article_1/Chapter_21.pdf",
+        "checked": "2026-12-28"
+      },
+      {
+        "citation": "IC 29-1-3-1 (Elective share)",
+        "url": "https://iga.in.gov/ic/2026/Title_29/Article_1/Chapter_3.pdf",
+        "checked": "2026-12-28"
       }
     ]
   },
@@ -1278,6 +1322,26 @@
       {
         "citation": "Iowa Code \u00a7 633.280 (Who may witness)",
         "url": "https://www.legis.iowa.gov/docs/code/2026/633.280.pdf",
+        "checked": "2026-12-28"
+      },
+      {
+        "citation": "Iowa Code \u00a7 633.264 (Who may make a will)",
+        "url": "https://www.legis.iowa.gov/docs/code/2026/633.264.pdf",
+        "checked": "2026-12-28"
+      },
+      {
+        "citation": "Iowa Code \u00a7 633.284 (Revocation)",
+        "url": "https://www.legis.iowa.gov/docs/code/2026/633.284.pdf",
+        "checked": "2026-12-28"
+      },
+      {
+        "citation": "Iowa Code \u00a7 633.238 (Elective share)",
+        "url": "https://www.legis.iowa.gov/docs/code/2026/633.238.pdf",
+        "checked": "2026-12-28"
+      },
+      {
+        "citation": "Iowa Code \u00a7 599.1 (Period of minority)",
+        "url": "https://www.legis.iowa.gov/docs/code/2026/599.1.pdf",
         "checked": "2026-12-28"
       }
     ]
@@ -1529,7 +1593,6 @@
       "La. C.C. art. 1607 (Revocation)"
     ],
     "last_researched": "2026-03-24",
-    "sourcePendingSince": "2026-11-27",
     "statute_sources": [
       {
         "citation": "La. C.C. art. 1477 (Sound mind)",
@@ -1547,6 +1610,16 @@
       {
         "citation": "La. C.C. art. 1576 (Notarial testament)",
         "url": "https://legis.la.gov/legis/Law.aspx?d=108901",
+        "checked": "2026-12-28"
+      },
+      {
+        "citation": "La. C.C. art. 1476 (Capacity to make a will)",
+        "url": "https://legis.la.gov/legis/Law.aspx?d=108796",
+        "checked": "2026-12-28"
+      },
+      {
+        "citation": "La. C.C. art. 1607 (Revocation)",
+        "url": "https://legis.la.gov/legis/Law.aspx?d=108935",
         "checked": "2026-12-28"
       }
     ]
@@ -2162,7 +2235,6 @@
       "MCA 72-2-232 (Elective share)"
     ],
     "last_researched": "2026-03-24",
-    "sourcePendingSince": "2026-11-27",
     "statute_sources": [
       {
         "citation": "MCA 72-2-522 (Execution; witnessed wills; holographic wills)",
@@ -2172,6 +2244,21 @@
       {
         "citation": "MCA 72-2-524 (Self-proved will)",
         "url": "https://mca.legmt.gov/bills/mca/title_0720/chapter_0020/part_0050/section_0240/0720-0020-0050-0240.html",
+        "checked": "2026-12-28"
+      },
+      {
+        "citation": "MCA 72-2-521 (Who may make a will)",
+        "url": "https://mca.legmt.gov/bills/mca/title_0720/chapter_0020/part_0050/section_0210/0720-0020-0050-0210.html",
+        "checked": "2026-12-28"
+      },
+      {
+        "citation": "MCA 72-2-527 (Revocation by writing or by act)",
+        "url": "https://mca.legmt.gov/bills/mca/title_0720/chapter_0020/part_0050/section_0270/0720-0020-0050-0270.html",
+        "checked": "2026-12-28"
+      },
+      {
+        "citation": "MCA 72-2-232 (Elective share)",
+        "url": "https://mca.legmt.gov/bills/mca/title_0720/chapter_0020/part_0020/section_0320/0720-0020-0020-0320.html",
         "checked": "2026-12-28"
       }
     ]
@@ -3265,7 +3352,6 @@
       "R.I. Gen. Laws \u00a7\u00a7 33-25-1, 33-25-2, 33-25-4 (Dower and curtesy abolished; life estate to surviving spouse)"
     ],
     "last_researched": "2026-03-24",
-    "sourcePendingSince": "2026-11-27",
     "statute_sources": [
       {
         "citation": "R.I. Gen. Laws \u00a7 33-5-2 (Who may make a will)",
@@ -3278,6 +3364,21 @@
       {
         "citation": "R.I. Gen. Laws \u00a7 33-7-26 (Self-proved wills)",
         "url": "https://webserver.rilegislature.gov/Statutes/TITLE33/33-7/33-7-26.htm",
+        "checked": "2026-12-28"
+      },
+      {
+        "citation": "R.I. Gen. Laws \u00a7 33-5-6 (Persons in military service \u2014 Sailors)",
+        "url": "https://webserver.rilegislature.gov/Statutes/TITLE33/33-5/33-5-6.htm",
+        "checked": "2026-12-28"
+      },
+      {
+        "citation": "R.I. Gen. Laws \u00a7 33-5-10 (Revocation)",
+        "url": "https://webserver.rilegislature.gov/Statutes/TITLE33/33-5/33-5-10.htm",
+        "checked": "2026-12-28"
+      },
+      {
+        "citation": "R.I. Gen. Laws \u00a7\u00a7 33-25-1, 33-25-2, 33-25-4 (Dower and curtesy abolished; life estate to surviving spouse)",
+        "url": "https://webserver.rilegislature.gov/Statutes/TITLE33/33-25/33-25-2.htm",
         "checked": "2026-12-28"
       }
     ]
@@ -3429,7 +3530,6 @@
       "SDCL \u00a7 29A-2-202 (Elective share)"
     ],
     "last_researched": "2026-03-24",
-    "sourcePendingSince": "2026-11-27",
     "statute_sources": [
       {
         "citation": "SDCL \u00a7 29A-2-502 (Execution; holographic wills)",
@@ -3444,6 +3544,21 @@
       {
         "citation": "SDCL \u00a7 29A-2-505 (Interested witnesses)",
         "url": "https://sdlegislature.gov/api/Statutes/29A-2-505.html?all=true",
+        "checked": "2026-12-28"
+      },
+      {
+        "citation": "SDCL \u00a7 29A-2-501 (Who may make a will)",
+        "url": "https://sdlegislature.gov/Statutes/29A-2-501",
+        "checked": "2026-12-28"
+      },
+      {
+        "citation": "SDCL \u00a7 29A-2-507 (Revocation)",
+        "url": "https://sdlegislature.gov/Statutes/29A-2-507",
+        "checked": "2026-12-28"
+      },
+      {
+        "citation": "SDCL \u00a7 29A-2-202 (Elective share)",
+        "url": "https://sdlegislature.gov/Statutes/29A-2-202",
         "checked": "2026-12-28"
       }
     ]
@@ -4004,6 +4119,26 @@
         "citation": "W. Va. Code \u00a7 41-5-15 (Self-proved wills)",
         "url": "https://code.wvlegislature.gov/pdf/41-5/",
         "checked": "2026-12-28"
+      },
+      {
+        "citation": "W. Va. Code \u00a7 41-1-1 (Who may make a will)",
+        "url": "https://code.wvlegislature.gov/41-1-1/",
+        "checked": "2026-12-28"
+      },
+      {
+        "citation": "W. Va. Code \u00a7 41-1-5 (Nuncupative wills)",
+        "url": "https://code.wvlegislature.gov/41-1-5/",
+        "checked": "2026-12-28"
+      },
+      {
+        "citation": "W. Va. Code \u00a7 41-1-7 (Revocation)",
+        "url": "https://code.wvlegislature.gov/41-1-7/",
+        "checked": "2026-12-28"
+      },
+      {
+        "citation": "W. Va. Code \u00a7 42-3-1 (Elective share)",
+        "url": "https://code.wvlegislature.gov/42-3-1/",
+        "checked": "2026-12-28"
       }
     ]
   },
@@ -4087,6 +4222,11 @@
       {
         "citation": "Wis. Stat. \u00a7 853.04 (Self-proved wills)",
         "url": "https://docs.legis.wisconsin.gov/document/statutes/853.04",
+        "checked": "2026-12-28"
+      },
+      {
+        "citation": "Wis. Stat. Ch. 766 (Marital Property Act)",
+        "url": "https://docs.legis.wisconsin.gov/document/statutes/766.001",
         "checked": "2026-12-28"
       }
     ]
