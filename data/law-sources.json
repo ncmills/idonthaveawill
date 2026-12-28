@@ -1,4 +1,5 @@
 [
+ {"id": "OK statutes (robots forbid)", "url": "https://www.oklegislature.gov/", "script": "no", "covers": "https://www.oklegislature.gov/"},
  {
   "id": "md-code",
   "label": "Maryland General Assembly statute pages",
