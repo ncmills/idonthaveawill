@@ -1,0 +1,32 @@
+# LAWWATCH1: alerts when the monthly will-law source check (legal-data-research-due) has not run for 35 days.
+# A failed run is what makes GitHub send the e-mail, the same notice the monthly check already uses.
+name: law-check-watchdog
+
+on:
+  schedule:
+    - cron: "0 15 * * 1" # Mondays 15:00 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  actions: read
+
+jobs:
+  watchdog:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Node 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Find the last monthly check run
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_REPO: ${{ github.repository }}
+        run: gh run list --workflow legal-data-research-due.yml --limit 20 --json createdAt > "$RUNNER_TEMP/runs.json"
+
+      - name: Fail when the monthly check has not run for 35 days
+        run: node scripts/check-law-run-age.mjs "$RUNNER_TEMP/runs.json"
