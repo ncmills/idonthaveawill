@@ -808,9 +808,18 @@
       {
         "citation": "Fla. Stat. \u00a7 732.2065 (Elective share)",
         "url": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0700-0799/0732/Sections/0732.2065.html"
+      },
+      {
+        "citation": "Fla. Stat. \u00a7\u00a7 732.521-732.526 (Electronic Wills Act)",
+        "url": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0700-0799/0732/Sections/0732.522.html",
+        "checked": "2026-12-28"
+      },
+      {
+        "citation": "Fla. Stat. \u00a7 732.506 (Revocation by act)",
+        "url": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0700-0799/0732/Sections/0732.506.html",
+        "checked": "2026-12-28"
       }
-    ],
-    "sourcePendingSince": "2026-11-27"
+    ]
   },
   {
     "state": "Georgia",
