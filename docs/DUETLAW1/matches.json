@@ -4,12 +4,14 @@
   "state": "Alabama",
   "section": "Ala. Code § 43-8-130 (Who may make a will)",
   "page": "/will-requirements/alabama",
-  "link": null,
+  "link": "https://alison.legislature.state.al.us/code-of-alabama?section=43-8-130",
   "duet_checked": null,
   "duet_status": null,
-  "checked_today": null,
-  "verdict": "no-confirmed-row",
-  "note": "No Duet row for this section"
+  "checked_today": "2026-12-28",
+  "verdict": "use",
+  "note": "Read in a browser",
+  "checked_by": "LINKS2",
+  "checked_status": "CONFIRMED"
  },
  {
   "abbr": "AL",
@@ -55,84 +57,88 @@
   "state": "Alabama",
   "section": "Ala. Code § 43-8-136 (Revocation)",
   "page": "/will-requirements/alabama",
-  "link": null,
+  "link": "https://alison.legislature.state.al.us/code-of-alabama?section=43-8-136",
   "duet_checked": null,
   "duet_status": null,
-  "checked_today": null,
-  "verdict": "no-confirmed-row",
-  "note": "No Duet row for this section"
+  "checked_today": "2026-12-28",
+  "verdict": "use",
+  "note": "Read in a browser",
+  "checked_by": "LINKS2",
+  "checked_status": "CONFIRMED"
  },
  {
   "abbr": "AK",
   "state": "Alaska",
   "section": "AS 34.77 (Alaska Community Property Act)",
   "page": "/will-requirements/alaska",
-  "link": null,
+  "link": "https://www.akleg.gov/basis/statutes.asp?media=print&secStart=34.77.010&secEnd=34.77.995",
   "duet_checked": null,
   "duet_status": null,
-  "checked_today": null,
-  "verdict": "no-confirmed-row",
-  "note": "No Duet row for this section"
+  "checked_today": "2026-12-28",
+  "verdict": "use",
+  "note": "",
+  "checked_by": "LINKS2",
+  "checked_status": "CONFIRMED"
  },
  {
   "abbr": "AR",
   "state": "Arkansas",
   "section": "Ark. Code § 28-25-101 (Who may make wills)",
   "page": "/will-requirements/arkansas",
-  "link": null,
+  "link": "https://www.lexisnexis.com/hottopics/arcode/",
   "duet_checked": null,
   "duet_status": null,
   "checked_today": null,
-  "verdict": "no-confirmed-row",
-  "note": "No Duet row for this section"
+  "verdict": "not-measured",
+  "note": "LINKS2: official code page returns an empty page to a script"
  },
  {
   "abbr": "AR",
   "state": "Arkansas",
   "section": "Ark. Code § 28-25-103 (Execution generally)",
   "page": "/will-requirements/arkansas",
-  "link": null,
+  "link": "https://www.lexisnexis.com/hottopics/arcode/",
   "duet_checked": null,
   "duet_status": null,
   "checked_today": null,
-  "verdict": "no-confirmed-row",
-  "note": "Duet row for this section is PARTLY CONFIRMED"
+  "verdict": "not-measured",
+  "note": "LINKS2: official code page returns an empty page to a script (before: Duet row for this section is PARTLY CONFIRMED)"
  },
  {
   "abbr": "AR",
   "state": "Arkansas",
   "section": "Ark. Code § 28-25-104 (Holographic wills generally)",
   "page": "/will-requirements/arkansas",
-  "link": null,
+  "link": "https://www.lexisnexis.com/hottopics/arcode/",
   "duet_checked": null,
   "duet_status": null,
   "checked_today": null,
-  "verdict": "no-confirmed-row",
-  "note": "Duet row for this section is PARTLY CONFIRMED"
+  "verdict": "not-measured",
+  "note": "LINKS2: official code page returns an empty page to a script (before: Duet row for this section is PARTLY CONFIRMED)"
  },
  {
   "abbr": "AR",
   "state": "Arkansas",
   "section": "Ark. Code § 28-25-106 (Affidavit of attesting witness)",
   "page": "/will-requirements/arkansas",
-  "link": null,
+  "link": "https://www.lexisnexis.com/hottopics/arcode/",
   "duet_checked": null,
   "duet_status": null,
   "checked_today": null,
-  "verdict": "no-confirmed-row",
-  "note": "Duet row for this section is PARTLY CONFIRMED"
+  "verdict": "not-measured",
+  "note": "LINKS2: official code page returns an empty page to a script (before: Duet row for this section is PARTLY CONFIRMED)"
  },
  {
   "abbr": "AR",
   "state": "Arkansas",
   "section": "Ark. Code § 28-25-109 (Revocation of wills)",
   "page": "/will-requirements/arkansas",
-  "link": null,
+  "link": "https://www.lexisnexis.com/hottopics/arcode/",
   "duet_checked": null,
   "duet_status": null,
   "checked_today": null,
-  "verdict": "no-confirmed-row",
-  "note": "No Duet row for this section"
+  "verdict": "not-measured",
+  "note": "LINKS2: official code page returns an empty page to a script"
  },
  {
   "abbr": "CA",
@@ -143,8 +149,8 @@
   "duet_checked": null,
   "duet_status": null,
   "checked_today": null,
-  "verdict": "no-confirmed-row",
-  "note": "No Duet row for this section"
+  "verdict": "not-measured",
+  "note": "LINKS2: leginfo answered 403 earlier today; not retried"
  },
  {
   "abbr": "CA",
@@ -155,8 +161,8 @@
   "duet_checked": null,
   "duet_status": null,
   "checked_today": null,
-  "verdict": "no-confirmed-row",
-  "note": "No Duet row for this section"
+  "verdict": "not-measured",
+  "note": "LINKS2: leginfo answered 403 earlier today; not retried"
  },
  {
   "abbr": "CA",
@@ -168,7 +174,7 @@
   "duet_status": "CONFIRMED",
   "checked_today": null,
   "verdict": "not-measured",
-  "note": "leginfo.legislature.ca.gov answered 403",
+  "note": "LINKS2: leginfo answered 403 earlier today; not retried (before: leginfo.legislature.ca.gov answered 403)",
   "duet_topic": "Signing"
  },
  {
@@ -181,7 +187,7 @@
   "duet_status": "CONFIRMED",
   "checked_today": null,
   "verdict": "not-measured",
-  "note": "leginfo.legislature.ca.gov answered 403",
+  "note": "LINKS2: leginfo answered 403 earlier today; not retried (before: leginfo.legislature.ca.gov answered 403)",
   "duet_topic": "Handwritten"
  },
  {
@@ -194,7 +200,7 @@
   "duet_status": "CONFIRMED",
   "checked_today": null,
   "verdict": "not-measured",
-  "note": "leginfo.legislature.ca.gov answered 403",
+  "note": "LINKS2: leginfo answered 403 earlier today; not retried (before: leginfo.legislature.ca.gov answered 403)",
   "duet_topic": "Who may witness; interested witness"
  },
  {
@@ -206,8 +212,8 @@
   "duet_checked": null,
   "duet_status": null,
   "checked_today": null,
-  "verdict": "no-confirmed-row",
-  "note": "No Duet row for this section"
+  "verdict": "not-measured",
+  "note": "LINKS2: leginfo answered 403 earlier today; not retried"
  },
  {
   "abbr": "CA",
@@ -218,8 +224,8 @@
   "duet_checked": null,
   "duet_status": null,
   "checked_today": null,
-  "verdict": "no-confirmed-row",
-  "note": "No Duet row for this section"
+  "verdict": "not-measured",
+  "note": "LINKS2: leginfo answered 403 earlier today; not retried"
  },
  {
   "abbr": "CA",
@@ -230,21 +236,23 @@
   "duet_checked": null,
   "duet_status": null,
   "checked_today": null,
-  "verdict": "no-confirmed-row",
-  "note": "No Duet row for this section"
+  "verdict": "not-measured",
+  "note": "LINKS2: leginfo answered 403 earlier today; not retried"
  },
  {
   "abbr": "CO",
   "state": "Colorado",
   "section": "CRS 15-11-501 (Who may make a will)",
   "page": "/will-requirements/colorado",
-  "link": null,
+  "link": "https://olls.info/crs/crs2026-title-15.htm",
   "duet_checked": null,
   "duet_status": null,
-  "checked_today": null,
-  "verdict": "no-confirmed-row",
-  "note": "No Duet row for this section",
-  "near": "https://olls.info/crs/crs2026-title-15.htm"
+  "checked_today": "2026-12-28",
+  "verdict": "use",
+  "note": "",
+  "near": "https://olls.info/crs/crs2026-title-15.htm",
+  "checked_by": "LINKS2",
+  "checked_status": "CONFIRMED"
  },
  {
   "abbr": "CO",
@@ -277,38 +285,44 @@
   "state": "Colorado",
   "section": "CRS 15-11-507 (Revocation by writing or by act)",
   "page": "/will-requirements/colorado",
-  "link": null,
+  "link": "https://olls.info/crs/crs2026-title-15.htm",
   "duet_checked": null,
   "duet_status": null,
-  "checked_today": null,
-  "verdict": "no-confirmed-row",
-  "note": "No Duet row for this section",
-  "near": "https://olls.info/crs/crs2026-title-15.htm"
+  "checked_today": "2026-12-28",
+  "verdict": "use",
+  "note": "",
+  "near": "https://olls.info/crs/crs2026-title-15.htm",
+  "checked_by": "LINKS2",
+  "checked_status": "CONFIRMED"
  },
  {
   "abbr": "CO",
   "state": "Colorado",
   "section": "CRS 15-11-1301 et seq. (Colorado Uniform Electronic Wills Act)",
   "page": "/will-requirements/colorado",
-  "link": null,
+  "link": "https://olls.info/crs/crs2026-title-15.htm",
   "duet_checked": null,
   "duet_status": null,
-  "checked_today": null,
-  "verdict": "no-confirmed-row",
-  "note": "No Duet row for this section"
+  "checked_today": "2026-12-28",
+  "verdict": "use",
+  "note": "Part 13; execution read at 15-11-1305",
+  "checked_by": "LINKS2",
+  "checked_status": "CONFIRMED"
  },
  {
   "abbr": "CT",
   "state": "Connecticut",
   "section": "Conn. Gen. Stat. § 45a-250 (Who may make a will)",
   "page": "/will-requirements/connecticut",
-  "link": null,
+  "link": "https://www.cga.ct.gov/current/pub/chap_802a.htm",
   "duet_checked": null,
   "duet_status": null,
-  "checked_today": null,
-  "verdict": "no-confirmed-row",
-  "note": "No Duet row for this section",
-  "near": "https://www.cga.ct.gov/current/pub/chap_802a.htm"
+  "checked_today": "2026-12-28",
+  "verdict": "use",
+  "note": "",
+  "near": "https://www.cga.ct.gov/current/pub/chap_802a.htm",
+  "checked_by": "LINKS2",
+  "checked_status": "CONFIRMED"
  },
  {
   "abbr": "CT",
@@ -328,26 +342,30 @@
   "state": "Connecticut",
   "section": "Conn. Gen. Stat. § 45a-257 (Revocation of wills)",
   "page": "/will-requirements/connecticut",
-  "link": null,
+  "link": "https://www.cga.ct.gov/current/pub/chap_802a.htm",
   "duet_checked": null,
   "duet_status": null,
-  "checked_today": null,
-  "verdict": "no-confirmed-row",
-  "note": "No Duet row for this section",
-  "near": "https://www.cga.ct.gov/current/pub/chap_802a.htm"
+  "checked_today": "2026-12-28",
+  "verdict": "use",
+  "note": "",
+  "near": "https://www.cga.ct.gov/current/pub/chap_802a.htm",
+  "checked_by": "LINKS2",
+  "checked_status": "CONFIRMED"
  },
  {
   "abbr": "CT",
   "state": "Connecticut",
   "section": "Conn. Gen. Stat. § 45a-436 (Statutory share)",
   "page": "/will-requirements/connecticut",
-  "link": null,
+  "link": "https://www.cga.ct.gov/current/pub/chap_802b.htm",
   "duet_checked": null,
   "duet_status": null,
-  "checked_today": null,
-  "verdict": "no-confirmed-row",
-  "note": "No Duet row for this section",
-  "near": "https://www.cga.ct.gov/current/pub/chap_802a.htm"
+  "checked_today": "2026-12-28",
+  "verdict": "use",
+  "note": "",
+  "near": "https://www.cga.ct.gov/current/pub/chap_802a.htm",
+  "checked_by": "LINKS2",
+  "checked_status": "CONFIRMED"
  },
  {
   "abbr": "CT",
@@ -367,36 +385,42 @@
   "state": "Delaware",
   "section": "12 Del. C. § 201 (Who may make a will)",
   "page": "/will-requirements/delaware",
-  "link": null,
+  "link": "https://delcode.delaware.gov/title12/c002/sc01/index.html",
   "duet_checked": null,
   "duet_status": null,
-  "checked_today": null,
-  "verdict": "no-confirmed-row",
-  "note": "No Duet row for this section"
+  "checked_today": "2026-12-28",
+  "verdict": "use",
+  "note": "",
+  "checked_by": "LINKS2",
+  "checked_status": "CONFIRMED"
  },
  {
   "abbr": "DE",
   "state": "Delaware",
   "section": "12 Del. C. § 208 (Revocation)",
   "page": "/will-requirements/delaware",
-  "link": null,
+  "link": "https://delcode.delaware.gov/title12/c002/sc01/index.html",
   "duet_checked": null,
   "duet_status": null,
-  "checked_today": null,
-  "verdict": "no-confirmed-row",
-  "note": "No Duet row for this section"
+  "checked_today": "2026-12-28",
+  "verdict": "use",
+  "note": "",
+  "checked_by": "LINKS2",
+  "checked_status": "CONFIRMED"
  },
  {
   "abbr": "DE",
   "state": "Delaware",
   "section": "12 Del. C. § 901 (Elective share)",
   "page": "/will-requirements/delaware",
-  "link": null,
+  "link": "https://delcode.delaware.gov/title12/c009/index.html",
   "duet_checked": null,
   "duet_status": null,
-  "checked_today": null,
-  "verdict": "no-confirmed-row",
-  "note": "No Duet row for this section"
+  "checked_today": "2026-12-28",
+  "verdict": "use",
+  "note": "",
+  "checked_by": "LINKS2",
+  "checked_status": "CONFIRMED"
  },
  {
   "abbr": "DE",
@@ -419,21 +443,25 @@
   "link": null,
   "duet_checked": null,
   "duet_status": null,
-  "checked_today": null,
-  "verdict": "no-confirmed-row",
-  "note": "No Duet row for this section"
+  "checked_today": "2026-12-28",
+  "verdict": "wrong-citation",
+  "note": "18-105 only bars a witness from keeping a void gift; the rule that voids it is 18-104(a). NEW citation: DC Code 18-104 (Attesting witness; devise void), https://code.dccouncil.gov/us/dc/council/code/sections/18-104",
+  "checked_by": "LINKS2",
+  "checked_status": "NOT CONFIRMED"
  },
  {
   "abbr": "DC",
   "state": "District of Columbia",
   "section": "DC Code 18-901 et seq. (Electronic wills)",
   "page": "/will-requirements/district-of-columbia",
-  "link": null,
+  "link": "https://code.dccouncil.gov/us/dc/council/code/sections/18-905",
   "duet_checked": null,
   "duet_status": null,
-  "checked_today": null,
-  "verdict": "no-confirmed-row",
-  "note": "No Duet row for this section"
+  "checked_today": "2026-12-28",
+  "verdict": "use",
+  "note": "Link is the execution section",
+  "checked_by": "LINKS2",
+  "checked_status": "CONFIRMED"
  },
  {
   "abbr": "DC",
@@ -453,37 +481,43 @@
   "state": "Florida",
   "section": "Fla. Stat. §§ 732.521-732.526 (Electronic Wills Act)",
   "page": "/will-requirements/florida",
-  "link": null,
+  "link": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0700-0799/0732/Sections/0732.522.html",
   "duet_checked": null,
   "duet_status": null,
-  "checked_today": null,
-  "verdict": "no-confirmed-row",
-  "note": "No Duet row for this section"
+  "checked_today": "2026-12-28",
+  "verdict": "use",
+  "note": "Link is the execution section of the Act",
+  "checked_by": "LINKS2",
+  "checked_status": "CONFIRMED"
  },
  {
   "abbr": "FL",
   "state": "Florida",
   "section": "Fla. Stat. § 732.506 (Revocation by act)",
   "page": "/will-requirements/florida",
-  "link": null,
+  "link": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0700-0799/0732/Sections/0732.506.html",
   "duet_checked": null,
   "duet_status": null,
-  "checked_today": null,
-  "verdict": "no-confirmed-row",
-  "note": "No Duet row for this section"
+  "checked_today": "2026-12-28",
+  "verdict": "use",
+  "note": "",
+  "checked_by": "LINKS2",
+  "checked_status": "CONFIRMED"
  },
  {
   "abbr": "GA",
   "state": "Georgia",
   "section": "O.C.G.A. § 53-4-10 (Who may make a will)",
   "page": "/will-requirements/georgia",
-  "link": null,
+  "link": "https://www.legis.ga.gov/api/document/docs/default-source/joint-features-document-library/t52-t53-(v40)-2021-pdf.pdf?sfvrsn=d23ba203_0",
   "duet_checked": null,
   "duet_status": null,
-  "checked_today": null,
-  "verdict": "no-confirmed-row",
-  "note": "No Duet row for this section",
-  "near": "https://www.legis.ga.gov/api/document/docs/default-source/joint-features-document-library/t52-t53-(v40)-2021-pdf.pdf?sfvrsn=d23ba203_0"
+  "checked_today": "2026-12-28",
+  "verdict": "use",
+  "note": "Legislature PDF dated 2021",
+  "near": "https://www.legis.ga.gov/api/document/docs/default-source/joint-features-document-library/t52-t53-(v40)-2021-pdf.pdf?sfvrsn=d23ba203_0",
+  "checked_by": "LINKS2",
+  "checked_status": "CONFIRMED"
  },
  {
   "abbr": "GA",
@@ -532,35 +566,41 @@
   "link": null,
   "duet_checked": null,
   "duet_status": null,
-  "checked_today": null,
-  "verdict": "no-confirmed-row",
-  "note": "No Duet row for this section",
-  "near": "https://www.legis.ga.gov/api/document/docs/default-source/joint-features-document-library/t52-t53-(v40)-2021-pdf.pdf?sfvrsn=d23ba203_0"
+  "checked_today": "2026-12-28",
+  "verdict": "summary-wrong",
+  "note": "Section says only that a will may be revoked at any time; the methods the page cites it for are in 53-4-42 to 53-4-44. NEW citation: O.C.G.A. §§ 53-4-40, 53-4-42 to 53-4-44 (Revocation)",
+  "near": "https://www.legis.ga.gov/api/document/docs/default-source/joint-features-document-library/t52-t53-(v40)-2021-pdf.pdf?sfvrsn=d23ba203_0",
+  "checked_by": "LINKS2",
+  "checked_status": "NOT CONFIRMED"
  },
  {
   "abbr": "GA",
   "state": "Georgia",
   "section": "O.C.G.A. § 53-3-1 (Year's support)",
   "page": "/will-requirements/georgia",
-  "link": null,
+  "link": "https://www.legis.ga.gov/api/document/docs/default-source/joint-features-document-library/t52-t53-(v40)-2021-pdf.pdf?sfvrsn=d23ba203_0",
   "duet_checked": null,
   "duet_status": null,
-  "checked_today": null,
-  "verdict": "no-confirmed-row",
-  "note": "No Duet row for this section",
-  "near": "https://www.legis.ga.gov/api/document/docs/default-source/joint-features-document-library/t52-t53-(v40)-pdf2e185e0ef96590baac48052c10a0a09c.pdf?sfvrsn=d27dce28_0"
+  "checked_today": "2026-12-28",
+  "verdict": "use",
+  "note": "Legislature PDF dated 2021",
+  "near": "https://www.legis.ga.gov/api/document/docs/default-source/joint-features-document-library/t52-t53-(v40)-pdf2e185e0ef96590baac48052c10a0a09c.pdf?sfvrsn=d27dce28_0",
+  "checked_by": "LINKS2",
+  "checked_status": "CONFIRMED"
  },
  {
   "abbr": "HI",
   "state": "Hawaii",
   "section": "HRS 560:2-501 (Who may make a will)",
   "page": "/will-requirements/hawaii",
-  "link": null,
+  "link": "https://data.capitol.hawaii.gov/hrscurrent/Vol12_Ch0501-0588/HRS0560/HRS_0560-0002-0501.htm",
   "duet_checked": null,
   "duet_status": null,
-  "checked_today": null,
-  "verdict": "no-confirmed-row",
-  "note": "No Duet row for this section"
+  "checked_today": "2026-12-28",
+  "verdict": "use",
+  "note": "",
+  "checked_by": "LINKS2",
+  "checked_status": "CONFIRMED"
  },
  {
   "abbr": "HI",
@@ -593,12 +633,14 @@
   "state": "Idaho",
   "section": "Idaho Code 15-2-1101 to 15-2-1111 (Uniform Electronic Wills Act)",
   "page": "/will-requirements/idaho",
-  "link": null,
+  "link": "https://legislature.idaho.gov/statutesrules/idstat/Title15/T15CH2/SECT15-2-1105/",
   "duet_checked": null,
   "duet_status": null,
-  "checked_today": null,
-  "verdict": "no-confirmed-row",
-  "note": "No Duet row for this section"
+  "checked_today": "2026-12-28",
+  "verdict": "use",
+  "note": "Link is the execution section 15-2-1105",
+  "checked_by": "LINKS2",
+  "checked_status": "CONFIRMED"
  },
  {
   "abbr": "IL",
@@ -609,8 +651,8 @@
   "duet_checked": null,
   "duet_status": null,
   "checked_today": null,
-  "verdict": "no-confirmed-row",
-  "note": "No Duet row for this section"
+  "verdict": "not-measured",
+  "note": "LINKS2: ilga.gov answered 403 earlier today; not retried"
  },
  {
   "abbr": "IL",
@@ -622,7 +664,7 @@
   "duet_status": "CONFIRMED",
   "checked_today": null,
   "verdict": "not-measured",
-  "note": "www.ilga.gov answered 403",
+  "note": "LINKS2: ilga.gov answered 403 earlier today; not retried (before: www.ilga.gov answered 403)",
   "duet_topic": "Self-proving (witness proof)"
  },
  {
@@ -634,8 +676,8 @@
   "duet_checked": null,
   "duet_status": null,
   "checked_today": null,
-  "verdict": "no-confirmed-row",
-  "note": "No Duet row for this section"
+  "verdict": "not-measured",
+  "note": "LINKS2: ilga.gov answered 403 earlier today; not retried"
  },
  {
   "abbr": "IL",
@@ -646,8 +688,8 @@
   "duet_checked": null,
   "duet_status": null,
   "checked_today": null,
-  "verdict": "no-confirmed-row",
-  "note": "No Duet row for this section"
+  "verdict": "not-measured",
+  "note": "LINKS2: ilga.gov answered 403 earlier today; not retried"
  },
  {
   "abbr": "IL",
@@ -659,7 +701,7 @@
   "duet_status": "CONFIRMED",
   "checked_today": null,
   "verdict": "not-measured",
-  "note": "www.ilga.gov answered 403",
+  "note": "LINKS2: ilga.gov answered 403 earlier today; not retried (before: www.ilga.gov answered 403)",
   "duet_topic": "Interested witness"
  },
  {
@@ -667,12 +709,14 @@
   "state": "Indiana",
   "section": "IC 29-1-5-1 (Who may make a will)",
   "page": "/will-requirements/indiana",
-  "link": null,
+  "link": "https://iga.in.gov/ic/2026/Title_29/Article_1/Chapter_5.pdf",
   "duet_checked": null,
   "duet_status": null,
-  "checked_today": null,
-  "verdict": "no-confirmed-row",
-  "note": "No Duet row for this section"
+  "checked_today": "2026-12-28",
+  "verdict": "use",
+  "note": "",
+  "checked_by": "LINKS2",
+  "checked_status": "CONFIRMED"
  },
  {
   "abbr": "IN",
@@ -705,60 +749,70 @@
   "state": "Indiana",
   "section": "IC 29-1-5-4 (Nuncupative wills)",
   "page": "/will-requirements/indiana",
-  "link": null,
+  "link": "https://iga.in.gov/ic/2026/Title_29/Article_1/Chapter_5.pdf",
   "duet_checked": null,
   "duet_status": null,
-  "checked_today": null,
-  "verdict": "no-confirmed-row",
-  "note": "No Duet row for this section"
+  "checked_today": "2026-12-28",
+  "verdict": "use",
+  "note": "",
+  "checked_by": "LINKS2",
+  "checked_status": "CONFIRMED"
  },
  {
   "abbr": "IN",
   "state": "Indiana",
   "section": "IC 29-1-5-6 (Revocation)",
   "page": "/will-requirements/indiana",
-  "link": null,
+  "link": "https://iga.in.gov/ic/2026/Title_29/Article_1/Chapter_5.pdf",
   "duet_checked": null,
   "duet_status": null,
-  "checked_today": null,
-  "verdict": "no-confirmed-row",
-  "note": "No Duet row for this section"
+  "checked_today": "2026-12-28",
+  "verdict": "use",
+  "note": "",
+  "checked_by": "LINKS2",
+  "checked_status": "CONFIRMED"
  },
  {
   "abbr": "IN",
   "state": "Indiana",
   "section": "IC 29-1-21 (Electronic wills)",
   "page": "/will-requirements/indiana",
-  "link": null,
+  "link": "https://iga.in.gov/ic/2026/Title_29/Article_1/Chapter_21.pdf",
   "duet_checked": null,
   "duet_status": null,
-  "checked_today": null,
-  "verdict": "no-confirmed-row",
-  "note": "No Duet row for this section"
+  "checked_today": "2026-12-28",
+  "verdict": "use",
+  "note": "",
+  "checked_by": "LINKS2",
+  "checked_status": "CONFIRMED"
  },
  {
   "abbr": "IN",
   "state": "Indiana",
   "section": "IC 29-1-3-1 (Elective share)",
   "page": "/will-requirements/indiana",
-  "link": null,
+  "link": "https://iga.in.gov/ic/2026/Title_29/Article_1/Chapter_3.pdf",
   "duet_checked": null,
   "duet_status": null,
-  "checked_today": null,
-  "verdict": "no-confirmed-row",
-  "note": "No Duet row for this section"
+  "checked_today": "2026-12-28",
+  "verdict": "use",
+  "note": "",
+  "checked_by": "LINKS2",
+  "checked_status": "CONFIRMED"
  },
  {
   "abbr": "IA",
   "state": "Iowa",
   "section": "Iowa Code § 633.264 (Who may make a will)",
   "page": "/will-requirements/iowa",
-  "link": null,
+  "link": "https://www.legis.iowa.gov/docs/code/2026/633.264.pdf",
   "duet_checked": null,
   "duet_status": null,
-  "checked_today": null,
-  "verdict": "no-confirmed-row",
-  "note": "No Duet row for this section"
+  "checked_today": "2026-12-28",
+  "verdict": "use",
+  "note": "",
+  "checked_by": "LINKS2",
+  "checked_status": "CONFIRMED"
  },
  {
   "abbr": "IA",
@@ -778,24 +832,28 @@
   "state": "Iowa",
   "section": "Iowa Code § 633.284 (Revocation)",
   "page": "/will-requirements/iowa",
-  "link": null,
+  "link": "https://www.legis.iowa.gov/docs/code/2026/633.284.pdf",
   "duet_checked": null,
   "duet_status": null,
-  "checked_today": null,
-  "verdict": "no-confirmed-row",
-  "note": "No Duet row for this section"
+  "checked_today": "2026-12-28",
+  "verdict": "use",
+  "note": "",
+  "checked_by": "LINKS2",
+  "checked_status": "CONFIRMED"
  },
  {
   "abbr": "IA",
   "state": "Iowa",
   "section": "Iowa Code § 633.238 (Elective share)",
   "page": "/will-requirements/iowa",
-  "link": null,
+  "link": "https://www.legis.iowa.gov/docs/code/2026/633.238.pdf",
   "duet_checked": null,
   "duet_status": null,
-  "checked_today": null,
-  "verdict": "no-confirmed-row",
-  "note": "No Duet row for this section"
+  "checked_today": "2026-12-28",
+  "verdict": "use",
+  "note": "",
+  "checked_by": "LINKS2",
+  "checked_status": "CONFIRMED"
  },
  {
   "abbr": "IA",
@@ -828,24 +886,28 @@
   "state": "Iowa",
   "section": "Iowa Code § 599.1 (Period of minority)",
   "page": "/will-requirements/iowa",
-  "link": null,
+  "link": "https://www.legis.iowa.gov/docs/code/2026/599.1.pdf",
   "duet_checked": null,
   "duet_status": null,
-  "checked_today": null,
-  "verdict": "no-confirmed-row",
-  "note": "No Duet row for this section"
+  "checked_today": "2026-12-28",
+  "verdict": "use",
+  "note": "",
+  "checked_by": "LINKS2",
+  "checked_status": "CONFIRMED"
  },
  {
   "abbr": "KS",
   "state": "Kansas",
   "section": "K.S.A. § 59-601 (Who may make a will)",
   "page": "/will-requirements/kansas",
-  "link": null,
+  "link": "https://ksrevisor.gov/statutes/chapters/ch59/059_006_0001.html",
   "duet_checked": null,
   "duet_status": null,
-  "checked_today": null,
-  "verdict": "no-confirmed-row",
-  "note": "No Duet row for this section"
+  "checked_today": "2026-12-28",
+  "verdict": "use",
+  "note": "Section says rights of majority; it does not itself say 18",
+  "checked_by": "LINKS2",
+  "checked_status": "CONFIRMED"
  },
  {
   "abbr": "KS",
@@ -865,61 +927,71 @@
   "state": "Kansas",
   "section": "K.S.A. § 59-608 (Nuncupative wills)",
   "page": "/will-requirements/kansas",
-  "link": null,
+  "link": "https://ksrevisor.gov/statutes/chapters/ch59/059_006_0008.html",
   "duet_checked": null,
   "duet_status": null,
-  "checked_today": null,
-  "verdict": "no-confirmed-row",
-  "note": "No Duet row for this section",
-  "near": "https://ksrevisor.gov/statutes/chapters/ch59/059_006_0006.html"
+  "checked_today": "2026-12-28",
+  "verdict": "use",
+  "note": "",
+  "near": "https://ksrevisor.gov/statutes/chapters/ch59/059_006_0006.html",
+  "checked_by": "LINKS2",
+  "checked_status": "CONFIRMED"
  },
  {
   "abbr": "KS",
   "state": "Kansas",
   "section": "K.S.A. § 59-611 (Revocation)",
   "page": "/will-requirements/kansas",
-  "link": null,
+  "link": "https://ksrevisor.gov/statutes/chapters/ch59/059_006_0011.html",
   "duet_checked": null,
   "duet_status": null,
-  "checked_today": null,
-  "verdict": "no-confirmed-row",
-  "note": "No Duet row for this section"
+  "checked_today": "2026-12-28",
+  "verdict": "use",
+  "note": "",
+  "checked_by": "LINKS2",
+  "checked_status": "CONFIRMED"
  },
  {
   "abbr": "KS",
   "state": "Kansas",
   "section": "K.S.A. § 59-6a202 (Elective share)",
   "page": "/will-requirements/kansas",
-  "link": null,
+  "link": "https://ksrevisor.gov/statutes/chapters/ch59/059_006a_0202.html",
   "duet_checked": null,
   "duet_status": null,
-  "checked_today": null,
-  "verdict": "no-confirmed-row",
-  "note": "No Duet row for this section"
+  "checked_today": "2026-12-28",
+  "verdict": "use",
+  "note": "",
+  "checked_by": "LINKS2",
+  "checked_status": "CONFIRMED"
  },
  {
   "abbr": "KS",
   "state": "Kansas",
   "section": "K.S.A. § 59-619 (Oral wills; time for probate)",
   "page": "/will-requirements/kansas",
-  "link": null,
+  "link": "https://ksrevisor.gov/statutes/chapters/ch59/059_006_0019.html",
   "duet_checked": null,
   "duet_status": null,
-  "checked_today": null,
-  "verdict": "no-confirmed-row",
-  "note": "No Duet row for this section"
+  "checked_today": "2026-12-28",
+  "verdict": "use",
+  "note": "",
+  "checked_by": "LINKS2",
+  "checked_status": "CONFIRMED"
  },
  {
   "abbr": "LA",
   "state": "Louisiana",
   "section": "La. C.C. art. 1476 (Capacity to make a will)",
   "page": "/will-requirements/louisiana",
-  "link": null,
+  "link": "https://legis.la.gov/legis/Law.aspx?d=108796",
   "duet_checked": null,
   "duet_status": null,
-  "checked_today": null,
-  "verdict": "no-confirmed-row",
-  "note": "No Duet row for this section"
+  "checked_today": "2026-12-28",
+  "verdict": "use",
+  "note": "",
+  "checked_by": "LINKS2",
+  "checked_status": "CONFIRMED"
  },
  {
   "abbr": "LA",
@@ -952,12 +1024,14 @@
   "state": "Louisiana",
   "section": "La. C.C. art. 1607 (Revocation)",
   "page": "/will-requirements/louisiana",
-  "link": null,
+  "link": "https://legis.la.gov/legis/Law.aspx?d=108935",
   "duet_checked": null,
   "duet_status": null,
-  "checked_today": null,
-  "verdict": "no-confirmed-row",
-  "note": "No Duet row for this section"
+  "checked_today": "2026-12-28",
+  "verdict": "use",
+  "note": "",
+  "checked_by": "LINKS2",
+  "checked_status": "CONFIRMED"
  },
  {
   "abbr": "ME",
@@ -977,24 +1051,28 @@
   "state": "Maine",
   "section": "18-C MRS § 2-506 (Revocation by writing or by act)",
   "page": "/will-requirements/maine",
-  "link": null,
+  "link": "https://legislature.maine.gov/statutes/18-C/title18-Csec2-506.html",
   "duet_checked": null,
   "duet_status": null,
-  "checked_today": null,
-  "verdict": "no-confirmed-row",
-  "note": "No Duet row for this section"
+  "checked_today": "2026-12-28",
+  "verdict": "use",
+  "note": "",
+  "checked_by": "LINKS2",
+  "checked_status": "CONFIRMED"
  },
  {
   "abbr": "ME",
   "state": "Maine",
   "section": "18-C MRS § 2-202 (Elective share)",
   "page": "/will-requirements/maine",
-  "link": null,
+  "link": "https://legislature.maine.gov/statutes/18-C/title18-Csec2-202.html",
   "duet_checked": null,
   "duet_status": null,
-  "checked_today": null,
-  "verdict": "no-confirmed-row",
-  "note": "No Duet row for this section"
+  "checked_today": "2026-12-28",
+  "verdict": "use",
+  "note": "",
+  "checked_by": "LINKS2",
+  "checked_status": "CONFIRMED"
  },
  {
   "abbr": "MD",
@@ -1004,9 +1082,11 @@
   "link": null,
   "duet_checked": null,
   "duet_status": null,
-  "checked_today": null,
-  "verdict": "no-confirmed-row",
-  "note": "No Duet row for this section"
+  "checked_today": "2026-12-28",
+  "verdict": "wrong-citation",
+  "note": "4-101 holds definitions only; age and capacity are in 4-102(a). NEW citation: Md. Code, Est. & Trusts § 4-102 (Who may make a will)",
+  "checked_by": "LINKS2",
+  "checked_status": "NOT CONFIRMED"
  },
  {
   "abbr": "MD",
@@ -1026,13 +1106,15 @@
   "state": "Maryland",
   "section": "Md. Code, Est. & Trusts § 4-103 (Holographic wills — military)",
   "page": "/will-requirements/maryland",
-  "link": null,
+  "link": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=get&section=4-103",
   "duet_checked": null,
   "duet_status": null,
-  "checked_today": null,
-  "verdict": "no-confirmed-row",
-  "note": "No Duet row for this section",
-  "near": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=get&section=4-102"
+  "checked_today": "2026-12-28",
+  "verdict": "use",
+  "note": "",
+  "near": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=get&section=4-102",
+  "checked_by": "LINKS2",
+  "checked_status": "CONFIRMED"
  },
  {
   "abbr": "MD",
@@ -1052,12 +1134,14 @@
   "state": "Maryland",
   "section": "Md. Code, Est. & Trusts § 4-105 (Revocation)",
   "page": "/will-requirements/maryland",
-  "link": null,
+  "link": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=get&section=4-105",
   "duet_checked": null,
   "duet_status": null,
-  "checked_today": null,
-  "verdict": "no-confirmed-row",
-  "note": "No Duet row for this section"
+  "checked_today": "2026-12-28",
+  "verdict": "use",
+  "note": "Section also revokes on marriage followed by a child; page does not say so",
+  "checked_by": "LINKS2",
+  "checked_status": "CONFIRMED"
  },
  {
   "abbr": "MD",
@@ -1067,93 +1151,101 @@
   "link": null,
   "duet_checked": null,
   "duet_status": null,
-  "checked_today": null,
-  "verdict": "no-confirmed-row",
-  "note": "No Duet row for this section"
+  "checked_today": "2026-12-28",
+  "verdict": "wrong-citation",
+  "note": "Section 3-203 answers File Not Found; the elective share is in 3-403. NEW citation: Md. Code, Est. & Trusts § 3-403 (Elective share)",
+  "checked_by": "LINKS2",
+  "checked_status": "NOT CONFIRMED"
  },
  {
   "abbr": "MA",
   "state": "Massachusetts",
   "section": "MGL c. 191 § 15 (Surviving spouse's waiver of will)",
   "page": "/will-requirements/massachusetts",
-  "link": null,
+  "link": "https://malegislature.gov/Laws/GeneralLaws/PartII/TitleII/Chapter191/Section15",
   "duet_checked": null,
   "duet_status": null,
-  "checked_today": null,
-  "verdict": "no-confirmed-row",
-  "note": "No Duet row for this section"
+  "checked_today": "2026-12-28",
+  "verdict": "use",
+  "note": "",
+  "checked_by": "LINKS2",
+  "checked_status": "CONFIRMED"
  },
  {
   "abbr": "MS",
   "state": "Mississippi",
   "section": "Miss. Code § 91-5-1 (Execution of wills; holographic wills; self-proving)",
   "page": "/will-requirements/mississippi",
-  "link": null,
+  "link": "https://www.lexisnexis.com/hottopics/mscode/",
   "duet_checked": null,
   "duet_status": null,
   "checked_today": null,
-  "verdict": "no-confirmed-row",
-  "note": "Duet row for this section is PARTLY CONFIRMED"
+  "verdict": "not-measured",
+  "note": "LINKS2: official code page returns an empty page to a script (before: Duet row for this section is PARTLY CONFIRMED)"
  },
  {
   "abbr": "MS",
   "state": "Mississippi",
   "section": "Miss. Code § 91-5-3 (Revocation)",
   "page": "/will-requirements/mississippi",
-  "link": null,
+  "link": "https://www.lexisnexis.com/hottopics/mscode/",
   "duet_checked": null,
   "duet_status": null,
   "checked_today": null,
-  "verdict": "no-confirmed-row",
-  "note": "No Duet row for this section"
+  "verdict": "not-measured",
+  "note": "LINKS2: official code page returns an empty page to a script"
  },
  {
   "abbr": "MS",
   "state": "Mississippi",
   "section": "Miss. Code § 91-5-15 (Nuncupative wills)",
   "page": "/will-requirements/mississippi",
-  "link": null,
+  "link": "https://www.lexisnexis.com/hottopics/mscode/",
   "duet_checked": null,
   "duet_status": null,
   "checked_today": null,
-  "verdict": "no-confirmed-row",
-  "note": "No Duet row for this section"
+  "verdict": "not-measured",
+  "note": "LINKS2: official code page returns an empty page to a script"
  },
  {
   "abbr": "MS",
   "state": "Mississippi",
   "section": "Miss. Code § 91-1-7 (Descent of property as between husband and wife)",
   "page": "/will-requirements/mississippi",
-  "link": null,
+  "link": "https://www.lexisnexis.com/hottopics/mscode/",
   "duet_checked": null,
   "duet_status": null,
   "checked_today": null,
-  "verdict": "no-confirmed-row",
-  "note": "No Duet row for this section"
+  "verdict": "not-measured",
+  "note": "LINKS2: official code page returns an empty page to a script"
  },
  {
   "abbr": "MO",
   "state": "Missouri",
   "section": "Mo. Rev. Stat. § 474.160 (Elective share)",
   "page": "/will-requirements/missouri",
-  "link": null,
+  "link": "https://revisor.mo.gov/main/OneSection.aspx?section=474.160",
   "duet_checked": null,
   "duet_status": null,
-  "checked_today": null,
-  "verdict": "no-confirmed-row",
-  "note": "No Duet row for this section"
+  "checked_today": "2026-12-28",
+  "verdict": "use",
+  "note": "",
+  "checked_by": "LINKS2",
+  "checked_status": "CONFIRMED"
  },
  {
   "abbr": "MT",
   "state": "Montana",
   "section": "MCA 72-2-521 (Who may make a will)",
   "page": "/will-requirements/montana",
-  "link": null,
+  "link": "https://mca.legmt.gov/bills/mca/title_0720/chapter_0020/part_0050/section_0210/0720-0020-0050-0210.html",
   "duet_checked": null,
   "duet_status": null,
-  "checked_today": null,
-  "verdict": "no-confirmed-row",
-  "note": "No Duet row for this section"
+  "checked_today": "2026-12-28",
+  "verdict": "use",
+  "note": "",
+  "checked_by": "LINKS2",
+  "checked_status": "CONFIRMED"
  },
  {
   "abbr": "MT",
@@ -1186,85 +1278,99 @@
   "state": "Montana",
   "section": "MCA 72-2-527 (Revocation by writing or by act)",
   "page": "/will-requirements/montana",
-  "link": null,
+  "link": "https://mca.legmt.gov/bills/mca/title_0720/chapter_0020/part_0050/section_0270/0720-0020-0050-0270.html",
   "duet_checked": null,
   "duet_status": null,
-  "checked_today": null,
-  "verdict": "no-confirmed-row",
-  "note": "No Duet row for this section"
+  "checked_today": "2026-12-28",
+  "verdict": "use",
+  "note": "",
+  "checked_by": "LINKS2",
+  "checked_status": "CONFIRMED"
  },
  {
   "abbr": "MT",
   "state": "Montana",
   "section": "MCA 72-2-232 (Elective share)",
   "page": "/will-requirements/montana",
-  "link": null,
+  "link": "https://mca.legmt.gov/bills/mca/title_0720/chapter_0020/part_0020/section_0320/0720-0020-0020-0320.html",
   "duet_checked": null,
   "duet_status": null,
-  "checked_today": null,
-  "verdict": "no-confirmed-row",
-  "note": "No Duet row for this section"
+  "checked_today": "2026-12-28",
+  "verdict": "use",
+  "note": "",
+  "checked_by": "LINKS2",
+  "checked_status": "CONFIRMED"
  },
  {
   "abbr": "NE",
   "state": "Nebraska",
   "section": "Neb. Rev. Stat. § 30-2332 (Revocation)",
   "page": "/will-requirements/nebraska",
-  "link": null,
+  "link": "https://nebraskalegislature.gov/laws/statutes.php?statute=30-2332",
   "duet_checked": null,
   "duet_status": null,
-  "checked_today": null,
-  "verdict": "no-confirmed-row",
-  "note": "No Duet row for this section"
+  "checked_today": "2026-12-28",
+  "verdict": "use",
+  "note": "",
+  "checked_by": "LINKS2",
+  "checked_status": "CONFIRMED"
  },
  {
   "abbr": "NE",
   "state": "Nebraska",
   "section": "Neb. Rev. Stat. § 30-2313 (Elective share)",
   "page": "/will-requirements/nebraska",
-  "link": null,
+  "link": "https://nebraskalegislature.gov/laws/statutes.php?statute=30-2313",
   "duet_checked": null,
   "duet_status": null,
-  "checked_today": null,
-  "verdict": "no-confirmed-row",
-  "note": "No Duet row for this section"
+  "checked_today": "2026-12-28",
+  "verdict": "use",
+  "note": "",
+  "checked_by": "LINKS2",
+  "checked_status": "CONFIRMED"
  },
  {
   "abbr": "NH",
   "state": "New Hampshire",
   "section": "RSA 551:16 (Nuncupative wills)",
   "page": "/will-requirements/new-hampshire",
-  "link": null,
+  "link": "https://gc.nh.gov/rsa/html/LVI/551/551-16.htm",
   "duet_checked": null,
   "duet_status": null,
-  "checked_today": null,
-  "verdict": "no-confirmed-row",
-  "note": "No Duet row for this section"
+  "checked_today": "2026-12-28",
+  "verdict": "use",
+  "note": "",
+  "checked_by": "LINKS2",
+  "checked_status": "CONFIRMED"
  },
  {
   "abbr": "NH",
   "state": "New Hampshire",
   "section": "RSA 551:15 (Soldiers and mariners)",
   "page": "/will-requirements/new-hampshire",
-  "link": null,
+  "link": "https://gc.nh.gov/rsa/html/LVI/551/551-15.htm",
   "duet_checked": null,
   "duet_status": null,
-  "checked_today": null,
-  "verdict": "no-confirmed-row",
-  "note": "No Duet row for this section"
+  "checked_today": "2026-12-28",
+  "verdict": "use",
+  "note": "",
+  "checked_by": "LINKS2",
+  "checked_status": "CONFIRMED"
  },
  {
   "abbr": "NJ",
   "state": "New Jersey",
   "section": "N.J.S.A. 3B:3-1 (Who may make a will)",
   "page": "/will-requirements/new-jersey",
-  "link": null,
+  "link": "https://lis.njleg.state.nj.us/nxt/gateway.dll?f=xhitlist&xhitlist_q=%223B%3A3-1%22&xhitlist_x=advanced&xhitlist_s=relevance-weight&xhitlist_mh=99999&xhitlist_d=&xhitlist_hc=%5BXML%5D%5BKwic%2C3000%5D&xhitlist_xsl=xhitlist.xsl&xhitlist_vpc=first&xhitlist_vps=20&xhitlist_sel=title%3Bpath%3Bcontent-type%3Bhome-title%3Bitem-bookmark%3Btitle-path%3Bhit-context&vid=Publish%3A10.1048%2FEnu",
   "duet_checked": null,
   "duet_status": null,
-  "checked_today": null,
-  "verdict": "no-confirmed-row",
-  "note": "No Duet row for this section",
-  "near": "https://lis.njleg.state.nj.us/nxt/gateway.dll?f=xhitlist&xhitlist_q=%223B%3A3-2%22&xhitlist_x=advanced&xhitlist_s=relevance-weight&xhitlist_mh=99999&xhitlist_d=&xhitlist_hc=%5BXML%5D%5BKwic%2C3000%5D&xhitlist_xsl=xhitlist.xsl&xhitlist_vpc=first&xhitlist_vps=20&xhitlist_sel=title%3Bpath%3Bcontent-type%3Bhome-title%3Bitem-bookmark%3Btitle-path%3Bhit-context&vid=Publish%3A10.1048%2FEnu"
+  "checked_today": "2026-12-28",
+  "verdict": "use",
+  "note": "",
+  "near": "https://lis.njleg.state.nj.us/nxt/gateway.dll?f=xhitlist&xhitlist_q=%223B%3A3-2%22&xhitlist_x=advanced&xhitlist_s=relevance-weight&xhitlist_mh=99999&xhitlist_d=&xhitlist_hc=%5BXML%5D%5BKwic%2C3000%5D&xhitlist_xsl=xhitlist.xsl&xhitlist_vpc=first&xhitlist_vps=20&xhitlist_sel=title%3Bpath%3Bcontent-type%3Bhome-title%3Bitem-bookmark%3Btitle-path%3Bhit-context&vid=Publish%3A10.1048%2FEnu",
+  "checked_by": "LINKS2",
+  "checked_status": "CONFIRMED"
  },
  {
   "abbr": "NJ",
@@ -1284,13 +1390,15 @@
   "state": "New Jersey",
   "section": "N.J.S.A. 3B:3-3 (Writings intended as wills)",
   "page": "/will-requirements/new-jersey",
-  "link": null,
+  "link": "https://lis.njleg.state.nj.us/nxt/gateway.dll?f=xhitlist&xhitlist_q=%223B%3A3-3%22&xhitlist_x=advanced&xhitlist_s=relevance-weight&xhitlist_mh=99999&xhitlist_d=&xhitlist_hc=%5BXML%5D%5BKwic%2C3000%5D&xhitlist_xsl=xhitlist.xsl&xhitlist_vpc=first&xhitlist_vps=20&xhitlist_sel=title%3Bpath%3Bcontent-type%3Bhome-title%3Bitem-bookmark%3Btitle-path%3Bhit-context&vid=Publish%3A10.1048%2FEnu",
   "duet_checked": null,
   "duet_status": null,
-  "checked_today": null,
-  "verdict": "no-confirmed-row",
-  "note": "No Duet row for this section",
-  "near": "https://lis.njleg.state.nj.us/nxt/gateway.dll?f=xhitlist&xhitlist_q=%223B%3A3-2%22&xhitlist_x=advanced&xhitlist_s=relevance-weight&xhitlist_mh=99999&xhitlist_d=&xhitlist_hc=%5BXML%5D%5BKwic%2C3000%5D&xhitlist_xsl=xhitlist.xsl&xhitlist_vpc=first&xhitlist_vps=20&xhitlist_sel=title%3Bpath%3Bcontent-type%3Bhome-title%3Bitem-bookmark%3Btitle-path%3Bhit-context&vid=Publish%3A10.1048%2FEnu"
+  "checked_today": "2026-12-28",
+  "verdict": "use",
+  "note": "",
+  "near": "https://lis.njleg.state.nj.us/nxt/gateway.dll?f=xhitlist&xhitlist_q=%223B%3A3-2%22&xhitlist_x=advanced&xhitlist_s=relevance-weight&xhitlist_mh=99999&xhitlist_d=&xhitlist_hc=%5BXML%5D%5BKwic%2C3000%5D&xhitlist_xsl=xhitlist.xsl&xhitlist_vpc=first&xhitlist_vps=20&xhitlist_sel=title%3Bpath%3Bcontent-type%3Bhome-title%3Bitem-bookmark%3Btitle-path%3Bhit-context&vid=Publish%3A10.1048%2FEnu",
+  "checked_by": "LINKS2",
+  "checked_status": "CONFIRMED"
  },
  {
   "abbr": "NJ",
@@ -1323,26 +1431,30 @@
   "state": "New Jersey",
   "section": "N.J.S.A. 3B:3-13 (Revocation)",
   "page": "/will-requirements/new-jersey",
-  "link": null,
+  "link": "https://lis.njleg.state.nj.us/nxt/gateway.dll?f=xhitlist&xhitlist_q=%223B%3A3-13%22&xhitlist_x=advanced&xhitlist_s=relevance-weight&xhitlist_mh=99999&xhitlist_d=&xhitlist_hc=%5BXML%5D%5BKwic%2C3000%5D&xhitlist_xsl=xhitlist.xsl&xhitlist_vpc=first&xhitlist_vps=20&xhitlist_sel=title%3Bpath%3Bcontent-type%3Bhome-title%3Bitem-bookmark%3Btitle-path%3Bhit-context&vid=Publish%3A10.1048%2FEnu",
   "duet_checked": null,
   "duet_status": null,
-  "checked_today": null,
-  "verdict": "no-confirmed-row",
-  "note": "No Duet row for this section",
-  "near": "https://lis.njleg.state.nj.us/nxt/gateway.dll?f=xhitlist&xhitlist_q=%223B%3A3-2%22&xhitlist_x=advanced&xhitlist_s=relevance-weight&xhitlist_mh=99999&xhitlist_d=&xhitlist_hc=%5BXML%5D%5BKwic%2C3000%5D&xhitlist_xsl=xhitlist.xsl&xhitlist_vpc=first&xhitlist_vps=20&xhitlist_sel=title%3Bpath%3Bcontent-type%3Bhome-title%3Bitem-bookmark%3Btitle-path%3Bhit-context&vid=Publish%3A10.1048%2FEnu"
+  "checked_today": "2026-12-28",
+  "verdict": "use",
+  "note": "",
+  "near": "https://lis.njleg.state.nj.us/nxt/gateway.dll?f=xhitlist&xhitlist_q=%223B%3A3-2%22&xhitlist_x=advanced&xhitlist_s=relevance-weight&xhitlist_mh=99999&xhitlist_d=&xhitlist_hc=%5BXML%5D%5BKwic%2C3000%5D&xhitlist_xsl=xhitlist.xsl&xhitlist_vpc=first&xhitlist_vps=20&xhitlist_sel=title%3Bpath%3Bcontent-type%3Bhome-title%3Bitem-bookmark%3Btitle-path%3Bhit-context&vid=Publish%3A10.1048%2FEnu",
+  "checked_by": "LINKS2",
+  "checked_status": "CONFIRMED"
  },
  {
   "abbr": "NJ",
   "state": "New Jersey",
   "section": "N.J.S.A. 3B:8-1 (Elective share)",
   "page": "/will-requirements/new-jersey",
-  "link": null,
+  "link": "https://lis.njleg.state.nj.us/nxt/gateway.dll?f=xhitlist&xhitlist_q=%223B%3A8-1%22&xhitlist_x=advanced&xhitlist_s=relevance-weight&xhitlist_mh=99999&xhitlist_d=&xhitlist_hc=%5BXML%5D%5BKwic%2C3000%5D&xhitlist_xsl=xhitlist.xsl&xhitlist_vpc=first&xhitlist_vps=20&xhitlist_sel=title%3Bpath%3Bcontent-type%3Bhome-title%3Bitem-bookmark%3Btitle-path%3Bhit-context&vid=Publish%3A10.1048%2FEnu",
   "duet_checked": null,
   "duet_status": null,
-  "checked_today": null,
-  "verdict": "no-confirmed-row",
-  "note": "No Duet row for this section",
-  "near": "https://lis.njleg.state.nj.us/nxt/gateway.dll?f=xhitlist&xhitlist_q=%223B%3A3-2%22&xhitlist_x=advanced&xhitlist_s=relevance-weight&xhitlist_mh=99999&xhitlist_d=&xhitlist_hc=%5BXML%5D%5BKwic%2C3000%5D&xhitlist_xsl=xhitlist.xsl&xhitlist_vpc=first&xhitlist_vps=20&xhitlist_sel=title%3Bpath%3Bcontent-type%3Bhome-title%3Bitem-bookmark%3Btitle-path%3Bhit-context&vid=Publish%3A10.1048%2FEnu"
+  "checked_today": "2026-12-28",
+  "verdict": "use",
+  "note": "",
+  "near": "https://lis.njleg.state.nj.us/nxt/gateway.dll?f=xhitlist&xhitlist_q=%223B%3A3-2%22&xhitlist_x=advanced&xhitlist_s=relevance-weight&xhitlist_mh=99999&xhitlist_d=&xhitlist_hc=%5BXML%5D%5BKwic%2C3000%5D&xhitlist_xsl=xhitlist.xsl&xhitlist_vpc=first&xhitlist_vps=20&xhitlist_sel=title%3Bpath%3Bcontent-type%3Bhome-title%3Bitem-bookmark%3Btitle-path%3Bhit-context&vid=Publish%3A10.1048%2FEnu",
+  "checked_by": "LINKS2",
+  "checked_status": "CONFIRMED"
  },
  {
   "abbr": "NM",
@@ -1353,8 +1465,8 @@
   "duet_checked": null,
   "duet_status": null,
   "checked_today": null,
-  "verdict": "no-confirmed-row",
-  "note": "No Duet row for this section"
+  "verdict": "not-measured",
+  "note": "LINKS2: nmonesource.com answered 403 earlier today; not retried"
  },
  {
   "abbr": "NM",
@@ -1366,7 +1478,7 @@
   "duet_status": "CONFIRMED",
   "checked_today": null,
   "verdict": "not-measured",
-  "note": "nmonesource.com answered 403",
+  "note": "LINKS2: nmonesource.com answered 403 earlier today; not retried (before: nmonesource.com answered 403)",
   "duet_topic": "Signing"
  },
  {
@@ -1379,7 +1491,7 @@
   "duet_status": "CONFIRMED",
   "checked_today": null,
   "verdict": "not-measured",
-  "note": "nmonesource.com answered 403",
+  "note": "LINKS2: nmonesource.com answered 403 earlier today; not retried (before: nmonesource.com answered 403)",
   "duet_topic": "Self-proving"
  },
  {
@@ -1391,8 +1503,8 @@
   "duet_checked": null,
   "duet_status": null,
   "checked_today": null,
-  "verdict": "no-confirmed-row",
-  "note": "No Duet row for this section"
+  "verdict": "not-measured",
+  "note": "LINKS2: nmonesource.com answered 403 earlier today; not retried"
  },
  {
   "abbr": "NM",
@@ -1403,8 +1515,8 @@
   "duet_checked": null,
   "duet_status": null,
   "checked_today": null,
-  "verdict": "no-confirmed-row",
-  "note": "No Duet row for this section"
+  "verdict": "not-measured",
+  "note": "LINKS2: nmonesource.com answered 403 earlier today; not retried"
  },
  {
   "abbr": "NY",
@@ -1415,8 +1527,8 @@
   "duet_checked": null,
   "duet_status": null,
   "checked_today": null,
-  "verdict": "no-confirmed-row",
-  "note": "No Duet row for this section"
+  "verdict": "not-measured",
+  "note": "LINKS2: New York official site refuses this Mac; not opened"
  },
  {
   "abbr": "NY",
@@ -1428,7 +1540,7 @@
   "duet_status": "CONFIRMED",
   "checked_today": null,
   "verdict": "not-measured",
-  "note": "New York official site refuses this Mac; left to Nick (not opened)",
+  "note": "LINKS2: New York official site refuses this Mac; not opened (before: New York official site refuses this Mac; left to Nick (not opened))",
   "duet_topic": "Signing"
  },
  {
@@ -1440,8 +1552,8 @@
   "duet_checked": null,
   "duet_status": null,
   "checked_today": null,
-  "verdict": "no-confirmed-row",
-  "note": "No Duet row for this section"
+  "verdict": "not-measured",
+  "note": "LINKS2: New York official site refuses this Mac; not opened"
  },
  {
   "abbr": "NY",
@@ -1453,7 +1565,7 @@
   "duet_status": "CONFIRMED",
   "checked_today": null,
   "verdict": "not-measured",
-  "note": "New York official site refuses this Mac; left to Nick (not opened)",
+  "note": "LINKS2: New York official site refuses this Mac; not opened (before: New York official site refuses this Mac; left to Nick (not opened))",
   "duet_topic": "Interested witness"
  },
  {
@@ -1465,8 +1577,8 @@
   "duet_checked": null,
   "duet_status": null,
   "checked_today": null,
-  "verdict": "no-confirmed-row",
-  "note": "No Duet row for this section"
+  "verdict": "not-measured",
+  "note": "LINKS2: New York official site refuses this Mac; not opened"
  },
  {
   "abbr": "NY",
@@ -1477,8 +1589,8 @@
   "duet_checked": null,
   "duet_status": null,
   "checked_today": null,
-  "verdict": "no-confirmed-row",
-  "note": "No Duet row for this section"
+  "verdict": "not-measured",
+  "note": "LINKS2: New York official site refuses this Mac; not opened"
  },
  {
   "abbr": "NY",
@@ -1490,7 +1602,7 @@
   "duet_status": "CONFIRMED",
   "checked_today": null,
   "verdict": "not-measured",
-  "note": "New York official site refuses this Mac; left to Nick (not opened)",
+  "note": "LINKS2: New York official site refuses this Mac; not opened (before: New York official site refuses this Mac; left to Nick (not opened))",
   "duet_topic": "Self-proving"
  },
  {
@@ -1511,13 +1623,15 @@
   "state": "North Dakota",
   "section": "NDCC § 30.1-08-01 (Who may make a will)",
   "page": "/will-requirements/north-dakota",
-  "link": null,
+  "link": "https://ndlegis.gov/cencode/t30-1c08.pdf",
   "duet_checked": null,
   "duet_status": null,
-  "checked_today": null,
-  "verdict": "no-confirmed-row",
-  "note": "No Duet row for this section",
-  "near": "https://ndlegis.gov/cencode/t30-1c08.pdf"
+  "checked_today": "2026-12-28",
+  "verdict": "use",
+  "note": "",
+  "near": "https://ndlegis.gov/cencode/t30-1c08.pdf",
+  "checked_by": "LINKS2",
+  "checked_status": "CONFIRMED"
  },
  {
   "abbr": "ND",
@@ -1563,49 +1677,55 @@
   "state": "North Dakota",
   "section": "NDCC § 30.1-08-07 (Revocation)",
   "page": "/will-requirements/north-dakota",
-  "link": null,
+  "link": "https://ndlegis.gov/cencode/t30-1c08.pdf",
   "duet_checked": null,
   "duet_status": null,
-  "checked_today": null,
-  "verdict": "no-confirmed-row",
-  "note": "No Duet row for this section",
-  "near": "https://ndlegis.gov/cencode/t30-1c08.pdf"
+  "checked_today": "2026-12-28",
+  "verdict": "use",
+  "note": "",
+  "near": "https://ndlegis.gov/cencode/t30-1c08.pdf",
+  "checked_by": "LINKS2",
+  "checked_status": "CONFIRMED"
  },
  {
   "abbr": "ND",
   "state": "North Dakota",
   "section": "NDCC Ch. 30.1-37 (Electronic wills)",
   "page": "/will-requirements/north-dakota",
-  "link": null,
+  "link": "https://ndlegis.gov/cencode/t30-1c37.pdf",
   "duet_checked": null,
   "duet_status": null,
-  "checked_today": null,
-  "verdict": "no-confirmed-row",
-  "note": "No Duet row for this section"
+  "checked_today": "2026-12-28",
+  "verdict": "use",
+  "note": "",
+  "checked_by": "LINKS2",
+  "checked_status": "CONFIRMED"
  },
  {
   "abbr": "ND",
   "state": "North Dakota",
   "section": "NDCC § 30.1-05-01 (Elective share)",
   "page": "/will-requirements/north-dakota",
-  "link": null,
+  "link": "https://ndlegis.gov/cencode/t30-1c05.pdf",
   "duet_checked": null,
   "duet_status": null,
-  "checked_today": null,
-  "verdict": "no-confirmed-row",
-  "note": "No Duet row for this section"
+  "checked_today": "2026-12-28",
+  "verdict": "use",
+  "note": "",
+  "checked_by": "LINKS2",
+  "checked_status": "CONFIRMED"
  },
  {
   "abbr": "OK",
   "state": "Oklahoma",
   "section": "84 Okla. Stat. § 41 (Who may make a will)",
   "page": "/will-requirements/oklahoma",
-  "link": null,
+  "link": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os84.pdf",
   "duet_checked": null,
   "duet_status": null,
   "checked_today": null,
-  "verdict": "no-confirmed-row",
-  "note": "No Duet row for this section"
+  "verdict": "not-measured",
+  "note": "LINKS2: oklegislature.gov robots.txt disallows all robots; a person must open it"
  },
  {
   "abbr": "OK",
@@ -1638,24 +1758,24 @@
   "state": "Oklahoma",
   "section": "84 Okla. Stat. § 46 (Nuncupative wills)",
   "page": "/will-requirements/oklahoma",
-  "link": null,
+  "link": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os84.pdf",
   "duet_checked": null,
   "duet_status": null,
   "checked_today": null,
-  "verdict": "no-confirmed-row",
-  "note": "No Duet row for this section"
+  "verdict": "not-measured",
+  "note": "LINKS2: oklegislature.gov robots.txt disallows all robots; a person must open it"
  },
  {
   "abbr": "OK",
   "state": "Oklahoma",
   "section": "84 Okla. Stat. § 101 (Revocation)",
   "page": "/will-requirements/oklahoma",
-  "link": null,
+  "link": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os84.pdf",
   "duet_checked": null,
   "duet_status": null,
   "checked_today": null,
-  "verdict": "no-confirmed-row",
-  "note": "No Duet row for this section"
+  "verdict": "not-measured",
+  "note": "LINKS2: oklegislature.gov robots.txt disallows all robots; a person must open it"
  },
  {
   "abbr": "OK",
@@ -1675,48 +1795,54 @@
   "state": "Oklahoma",
   "section": "84 Okla. Stat. § 44 (Elective share)",
   "page": "/will-requirements/oklahoma",
-  "link": null,
+  "link": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os84.pdf",
   "duet_checked": null,
   "duet_status": null,
   "checked_today": null,
-  "verdict": "no-confirmed-row",
-  "note": "No Duet row for this section"
+  "verdict": "not-measured",
+  "note": "LINKS2: oklegislature.gov robots.txt disallows all robots; a person must open it"
  },
  {
   "abbr": "OR",
   "state": "Oregon",
   "section": "ORS 114.600-114.725 (Elective share)",
   "page": "/will-requirements/oregon",
-  "link": null,
+  "link": "https://www.oregonlegislature.gov/bills_laws/ors/ors114.html",
   "duet_checked": null,
   "duet_status": null,
-  "checked_today": null,
-  "verdict": "no-confirmed-row",
-  "note": "No Duet row for this section"
+  "checked_today": "2026-12-28",
+  "verdict": "use",
+  "note": "",
+  "checked_by": "LINKS2",
+  "checked_status": "CONFIRMED"
  },
  {
   "abbr": "RI",
   "state": "Rhode Island",
   "section": "R.I. Gen. Laws § 33-5-6 (Persons in military service — Sailors)",
   "page": "/will-requirements/rhode-island",
-  "link": null,
+  "link": "https://webserver.rilegislature.gov/Statutes/TITLE33/33-5/33-5-6.htm",
   "duet_checked": null,
   "duet_status": null,
-  "checked_today": null,
-  "verdict": "no-confirmed-row",
-  "note": "No Duet row for this section"
+  "checked_today": "2026-12-28",
+  "verdict": "use",
+  "note": "",
+  "checked_by": "LINKS2",
+  "checked_status": "CONFIRMED"
  },
  {
   "abbr": "RI",
   "state": "Rhode Island",
   "section": "R.I. Gen. Laws § 33-5-10 (Revocation)",
   "page": "/will-requirements/rhode-island",
-  "link": null,
+  "link": "https://webserver.rilegislature.gov/Statutes/TITLE33/33-5/33-5-10.htm",
   "duet_checked": null,
   "duet_status": null,
-  "checked_today": null,
-  "verdict": "no-confirmed-row",
-  "note": "No Duet row for this section"
+  "checked_today": "2026-12-28",
+  "verdict": "use",
+  "note": "",
+  "checked_by": "LINKS2",
+  "checked_status": "CONFIRMED"
  },
  {
   "abbr": "RI",
@@ -1736,25 +1862,29 @@
   "state": "Rhode Island",
   "section": "R.I. Gen. Laws §§ 33-25-1, 33-25-2, 33-25-4 (Dower and curtesy abolished; life estate to surviving spouse)",
   "page": "/will-requirements/rhode-island",
-  "link": null,
+  "link": "https://webserver.rilegislature.gov/Statutes/TITLE33/33-25/33-25-2.htm",
   "duet_checked": null,
   "duet_status": null,
-  "checked_today": null,
-  "verdict": "no-confirmed-row",
-  "note": "No Duet row for this section"
+  "checked_today": "2026-12-28",
+  "verdict": "use",
+  "note": "33-25-1, -2 and -4 each read; link is the life-estate section",
+  "checked_by": "LINKS2",
+  "checked_status": "CONFIRMED"
  },
  {
   "abbr": "SC",
   "state": "South Carolina",
   "section": "S.C. Code § 62-2-501 (Who may make a will)",
   "page": "/will-requirements/south-carolina",
-  "link": null,
+  "link": "https://www.scstatehouse.gov/code/t62c002.php",
   "duet_checked": null,
   "duet_status": null,
-  "checked_today": null,
-  "verdict": "no-confirmed-row",
-  "note": "No Duet row for this section",
-  "near": "https://www.scstatehouse.gov/code/t62c002"
+  "checked_today": "2026-12-28",
+  "verdict": "use",
+  "note": "",
+  "near": "https://www.scstatehouse.gov/code/t62c002",
+  "checked_by": "LINKS2",
+  "checked_status": "CONFIRMED"
  },
  {
   "abbr": "SC",
@@ -1800,38 +1930,44 @@
   "state": "South Carolina",
   "section": "S.C. Code § 62-2-506 (Revocation)",
   "page": "/will-requirements/south-carolina",
-  "link": null,
+  "link": "https://www.scstatehouse.gov/code/t62c002.php",
   "duet_checked": null,
   "duet_status": null,
-  "checked_today": null,
-  "verdict": "no-confirmed-row",
-  "note": "No Duet row for this section",
-  "near": "https://www.scstatehouse.gov/code/t62c002"
+  "checked_today": "2026-12-28",
+  "verdict": "use",
+  "note": "",
+  "near": "https://www.scstatehouse.gov/code/t62c002",
+  "checked_by": "LINKS2",
+  "checked_status": "CONFIRMED"
  },
  {
   "abbr": "SC",
   "state": "South Carolina",
   "section": "S.C. Code § 62-2-201 (Elective share)",
   "page": "/will-requirements/south-carolina",
-  "link": null,
+  "link": "https://www.scstatehouse.gov/code/t62c002.php",
   "duet_checked": null,
   "duet_status": null,
-  "checked_today": null,
-  "verdict": "no-confirmed-row",
-  "note": "No Duet row for this section",
-  "near": "https://www.scstatehouse.gov/code/t62c002"
+  "checked_today": "2026-12-28",
+  "verdict": "use",
+  "note": "",
+  "near": "https://www.scstatehouse.gov/code/t62c002",
+  "checked_by": "LINKS2",
+  "checked_status": "CONFIRMED"
  },
  {
   "abbr": "SD",
   "state": "South Dakota",
   "section": "SDCL § 29A-2-501 (Who may make a will)",
   "page": "/will-requirements/south-dakota",
-  "link": null,
+  "link": "https://sdlegislature.gov/Statutes/29A-2-501",
   "duet_checked": null,
   "duet_status": null,
-  "checked_today": null,
-  "verdict": "no-confirmed-row",
-  "note": "No Duet row for this section"
+  "checked_today": "2026-12-28",
+  "verdict": "use",
+  "note": "Text read from the same site at /api/Statutes/",
+  "checked_by": "LINKS2",
+  "checked_status": "CONFIRMED"
  },
  {
   "abbr": "SD",
@@ -1877,120 +2013,126 @@
   "state": "South Dakota",
   "section": "SDCL § 29A-2-507 (Revocation)",
   "page": "/will-requirements/south-dakota",
-  "link": null,
+  "link": "https://sdlegislature.gov/Statutes/29A-2-507",
   "duet_checked": null,
   "duet_status": null,
-  "checked_today": null,
-  "verdict": "no-confirmed-row",
-  "note": "No Duet row for this section"
+  "checked_today": "2026-12-28",
+  "verdict": "use",
+  "note": "Text read from the same site at /api/Statutes/",
+  "checked_by": "LINKS2",
+  "checked_status": "CONFIRMED"
  },
  {
   "abbr": "SD",
   "state": "South Dakota",
   "section": "SDCL § 29A-2-202 (Elective share)",
   "page": "/will-requirements/south-dakota",
-  "link": null,
+  "link": "https://sdlegislature.gov/Statutes/29A-2-202",
   "duet_checked": null,
   "duet_status": null,
-  "checked_today": null,
-  "verdict": "no-confirmed-row",
-  "note": "No Duet row for this section"
+  "checked_today": "2026-12-28",
+  "verdict": "use",
+  "note": "Text read from the same site at /api/Statutes/",
+  "checked_by": "LINKS2",
+  "checked_status": "CONFIRMED"
  },
  {
   "abbr": "TN",
   "state": "Tennessee",
   "section": "Tenn. Code § 32-1-102 (Who may make a will)",
   "page": "/will-requirements/tennessee",
-  "link": null,
+  "link": "https://www.lexisnexis.com/hottopics/tncode/",
   "duet_checked": null,
   "duet_status": null,
   "checked_today": null,
-  "verdict": "no-confirmed-row",
-  "note": "No Duet row for this section"
+  "verdict": "not-measured",
+  "note": "LINKS2: official code page returns an empty page to a script"
  },
  {
   "abbr": "TN",
   "state": "Tennessee",
   "section": "Tenn. Code § 32-1-104 (Execution of attested wills)",
   "page": "/will-requirements/tennessee",
-  "link": null,
+  "link": "https://www.lexisnexis.com/hottopics/tncode/",
   "duet_checked": null,
   "duet_status": null,
   "checked_today": null,
-  "verdict": "no-confirmed-row",
-  "note": "Duet row for this section is PARTLY CONFIRMED"
+  "verdict": "not-measured",
+  "note": "LINKS2: official code page returns an empty page to a script (before: Duet row for this section is PARTLY CONFIRMED)"
  },
  {
   "abbr": "TN",
   "state": "Tennessee",
   "section": "Tenn. Code § 32-1-105 (Holographic wills)",
   "page": "/will-requirements/tennessee",
-  "link": null,
+  "link": "https://www.lexisnexis.com/hottopics/tncode/",
   "duet_checked": null,
   "duet_status": null,
   "checked_today": null,
-  "verdict": "no-confirmed-row",
-  "note": "Duet row for this section is PARTLY CONFIRMED"
+  "verdict": "not-measured",
+  "note": "LINKS2: official code page returns an empty page to a script (before: Duet row for this section is PARTLY CONFIRMED)"
  },
  {
   "abbr": "TN",
   "state": "Tennessee",
   "section": "Tenn. Code § 32-1-106 (Nuncupative wills)",
   "page": "/will-requirements/tennessee",
-  "link": null,
+  "link": "https://www.lexisnexis.com/hottopics/tncode/",
   "duet_checked": null,
   "duet_status": null,
   "checked_today": null,
-  "verdict": "no-confirmed-row",
-  "note": "No Duet row for this section"
+  "verdict": "not-measured",
+  "note": "LINKS2: official code page returns an empty page to a script"
  },
  {
   "abbr": "TN",
   "state": "Tennessee",
   "section": "Tenn. Code § 32-1-201 (Revocation)",
   "page": "/will-requirements/tennessee",
-  "link": null,
+  "link": "https://www.lexisnexis.com/hottopics/tncode/",
   "duet_checked": null,
   "duet_status": null,
   "checked_today": null,
-  "verdict": "no-confirmed-row",
-  "note": "No Duet row for this section"
+  "verdict": "not-measured",
+  "note": "LINKS2: official code page returns an empty page to a script"
  },
  {
   "abbr": "TN",
   "state": "Tennessee",
   "section": "Tenn. Code § 32-2-110 (Self-proved wills)",
   "page": "/will-requirements/tennessee",
-  "link": null,
+  "link": "https://www.lexisnexis.com/hottopics/tncode/",
   "duet_checked": null,
   "duet_status": null,
   "checked_today": null,
-  "verdict": "no-confirmed-row",
-  "note": "Duet row for this section is PARTLY CONFIRMED"
+  "verdict": "not-measured",
+  "note": "LINKS2: official code page returns an empty page to a script (before: Duet row for this section is PARTLY CONFIRMED)"
  },
  {
   "abbr": "TN",
   "state": "Tennessee",
   "section": "Tenn. Code § 31-4-101 (Elective share)",
   "page": "/will-requirements/tennessee",
-  "link": null,
+  "link": "https://www.lexisnexis.com/hottopics/tncode/",
   "duet_checked": null,
   "duet_status": null,
   "checked_today": null,
-  "verdict": "no-confirmed-row",
-  "note": "No Duet row for this section"
+  "verdict": "not-measured",
+  "note": "LINKS2: official code page returns an empty page to a script"
  },
  {
   "abbr": "TX",
   "state": "Texas",
   "section": "Tex. Est. Code 251.001 (Who may make a will)",
   "page": "/will-requirements/texas",
-  "link": null,
+  "link": "https://statutes.capitol.texas.gov/?tab=2&code=ES&chapter=ES.251&artSec=251.001",
   "duet_checked": null,
   "duet_status": null,
-  "checked_today": null,
-  "verdict": "no-confirmed-row",
-  "note": "No Duet row for this section"
+  "checked_today": "2026-12-28",
+  "verdict": "use",
+  "note": "Read in a browser",
+  "checked_by": "LINKS2",
+  "checked_status": "CONFIRMED"
  },
  {
   "abbr": "TX",
@@ -2036,24 +2178,28 @@
   "state": "Texas",
   "section": "Tex. Est. Code 251.1045 (Simultaneous execution, attestation, and self-proving)",
   "page": "/will-requirements/texas",
-  "link": null,
+  "link": "https://statutes.capitol.texas.gov/?tab=2&code=ES&chapter=ES.251&artSec=251.1045",
   "duet_checked": null,
   "duet_status": null,
-  "checked_today": null,
-  "verdict": "no-confirmed-row",
-  "note": "No Duet row for this section"
+  "checked_today": "2026-12-28",
+  "verdict": "use",
+  "note": "Read in a browser",
+  "checked_by": "LINKS2",
+  "checked_status": "CONFIRMED"
  },
  {
   "abbr": "TX",
   "state": "Texas",
   "section": "Tex. Est. Code 253.002 (Revocation)",
   "page": "/will-requirements/texas",
-  "link": null,
+  "link": "https://statutes.capitol.texas.gov/?tab=2&code=ES&chapter=ES.253&artSec=253.002",
   "duet_checked": null,
   "duet_status": null,
-  "checked_today": null,
-  "verdict": "no-confirmed-row",
-  "note": "No Duet row for this section"
+  "checked_today": "2026-12-28",
+  "verdict": "use",
+  "note": "Read in a browser",
+  "checked_by": "LINKS2",
+  "checked_status": "CONFIRMED"
  },
  {
   "abbr": "TX",
@@ -2073,48 +2219,56 @@
   "state": "Utah",
   "section": "Utah Code 75-2-507 (Revocation by writing or by act)",
   "page": "/will-requirements/utah",
-  "link": null,
+  "link": "https://le.utah.gov/xcode/Title75/Chapter2/75-2-S507.html",
   "duet_checked": null,
   "duet_status": null,
-  "checked_today": null,
-  "verdict": "no-confirmed-row",
-  "note": "No Duet row for this section"
+  "checked_today": "2026-12-28",
+  "verdict": "use",
+  "note": "",
+  "checked_by": "LINKS2",
+  "checked_status": "CONFIRMED"
  },
  {
   "abbr": "UT",
   "state": "Utah",
   "section": "Utah Code 75-2-1401 et seq. (Uniform Electronic Wills Act)",
   "page": "/will-requirements/utah",
-  "link": null,
+  "link": "https://le.utah.gov/xcode/Title75/Chapter2/75-2-S1405.html",
   "duet_checked": null,
   "duet_status": null,
-  "checked_today": null,
-  "verdict": "no-confirmed-row",
-  "note": "No Duet row for this section"
+  "checked_today": "2026-12-28",
+  "verdict": "use",
+  "note": "Link is the execution section 75-2-1405, the rule the page describes",
+  "checked_by": "LINKS2",
+  "checked_status": "CONFIRMED"
  },
  {
   "abbr": "VT",
   "state": "Vermont",
   "section": "14 V.S.A. § 319 (Waiver of will)",
   "page": "/will-requirements/vermont",
-  "link": null,
+  "link": "https://legislature.vermont.gov/statutes/section/14/042/00319",
   "duet_checked": null,
   "duet_status": null,
-  "checked_today": null,
-  "verdict": "no-confirmed-row",
-  "note": "No Duet row for this section"
+  "checked_today": "2026-12-28",
+  "verdict": "use",
+  "note": "",
+  "checked_by": "LINKS2",
+  "checked_status": "CONFIRMED"
  },
  {
   "abbr": "WV",
   "state": "West Virginia",
   "section": "W. Va. Code § 41-1-1 (Who may make a will)",
   "page": "/will-requirements/west-virginia",
-  "link": null,
+  "link": "https://code.wvlegislature.gov/41-1-1/",
   "duet_checked": null,
   "duet_status": null,
-  "checked_today": null,
-  "verdict": "no-confirmed-row",
-  "note": "No Duet row for this section"
+  "checked_today": "2026-12-28",
+  "verdict": "use",
+  "note": "The age limit itself is in 41-1-2",
+  "checked_by": "LINKS2",
+  "checked_status": "CONFIRMED"
  },
  {
   "abbr": "WV",
@@ -2134,24 +2288,28 @@
   "state": "West Virginia",
   "section": "W. Va. Code § 41-1-5 (Nuncupative wills)",
   "page": "/will-requirements/west-virginia",
-  "link": null,
+  "link": "https://code.wvlegislature.gov/41-1-5/",
   "duet_checked": null,
   "duet_status": null,
-  "checked_today": null,
-  "verdict": "no-confirmed-row",
-  "note": "No Duet row for this section"
+  "checked_today": "2026-12-28",
+  "verdict": "use",
+  "note": "",
+  "checked_by": "LINKS2",
+  "checked_status": "CONFIRMED"
  },
  {
   "abbr": "WV",
   "state": "West Virginia",
   "section": "W. Va. Code § 41-1-7 (Revocation)",
   "page": "/will-requirements/west-virginia",
-  "link": null,
+  "link": "https://code.wvlegislature.gov/41-1-7/",
   "duet_checked": null,
   "duet_status": null,
-  "checked_today": null,
-  "verdict": "no-confirmed-row",
-  "note": "No Duet row for this section"
+  "checked_today": "2026-12-28",
+  "verdict": "use",
+  "note": "",
+  "checked_by": "LINKS2",
+  "checked_status": "CONFIRMED"
  },
  {
   "abbr": "WV",
@@ -2171,12 +2329,14 @@
   "state": "West Virginia",
   "section": "W. Va. Code § 42-3-1 (Elective share)",
   "page": "/will-requirements/west-virginia",
-  "link": null,
+  "link": "https://code.wvlegislature.gov/42-3-1/",
   "duet_checked": null,
   "duet_status": null,
-  "checked_today": null,
-  "verdict": "no-confirmed-row",
-  "note": "No Duet row for this section"
+  "checked_today": "2026-12-28",
+  "verdict": "use",
+  "note": "",
+  "checked_by": "LINKS2",
+  "checked_status": "CONFIRMED"
  },
  {
   "abbr": "WI",
@@ -2222,25 +2382,29 @@
   "state": "Wisconsin",
   "section": "Wis. Stat. Ch. 766 (Marital Property Act)",
   "page": "/will-requirements/wisconsin",
-  "link": null,
+  "link": "https://docs.legis.wisconsin.gov/document/statutes/766.001",
   "duet_checked": null,
   "duet_status": null,
-  "checked_today": null,
-  "verdict": "no-confirmed-row",
-  "note": "No Duet row for this section"
+  "checked_today": "2026-12-28",
+  "verdict": "use",
+  "note": "",
+  "checked_by": "LINKS2",
+  "checked_status": "CONFIRMED"
  },
  {
   "abbr": "WY",
   "state": "Wyoming",
   "section": "Wyo. Stat. 2-6-101 (Who may make a will)",
   "page": "/will-requirements/wyoming",
-  "link": null,
+  "link": "https://wyoleg.gov/statutes/compress/title02.pdf",
   "duet_checked": null,
   "duet_status": null,
-  "checked_today": null,
-  "verdict": "no-confirmed-row",
-  "note": "No Duet row for this section",
-  "near": "https://wyoleg.gov/statutes/compress/title02.pdf"
+  "checked_today": "2026-12-28",
+  "verdict": "use",
+  "note": "Section says legal age; it does not itself say 18",
+  "near": "https://wyoleg.gov/statutes/compress/title02.pdf",
+  "checked_by": "LINKS2",
+  "checked_status": "CONFIRMED"
  },
  {
   "abbr": "WY",
@@ -2286,12 +2450,14 @@
   "state": "Wyoming",
   "section": "Wyo. Stat. 2-6-117 (Revocation by writing or by act)",
   "page": "/will-requirements/wyoming",
-  "link": null,
+  "link": "https://wyoleg.gov/statutes/compress/title02.pdf",
   "duet_checked": null,
   "duet_status": null,
-  "checked_today": null,
-  "verdict": "no-confirmed-row",
-  "note": "No Duet row for this section",
-  "near": "https://wyoleg.gov/statutes/compress/title02.pdf"
+  "checked_today": "2026-12-28",
+  "verdict": "use",
+  "note": "",
+  "near": "https://wyoleg.gov/statutes/compress/title02.pdf",
+  "checked_by": "LINKS2",
+  "checked_status": "CONFIRMED"
  }
 ]

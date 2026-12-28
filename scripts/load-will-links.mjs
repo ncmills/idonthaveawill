@@ -2,7 +2,8 @@
 /**
  * load-will-links.mjs — put checked official-statute links into the state data.
  *
- * Input rows (docs/DUETLAW1/matches.json): { abbr, section, link, verdict, duet_status, checked_today }.
+ * Input rows (docs/DUETLAW1/matches.json): { abbr, section, link, verdict, duet_status, checked_status, checked_today }.
+ * CONFIRMED is either Duet's (duet_status) or our own reading of the official page (checked_status, checked_by).
  * Only verdict "use" + CONFIRMED + an https link is loaded. Key: state + citation, so a second load adds
  * nothing. A changed link keeps the old one in `history`. A state whose citations are all linked loses
  * sourcePendingSince. A dated copy of the data file is written before any change.
@@ -31,7 +32,7 @@ const refused = [];
 for (const r of rows) {
   if (r.verdict !== "use") continue;
   const why = !/^https:\/\/\S+$/.test(r.link ?? "") ? "no source link"
-    : r.duet_status !== "CONFIRMED" ? "not CONFIRMED"
+    : r.duet_status !== "CONFIRMED" && r.checked_status !== "CONFIRMED" ? "not CONFIRMED"
     : !r.checked_today ? "no check date"
     : !byState.get(r.abbr)?.statute_citations.includes(r.section) ? "no such citation on the site"
     : null;

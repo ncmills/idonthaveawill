@@ -64,6 +64,20 @@ test("a second load adds nothing; a changed link keeps the old one; the backup r
   assert.deepEqual(s[0].history, [{ url: "https://law.example.gov/1", checked: "2026-12-28", replaced: "2027-01-02" }]);
 });
 
+test("a row we checked against the official page ourselves loads without a Duet row, and says so", () => {
+  const f = fixture(
+    [state("AA", ["S 1", "S 2"])],
+    [
+      row("AA", "S 1", "https://law.example.gov/1", { duet_status: null, duet_checked: null, checked_status: "CONFIRMED", checked_by: "LINKS2" }),
+      row("AA", "S 2", "https://law.example.gov/2", { duet_status: null, checked_status: "PARTLY CONFIRMED", checked_by: "LINKS2" }),
+    ],
+  );
+  const r = f.run();
+  assert.equal(r.status, 0, r.stderr);
+  assert.match(r.stdout, /added 1, .*refused 1/);
+  assert.deepEqual(f.read()[0].statute_sources.map((s: { citation: string }) => s.citation), ["S 1"]);
+});
+
 test("--verify fails when a loaded cell differs from its file", () => {
   const f = fixture([state("AA", ["S 1", "S 2"])], [row("AA", "S 1", "https://law.example.gov/1")]);
   f.run();
