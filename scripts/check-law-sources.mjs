@@ -6,7 +6,10 @@
  * carries a `checked` date. It reports and holds for review; it never edits law data.
  *   unchanged / NEW / CHANGED / FAILED (not fetched) / CANNOT READ (section number not in the text) / BY HAND
  * Exit 1 when a page CHANGED or a script-checkable page could not be fetched.
- *   node scripts/check-law-sources.mjs [--update] [--sources f] [--states f] [--baseline f]
+ *   node scripts/check-law-sources.mjs [--update] [--sources f] [--states f] [--baseline f] [--mac f] [--today YYYY-MM-DD]
+ * LAWWATCH1: pages in data/law-read-from-mac.json refuse or time out on GitHub's runners but answer the Mac.
+ * On a runner (GITHUB_ACTIONS=true) they are listed as READ FROM THE MAC and not fetched, so they cannot fail the job.
+ * In January, any address that names an earlier year is listed as YEAR-FIXED (a flag, never a failure).
  */
 import { readFileSync, writeFileSync, existsSync } from "node:fs";
 import { createHash } from "node:crypto";
@@ -22,6 +25,11 @@ const read = (f) => JSON.parse(readFileSync(f, "utf8"));
 const baselineFile = arg("--baseline", join(root, "data/law-sources-seen.json"));
 const seen = existsSync(baselineFile) ? read(baselineFile) : {};
 const sources = read(arg("--sources", join(root, "data/law-sources.json")));
+const macFile = arg("--mac", join(root, "data/law-read-from-mac.json"));
+const macOnly = new Set(existsSync(macFile) ? read(macFile) : []);
+const onRunner = process.env.GITHUB_ACTIONS === "true";
+const today = arg("--today", new Date().toISOString().slice(0, 10));
+const yearNow = Number(today.slice(0, 4));
 
 for (const st of read(arg("--states", join(root, "data/states/all_states.json")))) {
   for (const s of st.statute_sources ?? []) {
@@ -55,6 +63,14 @@ const sha = (body) => createHash("sha256").update(body).digest("hex");
 let bad = 0;
 const flags = [];
 for (const s of sources) {
+  if (onRunner && macOnly.has(s.url)) {
+    flags.push(`READ FROM THE MAC ${s.id}: not fetched on the runner, which GitHub's computers cannot reach; the Mac reads it. ${s.url}`);
+    continue;
+  }
+  if (today.slice(5, 7) === "01") {
+    const old = (s.url.match(/(?<!\d)20\d{2}(?!\d)/g) ?? []).find((y) => Number(y) < yearNow);
+    if (old) flags.push(`YEAR-FIXED ${s.id}: the address names ${old}; check by hand whether a newer edition is out. ${s.url}`);
+  }
   if (s.script === "no") { flags.push(`BY HAND ${s.id}: a script cannot check this. ${s.url}`); continue; }
   const part = s.script === "partly" ? " (script checks this only partly)" : "";
   const r = await get(s.url);
