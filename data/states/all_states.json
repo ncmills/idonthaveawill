@@ -55,7 +55,6 @@
       "Ala. Code \u00a7 43-8-136 (Revocation)"
     ],
     "last_researched": "2026-07-01",
-    "sourcePendingSince": "2026-11-27",
     "statute_sources": [
       {
         "citation": "Ala. Code \u00a7 43-8-131 (Execution of wills)",
@@ -70,6 +69,16 @@
       {
         "citation": "Ala. Code \u00a7 43-8-134 (Interested witnesses)",
         "url": "https://alison.legislature.state.al.us/code-of-alabama?section=43-8-134",
+        "checked": "2026-12-28"
+      },
+      {
+        "citation": "Ala. Code \u00a7 43-8-130 (Who may make a will)",
+        "url": "https://alison.legislature.state.al.us/code-of-alabama?section=43-8-130",
+        "checked": "2026-12-28"
+      },
+      {
+        "citation": "Ala. Code \u00a7 43-8-136 (Revocation)",
+        "url": "https://alison.legislature.state.al.us/code-of-alabama?section=43-8-136",
         "checked": "2026-12-28"
       }
     ]
@@ -132,7 +141,6 @@
       "AS 34.77 (Alaska Community Property Act)"
     ],
     "last_researched": "2026-03-24",
-    "sourcePendingSince": "2026-11-27",
     "statute_sources": [
       {
         "citation": "AS 13.12.501 (Who may make a will)",
@@ -153,6 +161,11 @@
       {
         "citation": "AS 13.12.202 (Elective share)",
         "url": "https://www.akleg.gov/basis/statutes.asp?media=print&secStart=13.12.202&secEnd=13.12.213"
+      },
+      {
+        "citation": "AS 34.77 (Alaska Community Property Act)",
+        "url": "https://www.akleg.gov/basis/statutes.asp?media=print&secStart=34.77.010&secEnd=34.77.995",
+        "checked": "2026-12-28"
       }
     ]
   },
@@ -938,7 +951,6 @@
       "HRS 560:2-202 (Elective share)"
     ],
     "last_researched": "2026-03-24",
-    "sourcePendingSince": "2026-11-27",
     "statute_sources": [
       {
         "citation": "HRS 560:2-507 (Revocation by writing or by act)",
@@ -956,6 +968,11 @@
       {
         "citation": "HRS 560:2-504 (Self-proved will)",
         "url": "https://data.capitol.hawaii.gov/hrscurrent/Vol12_Ch0501-0588/HRS0560/HRS_0560-0002-0504.htm",
+        "checked": "2026-12-28"
+      },
+      {
+        "citation": "HRS 560:2-501 (Who may make a will)",
+        "url": "https://data.capitol.hawaii.gov/hrscurrent/Vol12_Ch0501-0588/HRS0560/HRS_0560-0002-0501.htm",
         "checked": "2026-12-28"
       }
     ]
@@ -1019,7 +1036,6 @@
       "Idaho Code 15-2-1101 to 15-2-1111 (Uniform Electronic Wills Act)"
     ],
     "last_researched": "2026-03-24",
-    "sourcePendingSince": "2026-11-27",
     "statute_sources": [
       {
         "citation": "Idaho Code 15-2-501 (Who may make a will)",
@@ -1040,6 +1056,11 @@
       {
         "citation": "Idaho Code 15-2-507 (Revocation by writing or by act)",
         "url": "https://legislature.idaho.gov/statutesrules/idstat/title15/t15ch2/sect15-2-507/"
+      },
+      {
+        "citation": "Idaho Code 15-2-1101 to 15-2-1111 (Uniform Electronic Wills Act)",
+        "url": "https://legislature.idaho.gov/statutesrules/idstat/Title15/T15CH2/SECT15-2-1105/",
+        "checked": "2026-12-28"
       }
     ]
   },
@@ -1577,7 +1598,6 @@
       "18-C MRS \u00a7 2-202 (Elective share)"
     ],
     "last_researched": "2026-03-24",
-    "sourcePendingSince": "2026-11-27",
     "statute_sources": [
       {
         "citation": "18-C MRS \u00a7 2-501 (Who may make a will)",
@@ -1590,6 +1610,16 @@
       {
         "citation": "18-C MRS \u00a7 2-503 (Self-proved will)",
         "url": "https://legislature.maine.gov/statutes/18-C/title18-Csec2-503.html",
+        "checked": "2026-12-28"
+      },
+      {
+        "citation": "18-C MRS \u00a7 2-506 (Revocation by writing or by act)",
+        "url": "https://legislature.maine.gov/statutes/18-C/title18-Csec2-506.html",
+        "checked": "2026-12-28"
+      },
+      {
+        "citation": "18-C MRS \u00a7 2-202 (Elective share)",
+        "url": "https://legislature.maine.gov/statutes/18-C/title18-Csec2-202.html",
         "checked": "2026-12-28"
       }
     ]
@@ -1732,7 +1762,6 @@
       "MGL c. 191 \u00a7 15 (Surviving spouse's waiver of will)"
     ],
     "last_researched": "2026-03-24",
-    "sourcePendingSince": "2026-11-27",
     "statute_sources": [
       {
         "citation": "MGL c. 190B \u00a7 2-501 (Who may make a will)",
@@ -1749,6 +1778,11 @@
       {
         "citation": "MGL c. 190B \u00a7 2-507 (Revocation)",
         "url": "https://malegislature.gov/Laws/GeneralLaws/PartII/TitleII/Chapter190B/ArticleII/Section2-507"
+      },
+      {
+        "citation": "MGL c. 191 \u00a7 15 (Surviving spouse's waiver of will)",
+        "url": "https://malegislature.gov/Laws/GeneralLaws/PartII/TitleII/Chapter191/Section15",
+        "checked": "2026-12-28"
       }
     ]
   },
@@ -2034,7 +2068,6 @@
       "Mo. Rev. Stat. \u00a7 474.160 (Elective share)"
     ],
     "last_researched": "2026-03-24",
-    "sourcePendingSince": "2026-11-27",
     "statute_sources": [
       {
         "citation": "Mo. Rev. Stat. \u00a7 474.310 (Who may make a will)",
@@ -2055,6 +2088,11 @@
       {
         "citation": "Mo. Rev. Stat. \u00a7 474.400 (Revocation)",
         "url": "https://revisor.mo.gov/main/OneSection.aspx?section=474.400"
+      },
+      {
+        "citation": "Mo. Rev. Stat. \u00a7 474.160 (Elective share)",
+        "url": "https://revisor.mo.gov/main/OneSection.aspx?section=474.160",
+        "checked": "2026-12-28"
       }
     ]
   },
@@ -2187,7 +2225,6 @@
       "Neb. Rev. Stat. \u00a7 30-2313 (Elective share)"
     ],
     "last_researched": "2026-03-24",
-    "sourcePendingSince": "2026-11-27",
     "statute_sources": [
       {
         "citation": "Neb. Rev. Stat. \u00a7 30-2326 (Who may make a will)",
@@ -2208,6 +2245,16 @@
       {
         "citation": "Neb. Rev. Stat. \u00a7 30-2330 (Interested witnesses)",
         "url": "https://nebraskalegislature.gov/laws/statutes.php?statute=30-2330"
+      },
+      {
+        "citation": "Neb. Rev. Stat. \u00a7 30-2332 (Revocation)",
+        "url": "https://nebraskalegislature.gov/laws/statutes.php?statute=30-2332",
+        "checked": "2026-12-28"
+      },
+      {
+        "citation": "Neb. Rev. Stat. \u00a7 30-2313 (Elective share)",
+        "url": "https://nebraskalegislature.gov/laws/statutes.php?statute=30-2313",
+        "checked": "2026-12-28"
       }
     ]
   },
@@ -2376,7 +2423,6 @@
       "RSA 551:15 (Soldiers and mariners)"
     ],
     "last_researched": "2026-03-24",
-    "sourcePendingSince": "2026-11-27",
     "statute_sources": [
       {
         "citation": "RSA 551:1 (Who may make a will)",
@@ -2397,6 +2443,16 @@
       {
         "citation": "RSA 560:10 (Waiver of will by spouse)",
         "url": "https://gc.nh.gov/rsa/html/LVI/560/560-10.htm"
+      },
+      {
+        "citation": "RSA 551:16 (Nuncupative wills)",
+        "url": "https://gc.nh.gov/rsa/html/LVI/551/551-16.htm",
+        "checked": "2026-12-28"
+      },
+      {
+        "citation": "RSA 551:15 (Soldiers and mariners)",
+        "url": "https://gc.nh.gov/rsa/html/LVI/551/551-15.htm",
+        "checked": "2026-12-28"
       }
     ]
   },
@@ -3055,9 +3111,13 @@
       {
         "citation": "ORS 113.055 (Self-proving affidavit)",
         "url": "https://www.oregonlegislature.gov/bills_laws/ors/ors113.html"
+      },
+      {
+        "citation": "ORS 114.600-114.725 (Elective share)",
+        "url": "https://www.oregonlegislature.gov/bills_laws/ors/ors114.html",
+        "checked": "2026-12-28"
       }
-    ],
-    "sourcePendingSince": "2026-11-27"
+    ]
   },
   {
     "state": "Pennsylvania",
@@ -3666,7 +3726,6 @@
       "14 V.S.A. \u00a7 319 (Waiver of will)"
     ],
     "last_researched": "2026-03-24",
-    "sourcePendingSince": "2026-11-27",
     "statute_sources": [
       {
         "citation": "14 V.S.A. \u00a7 1 (Who may make a will)",
@@ -3687,6 +3746,11 @@
       {
         "citation": "14 V.S.A. \u00a7 11 (Revocation)",
         "url": "https://legislature.vermont.gov/statutes/section/14/001/00011"
+      },
+      {
+        "citation": "14 V.S.A. \u00a7 319 (Waiver of will)",
+        "url": "https://legislature.vermont.gov/statutes/section/14/042/00319",
+        "checked": "2026-12-28"
       }
     ]
   },
