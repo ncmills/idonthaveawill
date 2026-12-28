@@ -3,7 +3,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { execFile } from "node:child_process";
-import { createServer } from "node:http";
+import { createServer, type IncomingMessage, type ServerResponse } from "node:http";
 import { mkdtempSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
@@ -18,7 +18,7 @@ const runNode = (file: string, args: string[], env: Record<string, string> = {})
     execFile("node", [file, ...args], { env: { ...process.env, GITHUB_ACTIONS: "", ...env } }, (e, out) =>
       done({ code: e ? Number(e.code) : 0, out: String(out) })));
 
-const serve = async (handler: Parameters<typeof createServer>[0]) => {
+const serve = async (handler: (req: IncomingMessage, res: ServerResponse) => void) => {
   const server = createServer(handler);
   await new Promise<void>((ok) => server.listen(0, ok));
   return { server, base: `http://127.0.0.1:${(server.address() as { port: number }).port}` };
