@@ -218,5 +218,295 @@
   "url": "https://wyoleg.gov/statutes/compress/title02.pdf",
   "hash": "6dc86521a77788589b9c2bdc0f951ff5585d144113e578ad04f4d633033dcee0",
   "at": "2026-12-28"
+ },
+ "AK AS 34.77 (Alaska Community Property Act)": {
+  "url": "https://www.akleg.gov/basis/statutes.asp?media=print&secStart=34.77.010&secEnd=34.77.995",
+  "hash": "2ba338e3d052c5a66f18687be0669d3f01f82c72c46bd88be6c956f4128a67ba",
+  "at": "2026-12-28"
+ },
+ "CO CRS 15-11-501 (Who may make a will)": {
+  "url": "https://olls.info/crs/crs2026-title-15.htm",
+  "hash": "079ab0f86e88812a63448624b9de2c69b53ec48251ed3e355565a1fa81373ec0",
+  "at": "2026-12-28"
+ },
+ "CO CRS 15-11-507 (Revocation by writing or by act)": {
+  "url": "https://olls.info/crs/crs2026-title-15.htm",
+  "hash": "079ab0f86e88812a63448624b9de2c69b53ec48251ed3e355565a1fa81373ec0",
+  "at": "2026-12-28"
+ },
+ "CO CRS 15-11-1301 et seq. (Colorado Uniform Electronic Wills Act)": {
+  "url": "https://olls.info/crs/crs2026-title-15.htm",
+  "hash": "079ab0f86e88812a63448624b9de2c69b53ec48251ed3e355565a1fa81373ec0",
+  "at": "2026-12-28"
+ },
+ "CT Conn. Gen. Stat. § 45a-250 (Who may make a will)": {
+  "url": "https://www.cga.ct.gov/current/pub/chap_802a.htm",
+  "hash": "e0a18e8e1ad1da2e685479f3aa12274138f1d569e32bc5b07c16694f9f522d00",
+  "at": "2026-12-28"
+ },
+ "CT Conn. Gen. Stat. § 45a-257 (Revocation of wills)": {
+  "url": "https://www.cga.ct.gov/current/pub/chap_802a.htm",
+  "hash": "e0a18e8e1ad1da2e685479f3aa12274138f1d569e32bc5b07c16694f9f522d00",
+  "at": "2026-12-28"
+ },
+ "CT Conn. Gen. Stat. § 45a-436 (Statutory share)": {
+  "url": "https://www.cga.ct.gov/current/pub/chap_802b.htm",
+  "hash": "37f48d34d97fb9875fa46fcd3481990b3bd41861291b252467c18c21df5c7d40",
+  "at": "2026-12-28"
+ },
+ "DE 12 Del. C. § 201 (Who may make a will)": {
+  "url": "https://delcode.delaware.gov/title12/c002/sc01/index.html",
+  "hash": "9b5070fa09f8cbe4c0a9e35a9d43e957a162769851060e5392f3f3ff2680393c",
+  "at": "2026-12-28"
+ },
+ "DE 12 Del. C. § 208 (Revocation)": {
+  "url": "https://delcode.delaware.gov/title12/c002/sc01/index.html",
+  "hash": "9b5070fa09f8cbe4c0a9e35a9d43e957a162769851060e5392f3f3ff2680393c",
+  "at": "2026-12-28"
+ },
+ "DE 12 Del. C. § 901 (Elective share)": {
+  "url": "https://delcode.delaware.gov/title12/c009/index.html",
+  "hash": "15559f6b2dfeb8447be4e26e482389b28a108ad7482a8e01892dc847a9864e87",
+  "at": "2026-12-28"
+ },
+ "FL Fla. Stat. § 732.506 (Revocation by act)": {
+  "url": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0700-0799/0732/Sections/0732.506.html",
+  "hash": "31182c9a32b0ed4b1d562ef4480e847fe37f3286745c8861dbc2a2791df95228",
+  "at": "2026-12-28"
+ },
+ "HI HRS 560:2-501 (Who may make a will)": {
+  "url": "https://data.capitol.hawaii.gov/hrscurrent/Vol12_Ch0501-0588/HRS0560/HRS_0560-0002-0501.htm",
+  "hash": "036e8769cd181c96e2e8329273db0b89f1ae7df323192466e0634b451cbb32f7",
+  "at": "2026-12-28"
+ },
+ "IN IC 29-1-5-1 (Who may make a will)": {
+  "url": "https://iga.in.gov/ic/2026/Title_29/Article_1/Chapter_5.pdf",
+  "hash": "211115eb6677f83cceab6cf215ed33856df559e3ede0c4ed82ea612d5d59e168",
+  "at": "2026-12-28"
+ },
+ "IN IC 29-1-5-4 (Nuncupative wills)": {
+  "url": "https://iga.in.gov/ic/2026/Title_29/Article_1/Chapter_5.pdf",
+  "hash": "211115eb6677f83cceab6cf215ed33856df559e3ede0c4ed82ea612d5d59e168",
+  "at": "2026-12-28"
+ },
+ "IN IC 29-1-5-6 (Revocation)": {
+  "url": "https://iga.in.gov/ic/2026/Title_29/Article_1/Chapter_5.pdf",
+  "hash": "211115eb6677f83cceab6cf215ed33856df559e3ede0c4ed82ea612d5d59e168",
+  "at": "2026-12-28"
+ },
+ "IN IC 29-1-21 (Electronic wills)": {
+  "url": "https://iga.in.gov/ic/2026/Title_29/Article_1/Chapter_21.pdf",
+  "hash": "b0997637332cc3f9991b6cdec3a3573fcda90ae729de171bb049685ae39cd6db",
+  "at": "2026-12-28"
+ },
+ "IN IC 29-1-3-1 (Elective share)": {
+  "url": "https://iga.in.gov/ic/2026/Title_29/Article_1/Chapter_3.pdf",
+  "hash": "dc0893c17a2e71286ca6b20905280e8f76b9f37888b3cbaea7d49a49383663eb",
+  "at": "2026-12-28"
+ },
+ "IA Iowa Code § 633.264 (Who may make a will)": {
+  "url": "https://www.legis.iowa.gov/docs/code/2026/633.264.pdf",
+  "hash": "6b53b3628076006724cb31db9f6d0bbea55c5b5dc68df02a082251a41292a687",
+  "at": "2026-12-28"
+ },
+ "IA Iowa Code § 633.284 (Revocation)": {
+  "url": "https://www.legis.iowa.gov/docs/code/2026/633.284.pdf",
+  "hash": "97ee1997e0077f59cfd5c30eb1650d6fa50da77ed124358cba72afd753182d58",
+  "at": "2026-12-28"
+ },
+ "IA Iowa Code § 633.238 (Elective share)": {
+  "url": "https://www.legis.iowa.gov/docs/code/2026/633.238.pdf",
+  "hash": "0c1662019b5b953d5ad86e2a98bd4ab01ba8619fe174d8f64b891d7638d8b525",
+  "at": "2026-12-28"
+ },
+ "IA Iowa Code § 599.1 (Period of minority)": {
+  "url": "https://www.legis.iowa.gov/docs/code/2026/599.1.pdf",
+  "hash": "2acd91dde2fe64eec1992e7e63c76dd07b4d05460bf3589df2b9e316edbb6838",
+  "at": "2026-12-28"
+ },
+ "KS K.S.A. § 59-601 (Who may make a will)": {
+  "url": "https://ksrevisor.gov/statutes/chapters/ch59/059_006_0001.html",
+  "hash": "ffbec62c3e39df51aad75fd72051eca9e6cbdf1b00e69044da0a292d55435c95",
+  "at": "2026-12-28"
+ },
+ "KS K.S.A. § 59-608 (Nuncupative wills)": {
+  "url": "https://ksrevisor.gov/statutes/chapters/ch59/059_006_0008.html",
+  "hash": "ae4a50b28e7935a4d0163bf4e581f9e3c835dac2d75a87373b7976e4a0a79261",
+  "at": "2026-12-28"
+ },
+ "KS K.S.A. § 59-611 (Revocation)": {
+  "url": "https://ksrevisor.gov/statutes/chapters/ch59/059_006_0011.html",
+  "hash": "ca129527a8bfe75dd4da29de16f178cc8725bb62650212aedb3c42234a844021",
+  "at": "2026-12-28"
+ },
+ "KS K.S.A. § 59-6a202 (Elective share)": {
+  "url": "https://ksrevisor.gov/statutes/chapters/ch59/059_006a_0202.html",
+  "hash": "07c8ccfa5340ff7c49ad1eabb127ada522acab97831ca670937414ea830779e7",
+  "at": "2026-12-28"
+ },
+ "KS K.S.A. § 59-619 (Oral wills; time for probate)": {
+  "url": "https://ksrevisor.gov/statutes/chapters/ch59/059_006_0019.html",
+  "hash": "91da970e72cf08909d991819e5fd84ec3d065d9d45f4a865c38da8809984124c",
+  "at": "2026-12-28"
+ },
+ "LA La. C.C. art. 1476 (Capacity to make a will)": {
+  "url": "https://legis.la.gov/legis/Law.aspx?d=108796",
+  "hash": "3b1d4cc031e66e718bc3a3ab5f7cd8719a8c6abaf6ccaa1e5857ecd0a475e00f",
+  "at": "2026-12-28"
+ },
+ "LA La. C.C. art. 1607 (Revocation)": {
+  "url": "https://legis.la.gov/legis/Law.aspx?d=108935",
+  "hash": "77f0332118f4e4c520acd57c614bc82d89cc069e8bbf893a60b3d104e0c3d2d0",
+  "at": "2026-12-28"
+ },
+ "ME 18-C MRS § 2-506 (Revocation by writing or by act)": {
+  "url": "https://legislature.maine.gov/statutes/18-C/title18-Csec2-506.html",
+  "hash": "18562d4344c9e97b0c71be23674e8108f68c17e7add99b209125c8d099bdac83",
+  "at": "2026-12-28"
+ },
+ "ME 18-C MRS § 2-202 (Elective share)": {
+  "url": "https://legislature.maine.gov/statutes/18-C/title18-Csec2-202.html",
+  "hash": "c8da6fe4aefdc680bd9bc611d8e484e3d78862bc41be51c6abc40e219c7fc9b5",
+  "at": "2026-12-28"
+ },
+ "MD Md. Code, Est. & Trusts § 4-103 (Holographic wills — military)": {
+  "url": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=get&section=4-103",
+  "hash": "60cd94a8c80ac89c2330ed21b91aa181220b1b306308ec9dc2aa242f1d5e17e4",
+  "at": "2026-12-28"
+ },
+ "MD Md. Code, Est. & Trusts § 4-105 (Revocation)": {
+  "url": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=get&section=4-105",
+  "hash": "b628af3dd370195d20ede9fb0c9f2fd857daabbd1c192e2f98c17d729b59a384",
+  "at": "2026-12-28"
+ },
+ "MA MGL c. 191 § 15 (Surviving spouse's waiver of will)": {
+  "url": "https://malegislature.gov/Laws/GeneralLaws/PartII/TitleII/Chapter191/Section15",
+  "hash": "2a7a3d4e3586ec511a5cbd3bae8e0cf8983261d3b1ed124c2db85835c4dd13e5",
+  "at": "2026-12-28"
+ },
+ "MO Mo. Rev. Stat. § 474.160 (Elective share)": {
+  "url": "https://revisor.mo.gov/main/OneSection.aspx?section=474.160",
+  "hash": "b4fbb2641ee0b88c1b9fd61de0f15ee2ddbfa6ae91d0691e06aa969da4c2418f",
+  "at": "2026-12-28"
+ },
+ "MT MCA 72-2-521 (Who may make a will)": {
+  "url": "https://mca.legmt.gov/bills/mca/title_0720/chapter_0020/part_0050/section_0210/0720-0020-0050-0210.html",
+  "hash": "4701126ec2248568fb682251d679847714e1f8b4e22d072030ae2432db059bed",
+  "at": "2026-12-28"
+ },
+ "MT MCA 72-2-527 (Revocation by writing or by act)": {
+  "url": "https://mca.legmt.gov/bills/mca/title_0720/chapter_0020/part_0050/section_0270/0720-0020-0050-0270.html",
+  "hash": "78c385847aecd6cc3c9a75544952b690874e8c40e929663251ba47c370b0d13d",
+  "at": "2026-12-28"
+ },
+ "MT MCA 72-2-232 (Elective share)": {
+  "url": "https://mca.legmt.gov/bills/mca/title_0720/chapter_0020/part_0020/section_0320/0720-0020-0020-0320.html",
+  "hash": "0236b1b3b3fde0516817827265a20197765b9a523aaf5c2b3e0c422042e0e33b",
+  "at": "2026-12-28"
+ },
+ "NE Neb. Rev. Stat. § 30-2332 (Revocation)": {
+  "url": "https://nebraskalegislature.gov/laws/statutes.php?statute=30-2332",
+  "hash": "6bc90f2c90d8b03446253ac113b04546b0d6b7978b3766c6cff066832c79ed96",
+  "at": "2026-12-28"
+ },
+ "NE Neb. Rev. Stat. § 30-2313 (Elective share)": {
+  "url": "https://nebraskalegislature.gov/laws/statutes.php?statute=30-2313",
+  "hash": "9cb51dc58e7830d6e43dd3c1490634cce0a2a66232f5f362dac8a3774e6441fe",
+  "at": "2026-12-28"
+ },
+ "NH RSA 551:16 (Nuncupative wills)": {
+  "url": "https://gc.nh.gov/rsa/html/LVI/551/551-16.htm",
+  "hash": "2cf1a5ed24aa08ffc0389fb0a06baf887ea52fdf7608c14db4069fc8eaa8887e",
+  "at": "2026-12-28"
+ },
+ "NH RSA 551:15 (Soldiers and mariners)": {
+  "url": "https://gc.nh.gov/rsa/html/LVI/551/551-15.htm",
+  "hash": "6426e5eda343ff63dc5b35ffd28dee86b4a6f82c109abbb05e4cb868237cc80a",
+  "at": "2026-12-28"
+ },
+ "NJ N.J.S.A. 3B:3-1 (Who may make a will)": {
+  "url": "https://lis.njleg.state.nj.us/nxt/gateway.dll?f=xhitlist&xhitlist_q=%223B%3A3-1%22&xhitlist_x=advanced&xhitlist_s=relevance-weight&xhitlist_mh=99999&xhitlist_d=&xhitlist_hc=%5BXML%5D%5BKwic%2C3000%5D&xhitlist_xsl=xhitlist.xsl&xhitlist_vpc=first&xhitlist_vps=20&xhitlist_sel=title%3Bpath%3Bcontent-type%3Bhome-title%3Bitem-bookmark%3Btitle-path%3Bhit-context&vid=Publish%3A10.1048%2FEnu",
+  "hash": "4dd24fe861f183f22ec92900747f7c55b9c125aa8cec1ac7d5f8ee9f2b87270e",
+  "at": "2026-12-28"
+ },
+ "NJ N.J.S.A. 3B:3-3 (Writings intended as wills)": {
+  "url": "https://lis.njleg.state.nj.us/nxt/gateway.dll?f=xhitlist&xhitlist_q=%223B%3A3-3%22&xhitlist_x=advanced&xhitlist_s=relevance-weight&xhitlist_mh=99999&xhitlist_d=&xhitlist_hc=%5BXML%5D%5BKwic%2C3000%5D&xhitlist_xsl=xhitlist.xsl&xhitlist_vpc=first&xhitlist_vps=20&xhitlist_sel=title%3Bpath%3Bcontent-type%3Bhome-title%3Bitem-bookmark%3Btitle-path%3Bhit-context&vid=Publish%3A10.1048%2FEnu",
+  "hash": "63852378ea5f80a0f871e9498a5e4787e3bfa3c2a32c602ee638a33d51bed6a1",
+  "at": "2026-12-28"
+ },
+ "NJ N.J.S.A. 3B:3-13 (Revocation)": {
+  "url": "https://lis.njleg.state.nj.us/nxt/gateway.dll?f=xhitlist&xhitlist_q=%223B%3A3-13%22&xhitlist_x=advanced&xhitlist_s=relevance-weight&xhitlist_mh=99999&xhitlist_d=&xhitlist_hc=%5BXML%5D%5BKwic%2C3000%5D&xhitlist_xsl=xhitlist.xsl&xhitlist_vpc=first&xhitlist_vps=20&xhitlist_sel=title%3Bpath%3Bcontent-type%3Bhome-title%3Bitem-bookmark%3Btitle-path%3Bhit-context&vid=Publish%3A10.1048%2FEnu",
+  "hash": "7911b21f7973bb8b8270703a8ccdb8c4c98a720f37f62418d2b681bf15e8a5c6",
+  "at": "2026-12-28"
+ },
+ "NJ N.J.S.A. 3B:8-1 (Elective share)": {
+  "url": "https://lis.njleg.state.nj.us/nxt/gateway.dll?f=xhitlist&xhitlist_q=%223B%3A8-1%22&xhitlist_x=advanced&xhitlist_s=relevance-weight&xhitlist_mh=99999&xhitlist_d=&xhitlist_hc=%5BXML%5D%5BKwic%2C3000%5D&xhitlist_xsl=xhitlist.xsl&xhitlist_vpc=first&xhitlist_vps=20&xhitlist_sel=title%3Bpath%3Bcontent-type%3Bhome-title%3Bitem-bookmark%3Btitle-path%3Bhit-context&vid=Publish%3A10.1048%2FEnu",
+  "hash": "967d531801231c3b9b873b0fc29f595cfb510742800cfb32464f632ae202367d",
+  "at": "2026-12-28"
+ },
+ "ND NDCC § 30.1-08-01 (Who may make a will)": {
+  "url": "https://ndlegis.gov/cencode/t30-1c08.pdf",
+  "hash": "ad0c735e9aba4220cbe18d8d022633e75a052b411ee5252a38e66e5e4eb6f6d2",
+  "at": "2026-12-28"
+ },
+ "ND NDCC § 30.1-08-07 (Revocation)": {
+  "url": "https://ndlegis.gov/cencode/t30-1c08.pdf",
+  "hash": "ad0c735e9aba4220cbe18d8d022633e75a052b411ee5252a38e66e5e4eb6f6d2",
+  "at": "2026-12-28"
+ },
+ "ND NDCC Ch. 30.1-37 (Electronic wills)": {
+  "url": "https://ndlegis.gov/cencode/t30-1c37.pdf",
+  "hash": "e7cd2ae46825d604c4fec88eecf6dac6d99e358b343bad745588111af3de478c",
+  "at": "2026-12-28"
+ },
+ "ND NDCC § 30.1-05-01 (Elective share)": {
+  "url": "https://ndlegis.gov/cencode/t30-1c05.pdf",
+  "hash": "ed84f8d0587c8b6d810392b2f26e8900858e90ad0431019ca94e188f7c80054e",
+  "at": "2026-12-28"
+ },
+ "RI R.I. Gen. Laws § 33-5-6 (Persons in military service — Sailors)": {
+  "url": "https://webserver.rilegislature.gov/Statutes/TITLE33/33-5/33-5-6.htm",
+  "hash": "cf8047a2bed1d3d42dbcdf67b363d7f75a38673fbcb5b2d691522cfa02c8ddcc",
+  "at": "2026-12-28"
+ },
+ "RI R.I. Gen. Laws § 33-5-10 (Revocation)": {
+  "url": "https://webserver.rilegislature.gov/Statutes/TITLE33/33-5/33-5-10.htm",
+  "hash": "148ec42fff4cfc2d6c443ebbd2fd18bd2ebb2eece13cd36f614d8fd646ab7118",
+  "at": "2026-12-28"
+ },
+ "SC S.C. Code § 62-2-501 (Who may make a will)": {
+  "url": "https://www.scstatehouse.gov/code/t62c002.php",
+  "hash": "d5d397fbc3ee2e73a1e28a2d673487b7d0a1f9652cec116c4dde299a4d0099b4",
+  "at": "2026-12-28"
+ },
+ "SC S.C. Code § 62-2-506 (Revocation)": {
+  "url": "https://www.scstatehouse.gov/code/t62c002.php",
+  "hash": "d5d397fbc3ee2e73a1e28a2d673487b7d0a1f9652cec116c4dde299a4d0099b4",
+  "at": "2026-12-28"
+ },
+ "SC S.C. Code § 62-2-201 (Elective share)": {
+  "url": "https://www.scstatehouse.gov/code/t62c002.php",
+  "hash": "d5d397fbc3ee2e73a1e28a2d673487b7d0a1f9652cec116c4dde299a4d0099b4",
+  "at": "2026-12-28"
+ },
+ "VT 14 V.S.A. § 319 (Waiver of will)": {
+  "url": "https://legislature.vermont.gov/statutes/section/14/042/00319",
+  "hash": "168bbd806897e6e4e798c8b51eb279d4c867dd26001093bb2fad0a0333a1ee5f",
+  "at": "2026-12-28"
+ },
+ "WI Wis. Stat. Ch. 766 (Marital Property Act)": {
+  "url": "https://docs.legis.wisconsin.gov/document/statutes/766.001",
+  "hash": "c8c8bbdcc9a1904cf207dea8efce7f0a322ad635f7e621a3f54566b676253b53",
+  "at": "2026-12-28"
+ },
+ "WY Wyo. Stat. 2-6-101 (Who may make a will)": {
+  "url": "https://wyoleg.gov/statutes/compress/title02.pdf",
+  "hash": "6dc86521a77788589b9c2bdc0f951ff5585d144113e578ad04f4d633033dcee0",
+  "at": "2026-12-28"
+ },
+ "WY Wyo. Stat. 2-6-117 (Revocation by writing or by act)": {
+  "url": "https://wyoleg.gov/statutes/compress/title02.pdf",
+  "hash": "6dc86521a77788589b9c2bdc0f951ff5585d144113e578ad04f4d633033dcee0",
+  "at": "2026-12-28"
  }
 }
