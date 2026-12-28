@@ -517,7 +517,7 @@
   "note": "Legislature PDF dated 2021",
   "near": "https://www.legis.ga.gov/api/document/docs/default-source/joint-features-document-library/t52-t53-(v40)-2021-pdf.pdf?sfvrsn=d23ba203_0",
   "checked_by": "LINKS2",
-  "checked_status": "CONFIRMED"
+  "checked_status": null
  },
  {
   "abbr": "GA",
@@ -586,7 +586,7 @@
   "note": "Legislature PDF dated 2021",
   "near": "https://www.legis.ga.gov/api/document/docs/default-source/joint-features-document-library/t52-t53-(v40)-pdf2e185e0ef96590baac48052c10a0a09c.pdf?sfvrsn=d27dce28_0",
   "checked_by": "LINKS2",
-  "checked_status": "CONFIRMED"
+  "checked_status": null
  },
  {
   "abbr": "HI",
@@ -2268,7 +2268,7 @@
   "verdict": "use",
   "note": "The age limit itself is in 41-1-2",
   "checked_by": "LINKS2",
-  "checked_status": "CONFIRMED"
+  "checked_status": null
  },
  {
   "abbr": "WV",
