@@ -1,9 +1,10 @@
 "use client";
 
-import { useMemo } from "react";
+import { Fragment, useMemo } from "react";
 import type { WillAnswers } from "@/lib/types";
 import { getStateNameByAbbr } from "@/lib/stateDataClient";
 import { getActiveSteps } from "@/lib/questionFlow";
+import { reviewBackups } from "@/lib/reviewBackups";
 import QuestionCard from "../QuestionCard";
 
 interface Props {
@@ -36,6 +37,7 @@ function Section({ title, children, stepId, resolveIndex, goToStep }: { title: s
 export default function ReviewAnswers({ answers, onNext, onPrev, isFirst, isLast, direction, goToStep }: Props) {
   const stateName = getStateNameByAbbr(answers.state);
   const fullName = [answers.fullName.first, answers.fullName.middle, answers.fullName.last].filter(Boolean).join(" ");
+  const backups = reviewBackups(answers);
 
   // Step indices shift whenever a conditional step is hidden
   // (Children, Guardians, Pets, Disinheritance, SimultaneousDeath). Look up
@@ -89,7 +91,10 @@ export default function ReviewAnswers({ answers, onNext, onPrev, isFirst, isLast
         <Section title="Specific Gifts" stepId="bequests" resolveIndex={resolveIndex} goToStep={goToStep}>
           {answers.hasSpecificBequests === false && <p>None</p>}
           {answers.specificBequests.map((b, i) => (
-            <p key={i}>{b.item} &rarr; {b.recipient.name}</p>
+            <Fragment key={i}>
+              <p>{b.item} &rarr; {b.recipient.name}</p>
+              {backups.gifts[i] && <p>Backup: {backups.gifts[i]}</p>}
+            </Fragment>
           ))}
         </Section>
 
@@ -97,6 +102,7 @@ export default function ReviewAnswers({ answers, onNext, onPrev, isFirst, isLast
           {answers.residuaryBeneficiaries.map((b, i) => (
             <p key={i}>{b.name} ({b.relationship}) — {b.percentage}%</p>
           ))}
+          {backups.residuary && <p>Backup: {backups.residuary}</p>}
         </Section>
 
         <Section title="Digital Assets" stepId="digital" resolveIndex={resolveIndex} goToStep={goToStep}>
