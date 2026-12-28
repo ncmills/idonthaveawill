@@ -3681,7 +3681,6 @@
       "Tex. Est. Code 254.002 (Interested witnesses)"
     ],
     "last_researched": "2026-03-24",
-    "sourcePendingSince": "2026-11-27",
     "statute_sources": [
       {
         "citation": "Tex. Est. Code 251.051 (Written, signed, and attested)",
@@ -3701,6 +3700,21 @@
       {
         "citation": "Tex. Est. Code 254.002 (Interested witnesses)",
         "url": "https://statutes.capitol.texas.gov/?tab=2&code=ES&chapter=ES.254&artSec=254.002",
+        "checked": "2026-12-28"
+      },
+      {
+        "citation": "Tex. Est. Code 251.001 (Who may make a will)",
+        "url": "https://statutes.capitol.texas.gov/?tab=2&code=ES&chapter=ES.251&artSec=251.001",
+        "checked": "2026-12-28"
+      },
+      {
+        "citation": "Tex. Est. Code 251.1045 (Simultaneous execution, attestation, and self-proving)",
+        "url": "https://statutes.capitol.texas.gov/?tab=2&code=ES&chapter=ES.251&artSec=251.1045",
+        "checked": "2026-12-28"
+      },
+      {
+        "citation": "Tex. Est. Code 253.002 (Revocation)",
+        "url": "https://statutes.capitol.texas.gov/?tab=2&code=ES&chapter=ES.253&artSec=253.002",
         "checked": "2026-12-28"
       }
     ]

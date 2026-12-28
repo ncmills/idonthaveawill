@@ -2125,12 +2125,14 @@
   "state": "Texas",
   "section": "Tex. Est. Code 251.001 (Who may make a will)",
   "page": "/will-requirements/texas",
-  "link": null,
+  "link": "https://statutes.capitol.texas.gov/?tab=2&code=ES&chapter=ES.251&artSec=251.001",
   "duet_checked": null,
   "duet_status": null,
-  "checked_today": null,
-  "verdict": "no-confirmed-row",
-  "note": "No Duet row for this section"
+  "checked_today": "2026-12-28",
+  "verdict": "use",
+  "note": "Read in a browser",
+  "checked_by": "LINKS2",
+  "checked_status": "CONFIRMED"
  },
  {
   "abbr": "TX",
@@ -2176,24 +2178,28 @@
   "state": "Texas",
   "section": "Tex. Est. Code 251.1045 (Simultaneous execution, attestation, and self-proving)",
   "page": "/will-requirements/texas",
-  "link": null,
+  "link": "https://statutes.capitol.texas.gov/?tab=2&code=ES&chapter=ES.251&artSec=251.1045",
   "duet_checked": null,
   "duet_status": null,
-  "checked_today": null,
-  "verdict": "no-confirmed-row",
-  "note": "No Duet row for this section"
+  "checked_today": "2026-12-28",
+  "verdict": "use",
+  "note": "Read in a browser",
+  "checked_by": "LINKS2",
+  "checked_status": "CONFIRMED"
  },
  {
   "abbr": "TX",
   "state": "Texas",
   "section": "Tex. Est. Code 253.002 (Revocation)",
   "page": "/will-requirements/texas",
-  "link": null,
+  "link": "https://statutes.capitol.texas.gov/?tab=2&code=ES&chapter=ES.253&artSec=253.002",
   "duet_checked": null,
   "duet_status": null,
-  "checked_today": null,
-  "verdict": "no-confirmed-row",
-  "note": "No Duet row for this section"
+  "checked_today": "2026-12-28",
+  "verdict": "use",
+  "note": "Read in a browser",
+  "checked_by": "LINKS2",
+  "checked_status": "CONFIRMED"
  },
  {
   "abbr": "TX",
