@@ -1,0 +1,119 @@
+diff --git a/src/lib/__tests__/sheetMatchesWill.ts b/src/lib/__tests__/sheetMatchesWill.ts
+index 2f3d542..bdaf148 100644
+--- a/src/lib/__tests__/sheetMatchesWill.ts
++++ b/src/lib/__tests__/sheetMatchesWill.ts
+@@ -33,7 +33,7 @@ export function sheetMismatches(willText: string, steps: SheetStep[]): string[]
+   const asked = sheet.match(/Find (\d+)(?: qualified)? witnesses/);
+   if (lines > 0 && asked && Number(asked[1]) !== lines) out.push(`sheet asks for ${asked[1]} witnesses; the will has ${lines} lines`);
+ 
+-  const notaryLine = /_{5,}\s*\n\s*Notary Public/.test(willText);
++  const notaryLine = /_{5,}\s*\n\s*(Notary Public|\(Signature of officer\))/.test(willText);
+   both(
+     "a notary",
+     steps.some((s) => /notar/i.test(s.title) && !/no notary/i.test(s.title)),
+diff --git a/src/lib/__tests__/signing-sheet-matches-will.test.ts b/src/lib/__tests__/signing-sheet-matches-will.test.ts
+index c985759..74c5d3f 100644
+--- a/src/lib/__tests__/signing-sheet-matches-will.test.ts
++++ b/src/lib/__tests__/signing-sheet-matches-will.test.ts
+@@ -27,7 +27,7 @@ test("all 51 places are checked", () => assert.equal(getAllStates().length, 51))
+ 
+ for (const s of getAllStates()) {
+   // IW-02: Pennsylvania's wording waits for Nick's OK. Remove the todo when it lands.
+-  const todo = s.abbreviation === "PA" ? "IW-02 waits for Nick's OK on the wording" : false;
++  const todo = false;
+   test(`signing sheet and will agree: ${s.abbreviation}`, { todo }, () => assert.deepEqual(check(s.abbreviation), []));
+ }
+ 
+diff --git a/src/lib/executionChecklist.ts b/src/lib/executionChecklist.ts
+index 1719ecb..64fbe36 100644
+--- a/src/lib/executionChecklist.ts
++++ b/src/lib/executionChecklist.ts
+@@ -64,7 +64,7 @@ export function generateExecutionChecklist(
+       requirement:
+         "Pennsylvania does not require witnesses at the time of signing. However, having 2 witnesses is strongly recommended because it makes probate significantly easier.",
+       howTo:
+-        "Even though Pennsylvania law doesn't require witnesses when you sign, you should still have 2 adults watch you sign and then sign the will themselves. Without witnesses at signing, the court will require 2 people to identify your handwriting/signature during probate — which is much harder to arrange after you've passed away.",
++        "Even though Pennsylvania law doesn't require witnesses when you sign, you should still have 2 adults watch you sign, tell them it is your will, and have them sign on the witness signature lines while you can see and hear them, each adding a printed name, address and date. Without witnesses at signing, the court will require 2 people to identify your handwriting/signature during probate — which is much harder to arrange after you've passed away.",
+       why:
+         "Pennsylvania is unique — it's the only state that doesn't require witnesses at the time you sign the will. But at probate, someone must still prove the will is genuine. If you had witnesses sign at the time of execution, they can attest to that. Without them, the court requires testimony identifying your signature, which can delay probate and open the door to challenges.",
+       citations: [
+@@ -190,8 +190,9 @@ export function generateExecutionChecklist(
+         "Your will includes a self-proving affidavit at the end. This section should be signed by you and your witnesses in front of a notary public. This step is optional but strongly recommended.",
+       howTo:
+         "Bring the signed will (with all witness signatures) to a notary public — available at banks, UPS stores, law offices, and some libraries. Bring a valid government-issued photo ID. You and your witnesses all sign the self-proving affidavit section in front of the notary, who then applies their seal. The notary fee is typically $5–$25. Important: all signers (you and your witnesses) must be present at the same time in front of the notary.",
+-      why:
+-        `A self-proving affidavit is a notarized statement attached to your will where you and your witnesses swear under oath that the will was properly executed. Without it, when your will goes through probate, the court must track down your witnesses and have them testify that they saw you sign. If a witness has moved away, become incapacitated, or died, this can delay probate for months or even make it impossible to prove the will. The self-proving affidavit eliminates this problem — the court accepts the will without requiring live witness testimony. ${stateReqs.self_proving_affidavit.requirements}`,
++      why: answers.state === "PA"
++        ? `A self-proving affidavit is a sworn statement attached to your will. The register of wills accepts a witness's affidavit as proof of what it states, unless someone contests the validity of the will or the will was signed by mark or by another person for you (20 Pa.C.S. § 3132.1(a)). ${stateReqs.self_proving_affidavit.requirements}`
++        : `A self-proving affidavit is a notarized statement attached to your will where you and your witnesses swear under oath that the will was properly executed. Without it, when your will goes through probate, the court must track down your witnesses and have them testify that they saw you sign. If a witness has moved away, become incapacitated, or died, this can delay probate for months or even make it impossible to prove the will. The self-proving affidavit eliminates this problem — the court accepts the will without requiring live witness testimony. ${stateReqs.self_proving_affidavit.requirements}`,
+       citations: stateReqs.statute_citations
+         .filter((c) => c.toLowerCase().includes("self-prov") || c.toLowerCase().includes("self prov"))
+         .map((c) => ({ text: c })),
+diff --git a/src/lib/willGenerator.ts b/src/lib/willGenerator.ts
+index c2e56ac..357cc07 100644
+--- a/src/lib/willGenerator.ts
++++ b/src/lib/willGenerator.ts
+@@ -242,7 +242,7 @@ export function generateWill(rawAnswers: WillAnswers): GeneratedWill {
+     stateReqs.self_proving_affidavit.available &&
+     stateReqs.self_proving_affidavit.method !== "attestation_clause";
+   const minAgeWord = minAge === 18 ? "eighteen (18)" : minAge === 16 ? "sixteen (16)" : minAge === 14 ? "fourteen (14)" : `${minAge}`;
+-  const testimonium = `IN WITNESS WHEREOF, I, ${fullName}, the Testator, sign my name to this instrument this _______ day of _________________, 20_____, ${notarizedAffidavit ? "and being first duly sworn, do hereby declare to the undersigned authority that I sign" : "and I declare that I sign"} and execute this instrument as my Last Will and Testament and that I sign it willingly, that I execute it as my free and voluntary act for the purposes therein expressed, and that I am ${minAgeWord} years of age or older, of sound mind, and under no constraint or undue influence.`;
++  const testimonium = `IN WITNESS WHEREOF, I, ${fullName}, the Testator, sign my name to this instrument this _______ day of _________________, 20_____, ${notarizedAffidavit && answers.state !== "PA" ? "and being first duly sworn, do hereby declare to the undersigned authority that I sign" : "and I declare that I sign"} and execute this instrument as my Last Will and Testament and that I sign it willingly, that I execute it as my free and voluntary act for the purposes therein expressed, and that I am ${minAgeWord} years of age or older, of sound mind, and under no constraint or undue influence.`;
+ 
+   // Signature block
+   const signatureBlock = `
+@@ -251,7 +251,8 @@ ________________________________________
+ ${fullName}, Testator`;
+ 
+   // Witness block
+-  const witnessCount = stateReqs.witness_requirements.count;
++  // Pennsylvania needs no witnesses at signing; its self-proof (20 Pa.C.S. § 3132.1(b)) needs an attested will.
++  const witnessCount = answers.state === "PA" ? 2 : stateReqs.witness_requirements.count;
+   let witnessBlock = "";
+   if (witnessCount > 0) {
+     witnessBlock = `\nATTESTATION CLAUSE\n\nThe foregoing instrument was signed, published, and declared by the above-named Testator, ${fullName}, as their Last Will and Testament, in our presence, and we, at the Testator's request${attestationWitnessClause(stateReqs)}, have subscribed our names as witnesses thereto. We declare under penalty of perjury that the foregoing is true and correct.\n`;
+@@ -300,6 +301,44 @@ My commission expires: ___________________
+ `;
+   }
+ 
++  if (selfProvingAffidavit && answers.state === "PA") {
++    const line = "________________________________________";
++    const officer = `${line}\n(Signature of officer)\n\n${line}\n(Seal and official capacity of officer)`;
++    const venue = "Commonwealth of Pennsylvania (or State of ____________)\nCounty of ____________";
++    selfProvingAffidavit = `
++SELF-PROVING AFFIDAVIT
++
++ACKNOWLEDGMENT
++
++${venue}
++
++I, ${fullName}, the testator whose name is signed to the attached or foregoing instrument, having been duly qualified according to law, do hereby acknowledge that I signed and executed the instrument as my Last Will; and that I signed it willingly and as my free and voluntary act for the purposes therein expressed.
++
++Sworn to or affirmed and acknowledged before me by ${fullName}, the testator, this ______ day of _____________, 20_____.
++
++${line}
++(Testator)
++
++${officer}
++
++AFFIDAVIT
++
++${venue}
++
++We, ____________________ and ____________________, the witnesses whose names are signed to the attached or foregoing instrument, being duly qualified according to law, do depose and say that we were present and saw the testator sign and execute the instrument as the testator's Last Will; that the testator signed willingly and executed it as the testator's free and voluntary act for the purposes therein expressed; that each subscribing witness in the hearing and sight of the testator signed the will as a witness; and that to the best of our knowledge the testator was at that time 18 or more years of age, of sound mind and under no constraint or undue influence.
++
++Sworn to or affirmed and subscribed to before me by ____________________ and ____________________, witnesses, this ______ day of ______________, 20_____.
++
++${line}
++Witness
++
++${line}
++Witness
++
++${officer}
++`;
++  }
++
+   return {
+     title,
+     preamble,

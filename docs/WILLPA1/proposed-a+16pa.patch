@@ -1,0 +1,48 @@
+diff --git a/src/lib/__tests__/signing-sheet-matches-will.test.ts b/src/lib/__tests__/signing-sheet-matches-will.test.ts
+index c985759..74c5d3f 100644
+--- a/src/lib/__tests__/signing-sheet-matches-will.test.ts
++++ b/src/lib/__tests__/signing-sheet-matches-will.test.ts
+@@ -27,7 +27,7 @@ test("all 51 places are checked", () => assert.equal(getAllStates().length, 51))
+ 
+ for (const s of getAllStates()) {
+   // IW-02: Pennsylvania's wording waits for Nick's OK. Remove the todo when it lands.
+-  const todo = s.abbreviation === "PA" ? "IW-02 waits for Nick's OK on the wording" : false;
++  const todo = false;
+   test(`signing sheet and will agree: ${s.abbreviation}`, { todo }, () => assert.deepEqual(check(s.abbreviation), []));
+ }
+ 
+diff --git a/src/lib/executionChecklist.ts b/src/lib/executionChecklist.ts
+index 1719ecb..6f51295 100644
+--- a/src/lib/executionChecklist.ts
++++ b/src/lib/executionChecklist.ts
+@@ -64,7 +64,7 @@ export function generateExecutionChecklist(
+       requirement:
+         "Pennsylvania does not require witnesses at the time of signing. However, having 2 witnesses is strongly recommended because it makes probate significantly easier.",
+       howTo:
+-        "Even though Pennsylvania law doesn't require witnesses when you sign, you should still have 2 adults watch you sign and then sign the will themselves. Without witnesses at signing, the court will require 2 people to identify your handwriting/signature during probate — which is much harder to arrange after you've passed away.",
++        "Even though Pennsylvania law doesn't require witnesses when you sign, you should still have 2 adults watch you sign and then sign below your signature, each adding a printed name, address and date. Your will has no printed witness lines. Without witnesses at signing, the court will require 2 people to identify your handwriting/signature during probate — which is much harder to arrange after you've passed away.",
+       why:
+         "Pennsylvania is unique — it's the only state that doesn't require witnesses at the time you sign the will. But at probate, someone must still prove the will is genuine. If you had witnesses sign at the time of execution, they can attest to that. Without them, the court requires testimony identifying your signature, which can delay probate and open the door to challenges.",
+       citations: [
+@@ -182,7 +182,7 @@ export function generateExecutionChecklist(
+         .map((c) => ({ text: c })),
+       required: true,
+     });
+-  } else if (stateReqs.self_proving_affidavit.available) {
++  } else if (stateReqs.self_proving_affidavit.available && answers.state !== "PA") {
+     items.push({
+       step: step++,
+       title: "Get the self-proving affidavit notarized (strongly recommended)",
+diff --git a/src/lib/willGenerator.ts b/src/lib/willGenerator.ts
+index c2e56ac..0214bdd 100644
+--- a/src/lib/willGenerator.ts
++++ b/src/lib/willGenerator.ts
+@@ -242,7 +242,7 @@ export function generateWill(rawAnswers: WillAnswers): GeneratedWill {
+     stateReqs.self_proving_affidavit.available &&
+     stateReqs.self_proving_affidavit.method !== "attestation_clause";
+   const minAgeWord = minAge === 18 ? "eighteen (18)" : minAge === 16 ? "sixteen (16)" : minAge === 14 ? "fourteen (14)" : `${minAge}`;
+-  const testimonium = `IN WITNESS WHEREOF, I, ${fullName}, the Testator, sign my name to this instrument this _______ day of _________________, 20_____, ${notarizedAffidavit ? "and being first duly sworn, do hereby declare to the undersigned authority that I sign" : "and I declare that I sign"} and execute this instrument as my Last Will and Testament and that I sign it willingly, that I execute it as my free and voluntary act for the purposes therein expressed, and that I am ${minAgeWord} years of age or older, of sound mind, and under no constraint or undue influence.`;
++  const testimonium = `IN WITNESS WHEREOF, I, ${fullName}, the Testator, sign my name to this instrument this _______ day of _________________, 20_____, ${notarizedAffidavit && answers.state !== "PA" ? "and being first duly sworn, do hereby declare to the undersigned authority that I sign" : "and I declare that I sign"} and execute this instrument as my Last Will and Testament and that I sign it willingly, that I execute it as my free and voluntary act for the purposes therein expressed, and that I am ${minAgeWord} years of age or older, of sound mind, and under no constraint or undue influence.`;
+ 
+   // Signature block
+   const signatureBlock = `

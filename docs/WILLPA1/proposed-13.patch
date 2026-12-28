@@ -1,0 +1,13 @@
+diff --git a/src/lib/executionChecklist.ts b/src/lib/executionChecklist.ts
+index 1719ecb..faac94f 100644
+--- a/src/lib/executionChecklist.ts
++++ b/src/lib/executionChecklist.ts
+@@ -145,7 +145,7 @@ export function generateExecutionChecklist(
+       why:
+         `Witness signatures are what make your will legally valid in ${stateName}. They prove that the signing ceremony actually happened and that the testator (you) appeared willing and competent. If a witness can't be found later, or if the signatures are missing, the will may be denied probate — meaning the court would distribute your estate as if you never wrote a will at all. This is why it's important to choose witnesses who are likely to be reachable in the future.`,
+       citations: stateReqs.statute_citations
+-        .filter((c) => c.toLowerCase().includes("execution") || c.toLowerCase().includes("witness") || c.toLowerCase().includes("attest"))
++        .filter((c) => c.toLowerCase().includes("execution") || c.toLowerCase().includes("witness") || c.toLowerCase().includes("attest") || c.startsWith("KRS 394.040"))
+         .map((c) => ({ text: c })),
+       required: true,
+     });
