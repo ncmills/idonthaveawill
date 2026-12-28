@@ -242,7 +242,7 @@ export function generateWill(rawAnswers: WillAnswers): GeneratedWill {
     stateReqs.self_proving_affidavit.available &&
     stateReqs.self_proving_affidavit.method !== "attestation_clause";
   const minAgeWord = minAge === 18 ? "eighteen (18)" : minAge === 16 ? "sixteen (16)" : minAge === 14 ? "fourteen (14)" : `${minAge}`;
-  const testimonium = `IN WITNESS WHEREOF, I, ${fullName}, the Testator, sign my name to this instrument this _______ day of _________________, 20_____, ${notarizedAffidavit ? "and being first duly sworn, do hereby declare to the undersigned authority that I sign" : "and I declare that I sign"} and execute this instrument as my Last Will and Testament and that I sign it willingly, that I execute it as my free and voluntary act for the purposes therein expressed, and that I am ${minAgeWord} years of age or older, of sound mind, and under no constraint or undue influence.`;
+  const testimonium = `IN WITNESS WHEREOF, I, ${fullName}, the Testator, sign my name to this instrument this _______ day of _________________, 20_____, ${notarizedAffidavit && answers.state !== "PA" ? "and being first duly sworn, do hereby declare to the undersigned authority that I sign" : "and I declare that I sign"} and execute this instrument as my Last Will and Testament and that I sign it willingly, that I execute it as my free and voluntary act for the purposes therein expressed, and that I am ${minAgeWord} years of age or older, of sound mind, and under no constraint or undue influence.`;
 
   // Signature block
   const signatureBlock = `

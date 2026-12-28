@@ -27,7 +27,7 @@ test("all 51 places are checked", () => assert.equal(getAllStates().length, 51))
 
 for (const s of getAllStates()) {
   // IW-02: Pennsylvania's wording waits for Nick's OK. Remove the todo when it lands.
-  const todo = s.abbreviation === "PA" ? "IW-02 waits for Nick's OK on the wording" : false;
+  const todo = false;
   test(`signing sheet and will agree: ${s.abbreviation}`, { todo }, () => assert.deepEqual(check(s.abbreviation), []));
 }
 

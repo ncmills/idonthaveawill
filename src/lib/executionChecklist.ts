@@ -64,7 +64,7 @@ export function generateExecutionChecklist(
       requirement:
         "Pennsylvania does not require witnesses at the time of signing. However, having 2 witnesses is strongly recommended because it makes probate significantly easier.",
       howTo:
-        "Even though Pennsylvania law doesn't require witnesses when you sign, you should still have 2 adults watch you sign and then sign the will themselves. Without witnesses at signing, the court will require 2 people to identify your handwriting/signature during probate — which is much harder to arrange after you've passed away.",
+        "Even though Pennsylvania law doesn't require witnesses when you sign, you should still have 2 adults watch you sign and then sign below your signature, each adding a printed name, address and date. Your will has no printed witness lines. Without witnesses at signing, the court will require 2 people to identify your handwriting/signature during probate — which is much harder to arrange after you've passed away.",
       why:
         "Pennsylvania is unique — it's the only state that doesn't require witnesses at the time you sign the will. But at probate, someone must still prove the will is genuine. If you had witnesses sign at the time of execution, they can attest to that. Without them, the court requires testimony identifying your signature, which can delay probate and open the door to challenges.",
       citations: [
@@ -145,7 +145,7 @@ export function generateExecutionChecklist(
       why:
         `Witness signatures are what make your will legally valid in ${stateName}. They prove that the signing ceremony actually happened and that the testator (you) appeared willing and competent. If a witness can't be found later, or if the signatures are missing, the will may be denied probate — meaning the court would distribute your estate as if you never wrote a will at all. This is why it's important to choose witnesses who are likely to be reachable in the future.`,
       citations: stateReqs.statute_citations
-        .filter((c) => c.toLowerCase().includes("execution") || c.toLowerCase().includes("witness") || c.toLowerCase().includes("attest"))
+        .filter((c) => c.toLowerCase().includes("execution") || c.toLowerCase().includes("witness") || c.toLowerCase().includes("attest") || c.startsWith("KRS 394.040"))
         .map((c) => ({ text: c })),
       required: true,
     });
@@ -182,7 +182,7 @@ export function generateExecutionChecklist(
         .map((c) => ({ text: c })),
       required: true,
     });
-  } else if (stateReqs.self_proving_affidavit.available) {
+  } else if (stateReqs.self_proving_affidavit.available && answers.state !== "PA") {
     items.push({
       step: step++,
       title: "Get the self-proving affidavit notarized (strongly recommended)",
