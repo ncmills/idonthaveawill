@@ -1231,7 +1231,7 @@
       ],
       "notes": "KRS 394.080"
     },
-    "special_provisions": "Kentucky is a separate property/common law state. Surviving spouse has a dower/curtesy interest and may renounce the will and take a statutory share (KRS 392.020). Kentucky also has a state inheritance tax (rates vary by class of beneficiary). Kentucky is one of only a few states with both an inheritance tax and dower rights",
+    "special_provisions": "Kentucky is a separate property/common law state. Surviving spouse has a dower/curtesy interest and may renounce the will and take a statutory share (KRS 392.020, 392.080). Kentucky also has a state inheritance tax (rates vary by class of beneficiary). Kentucky is one of only a few states with both an inheritance tax and dower rights",
     "statute_citations": [
       "KRS 394.020 (Who may make a will)",
       "KRS 394.030 (Minor can make will, when)",
@@ -1239,7 +1239,7 @@
       "KRS 394.080 (Revocation)",
       "KRS 394.210 (Interested witnesses)",
       "KRS 394.225 (Self-proved will)",
-      "KRS 392.020 (Renunciation by surviving spouse)",
+      "KRS 392.080 (Renunciation by surviving spouse)",
       "KRS 394.706 (Electronic wills)",
       "KRS 394.702 (Electronic wills)"
     ],
@@ -1267,6 +1267,10 @@
       {
         "citation": "KRS 394.225 (Self-proved will)",
         "url": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=36262"
+      },
+      {
+        "citation": "KRS 392.080 (Renunciation by surviving spouse)",
+        "url": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=36181"
       },
       {
         "citation": "KRS 394.706 (Electronic wills)",

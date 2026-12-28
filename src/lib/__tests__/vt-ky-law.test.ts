@@ -63,7 +63,7 @@ test("generated wills carry mutual-presence attestation and a witness block for 
 test("every VT and KY citation has an official https source", () => {
   const cases: [StateRequirements, string[]][] = [
     [VT, ["14 V.S.A. \u00a7 319 (Waiver of will)"]],
-    [KY, ["KRS 392.020 (Renunciation by surviving spouse)"]],
+    [KY, []],
   ];
   for (const [s, skip] of cases) {
     const sources = s.statute_sources!;
