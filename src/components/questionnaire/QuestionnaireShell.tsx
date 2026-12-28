@@ -4,6 +4,7 @@ import { useEffect, useRef } from "react";
 import { AnimatePresence } from "motion/react";
 import { useQuestionnaire } from "@/hooks/useQuestionnaire";
 import { stepScrollTarget } from "@/lib/stepScroll";
+import { shouldRevealClearedNotice } from "@/lib/clearedNotice";
 import ProgressBar from "./ProgressBar";
 import DisclaimerBanner from "@/components/shared/DisclaimerBanner";
 import { trackStepViewed, trackStepCompleted } from "@/lib/tracking";
@@ -84,6 +85,17 @@ export default function QuestionnaireShell() {
     window.scrollTo({ top: stepScrollTarget(sectionTop, window.scrollY) });
   }, [currentStep.id]);
 
+  // When answers are cleared, bring the notice into view on small screens.
+  const noticeRef = useRef<HTMLDivElement>(null);
+  const lastClearedCount = useRef(cleared.length);
+  useEffect(() => {
+    const previous = lastClearedCount.current;
+    lastClearedCount.current = cleared.length;
+    if (shouldRevealClearedNotice(previous, cleared.length)) {
+      noticeRef.current?.scrollIntoView({ block: "center", behavior: "smooth" });
+    }
+  }, [cleared.length]);
+
   const handleNext = () => {
     trackStepCompleted(currentStep.id, currentStepIndex, {
       state: answers.state || undefined,
@@ -115,7 +127,7 @@ export default function QuestionnaireShell() {
         />
 
         {cleared.length > 0 && (
-          <div role="status" className="mt-6 rounded-xl border-2 border-amber-500 bg-amber-50 p-4 text-[14px] text-gray-900">
+          <div ref={noticeRef} role="status" className="mt-6 rounded-xl border-2 border-amber-500 bg-amber-50 p-4 text-[14px] text-gray-900">
             <p><strong>Your family answers changed, so we cleared these choices:</strong></p>
             <ul className="mt-2 list-disc pl-5">
               {cleared.map((c) => <li key={c}>{c}</li>)}
