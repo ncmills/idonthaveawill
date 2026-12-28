@@ -433,7 +433,6 @@
       "CRS 15-11-1301 et seq. (Colorado Uniform Electronic Wills Act)"
     ],
     "last_researched": "2026-08-07",
-    "sourcePendingSince": "2026-11-27",
     "statute_sources": [
       {
         "citation": "CRS 15-11-502 (Execution - witnessed or notarized wills - holographic wills)",
@@ -442,6 +441,21 @@
       },
       {
         "citation": "CRS 15-11-504 (Self-proved will)",
+        "url": "https://olls.info/crs/crs2026-title-15.htm",
+        "checked": "2026-12-28"
+      },
+      {
+        "citation": "CRS 15-11-501 (Who may make a will)",
+        "url": "https://olls.info/crs/crs2026-title-15.htm",
+        "checked": "2026-12-28"
+      },
+      {
+        "citation": "CRS 15-11-507 (Revocation by writing or by act)",
+        "url": "https://olls.info/crs/crs2026-title-15.htm",
+        "checked": "2026-12-28"
+      },
+      {
+        "citation": "CRS 15-11-1301 et seq. (Colorado Uniform Electronic Wills Act)",
         "url": "https://olls.info/crs/crs2026-title-15.htm",
         "checked": "2026-12-28"
       }
@@ -505,7 +519,6 @@
       "Conn. Gen. Stat. \u00a7 45a-258 (Interested witnesses)"
     ],
     "last_researched": "2026-03-24",
-    "sourcePendingSince": "2026-11-27",
     "statute_sources": [
       {
         "citation": "Conn. Gen. Stat. \u00a7 45a-285 (Self-proved wills)",
@@ -519,6 +532,21 @@
       {
         "citation": "Conn. Gen. Stat. \u00a7 45a-258 (Interested witnesses)",
         "url": "https://www.cga.ct.gov/current/pub/chap_802a.htm",
+        "checked": "2026-12-28"
+      },
+      {
+        "citation": "Conn. Gen. Stat. \u00a7 45a-250 (Who may make a will)",
+        "url": "https://www.cga.ct.gov/current/pub/chap_802a.htm",
+        "checked": "2026-12-28"
+      },
+      {
+        "citation": "Conn. Gen. Stat. \u00a7 45a-257 (Revocation of wills)",
+        "url": "https://www.cga.ct.gov/current/pub/chap_802a.htm",
+        "checked": "2026-12-28"
+      },
+      {
+        "citation": "Conn. Gen. Stat. \u00a7 45a-436 (Statutory share)",
+        "url": "https://www.cga.ct.gov/current/pub/chap_802b.htm",
         "checked": "2026-12-28"
       }
     ]
@@ -838,6 +866,16 @@
       },
       {
         "citation": "O.C.G.A. \u00a7 53-4-24 (Self-proved wills)",
+        "url": "https://www.legis.ga.gov/api/document/docs/default-source/joint-features-document-library/t52-t53-(v40)-2021-pdf.pdf?sfvrsn=d23ba203_0",
+        "checked": "2026-12-28"
+      },
+      {
+        "citation": "O.C.G.A. \u00a7 53-4-10 (Who may make a will)",
+        "url": "https://www.legis.ga.gov/api/document/docs/default-source/joint-features-document-library/t52-t53-(v40)-2021-pdf.pdf?sfvrsn=d23ba203_0",
+        "checked": "2026-12-28"
+      },
+      {
+        "citation": "O.C.G.A. \u00a7 53-3-1 (Year's support)",
         "url": "https://www.legis.ga.gov/api/document/docs/default-source/joint-features-document-library/t52-t53-(v40)-2021-pdf.pdf?sfvrsn=d23ba203_0",
         "checked": "2026-12-28"
       }
@@ -1271,11 +1309,35 @@
       "K.S.A. \u00a7 59-619 (Oral wills; time for probate)"
     ],
     "last_researched": "2026-03-24",
-    "sourcePendingSince": "2026-11-27",
     "statute_sources": [
       {
         "citation": "K.S.A. \u00a7 59-606 (Execution of wills; self-proving)",
         "url": "https://ksrevisor.gov/statutes/chapters/ch59/059_006_0006.html",
+        "checked": "2026-12-28"
+      },
+      {
+        "citation": "K.S.A. \u00a7 59-601 (Who may make a will)",
+        "url": "https://ksrevisor.gov/statutes/chapters/ch59/059_006_0001.html",
+        "checked": "2026-12-28"
+      },
+      {
+        "citation": "K.S.A. \u00a7 59-608 (Nuncupative wills)",
+        "url": "https://ksrevisor.gov/statutes/chapters/ch59/059_006_0008.html",
+        "checked": "2026-12-28"
+      },
+      {
+        "citation": "K.S.A. \u00a7 59-611 (Revocation)",
+        "url": "https://ksrevisor.gov/statutes/chapters/ch59/059_006_0011.html",
+        "checked": "2026-12-28"
+      },
+      {
+        "citation": "K.S.A. \u00a7 59-6a202 (Elective share)",
+        "url": "https://ksrevisor.gov/statutes/chapters/ch59/059_006a_0202.html",
+        "checked": "2026-12-28"
+      },
+      {
+        "citation": "K.S.A. \u00a7 59-619 (Oral wills; time for probate)",
+        "url": "https://ksrevisor.gov/statutes/chapters/ch59/059_006_0019.html",
         "checked": "2026-12-28"
       }
     ]
@@ -1600,6 +1662,16 @@
       {
         "citation": "Md. Code, Est. & Trusts \u00a7 4-102(c)-(d) (Electronic and remotely witnessed wills)",
         "url": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=get&section=4-102",
+        "checked": "2026-12-28"
+      },
+      {
+        "citation": "Md. Code, Est. & Trusts \u00a7 4-103 (Holographic wills \u2014 military)",
+        "url": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=get&section=4-103",
+        "checked": "2026-12-28"
+      },
+      {
+        "citation": "Md. Code, Est. & Trusts \u00a7 4-105 (Revocation)",
+        "url": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=get&section=4-105",
         "checked": "2026-12-28"
       }
     ]
@@ -2386,7 +2458,6 @@
       "N.J.S.A. 3B:8-1 (Elective share)"
     ],
     "last_researched": "2026-03-24",
-    "sourcePendingSince": "2026-11-27",
     "statute_sources": [
       {
         "citation": "N.J.S.A. 3B:3-2 (Execution of wills)",
@@ -2401,6 +2472,26 @@
       {
         "citation": "N.J.S.A. 3B:3-8 (Interested witnesses)",
         "url": "https://lis.njleg.state.nj.us/nxt/gateway.dll?f=xhitlist&xhitlist_q=%223B%3A3-8%22&xhitlist_x=advanced&xhitlist_s=relevance-weight&xhitlist_mh=99999&xhitlist_d=&xhitlist_hc=%5BXML%5D%5BKwic%2C3000%5D&xhitlist_xsl=xhitlist.xsl&xhitlist_vpc=first&xhitlist_vps=20&xhitlist_sel=title%3Bpath%3Bcontent-type%3Bhome-title%3Bitem-bookmark%3Btitle-path%3Bhit-context&vid=Publish%3A10.1048%2FEnu",
+        "checked": "2026-12-28"
+      },
+      {
+        "citation": "N.J.S.A. 3B:3-1 (Who may make a will)",
+        "url": "https://lis.njleg.state.nj.us/nxt/gateway.dll?f=xhitlist&xhitlist_q=%223B%3A3-1%22&xhitlist_x=advanced&xhitlist_s=relevance-weight&xhitlist_mh=99999&xhitlist_d=&xhitlist_hc=%5BXML%5D%5BKwic%2C3000%5D&xhitlist_xsl=xhitlist.xsl&xhitlist_vpc=first&xhitlist_vps=20&xhitlist_sel=title%3Bpath%3Bcontent-type%3Bhome-title%3Bitem-bookmark%3Btitle-path%3Bhit-context&vid=Publish%3A10.1048%2FEnu",
+        "checked": "2026-12-28"
+      },
+      {
+        "citation": "N.J.S.A. 3B:3-3 (Writings intended as wills)",
+        "url": "https://lis.njleg.state.nj.us/nxt/gateway.dll?f=xhitlist&xhitlist_q=%223B%3A3-3%22&xhitlist_x=advanced&xhitlist_s=relevance-weight&xhitlist_mh=99999&xhitlist_d=&xhitlist_hc=%5BXML%5D%5BKwic%2C3000%5D&xhitlist_xsl=xhitlist.xsl&xhitlist_vpc=first&xhitlist_vps=20&xhitlist_sel=title%3Bpath%3Bcontent-type%3Bhome-title%3Bitem-bookmark%3Btitle-path%3Bhit-context&vid=Publish%3A10.1048%2FEnu",
+        "checked": "2026-12-28"
+      },
+      {
+        "citation": "N.J.S.A. 3B:3-13 (Revocation)",
+        "url": "https://lis.njleg.state.nj.us/nxt/gateway.dll?f=xhitlist&xhitlist_q=%223B%3A3-13%22&xhitlist_x=advanced&xhitlist_s=relevance-weight&xhitlist_mh=99999&xhitlist_d=&xhitlist_hc=%5BXML%5D%5BKwic%2C3000%5D&xhitlist_xsl=xhitlist.xsl&xhitlist_vpc=first&xhitlist_vps=20&xhitlist_sel=title%3Bpath%3Bcontent-type%3Bhome-title%3Bitem-bookmark%3Btitle-path%3Bhit-context&vid=Publish%3A10.1048%2FEnu",
+        "checked": "2026-12-28"
+      },
+      {
+        "citation": "N.J.S.A. 3B:8-1 (Elective share)",
+        "url": "https://lis.njleg.state.nj.us/nxt/gateway.dll?f=xhitlist&xhitlist_q=%223B%3A8-1%22&xhitlist_x=advanced&xhitlist_s=relevance-weight&xhitlist_mh=99999&xhitlist_d=&xhitlist_hc=%5BXML%5D%5BKwic%2C3000%5D&xhitlist_xsl=xhitlist.xsl&xhitlist_vpc=first&xhitlist_vps=20&xhitlist_sel=title%3Bpath%3Bcontent-type%3Bhome-title%3Bitem-bookmark%3Btitle-path%3Bhit-context&vid=Publish%3A10.1048%2FEnu",
         "checked": "2026-12-28"
       }
     ]
@@ -2680,7 +2771,6 @@
       "NDCC \u00a7 30.1-05-01 (Elective share)"
     ],
     "last_researched": "2026-03-24",
-    "sourcePendingSince": "2026-11-27",
     "statute_sources": [
       {
         "citation": "NDCC \u00a7 30.1-08-02 (Execution; holographic wills)",
@@ -2695,6 +2785,26 @@
       {
         "citation": "NDCC \u00a7 30.1-08-05 (Interested witnesses)",
         "url": "https://ndlegis.gov/cencode/t30-1c08.pdf",
+        "checked": "2026-12-28"
+      },
+      {
+        "citation": "NDCC \u00a7 30.1-08-01 (Who may make a will)",
+        "url": "https://ndlegis.gov/cencode/t30-1c08.pdf",
+        "checked": "2026-12-28"
+      },
+      {
+        "citation": "NDCC \u00a7 30.1-08-07 (Revocation)",
+        "url": "https://ndlegis.gov/cencode/t30-1c08.pdf",
+        "checked": "2026-12-28"
+      },
+      {
+        "citation": "NDCC Ch. 30.1-37 (Electronic wills)",
+        "url": "https://ndlegis.gov/cencode/t30-1c37.pdf",
+        "checked": "2026-12-28"
+      },
+      {
+        "citation": "NDCC \u00a7 30.1-05-01 (Elective share)",
+        "url": "https://ndlegis.gov/cencode/t30-1c05.pdf",
         "checked": "2026-12-28"
       }
     ]
@@ -3160,7 +3270,6 @@
       "S.C. Code \u00a7 62-2-201 (Elective share)"
     ],
     "last_researched": "2026-03-24",
-    "sourcePendingSince": "2026-11-27",
     "statute_sources": [
       {
         "citation": "S.C. Code \u00a7 62-2-502 (Execution of wills)",
@@ -3175,6 +3284,21 @@
       {
         "citation": "S.C. Code \u00a7 62-2-504 (Interested witnesses)",
         "url": "https://www.scstatehouse.gov/code/t62c002",
+        "checked": "2026-12-28"
+      },
+      {
+        "citation": "S.C. Code \u00a7 62-2-501 (Who may make a will)",
+        "url": "https://www.scstatehouse.gov/code/t62c002.php",
+        "checked": "2026-12-28"
+      },
+      {
+        "citation": "S.C. Code \u00a7 62-2-506 (Revocation)",
+        "url": "https://www.scstatehouse.gov/code/t62c002.php",
+        "checked": "2026-12-28"
+      },
+      {
+        "citation": "S.C. Code \u00a7 62-2-201 (Elective share)",
+        "url": "https://www.scstatehouse.gov/code/t62c002.php",
         "checked": "2026-12-28"
       }
     ]
@@ -3456,7 +3580,6 @@
       "Utah Code 75-2-1401 et seq. (Uniform Electronic Wills Act)"
     ],
     "last_researched": "2026-03-24",
-    "sourcePendingSince": "2026-11-27",
     "statute_sources": [
       {
         "citation": "Utah Code 75-2-501 (Who may make a will)",
@@ -3473,6 +3596,16 @@
       {
         "citation": "Utah Code 75-2-202 (Elective share)",
         "url": "https://le.utah.gov/xcode/Title75/Chapter2/C75-2-S202_1800010118000101.html"
+      },
+      {
+        "citation": "Utah Code 75-2-507 (Revocation by writing or by act)",
+        "url": "https://le.utah.gov/xcode/Title75/Chapter2/75-2-S507.html",
+        "checked": "2026-12-28"
+      },
+      {
+        "citation": "Utah Code 75-2-1401 et seq. (Uniform Electronic Wills Act)",
+        "url": "https://le.utah.gov/xcode/Title75/Chapter2/75-2-S1405.html",
+        "checked": "2026-12-28"
       }
     ]
   },
@@ -3942,7 +4075,6 @@
       "Wyo. Stat. 2-6-117 (Revocation by writing or by act)"
     ],
     "last_researched": "2026-03-24",
-    "sourcePendingSince": "2026-11-27",
     "statute_sources": [
       {
         "citation": "Wyo. Stat. 2-6-112 (Will to be in writing; witnesses; signature; subscribing witness not to benefit)",
@@ -3956,6 +4088,16 @@
       },
       {
         "citation": "Wyo. Stat. 2-6-114 (Self-proving wills)",
+        "url": "https://wyoleg.gov/statutes/compress/title02.pdf",
+        "checked": "2026-12-28"
+      },
+      {
+        "citation": "Wyo. Stat. 2-6-101 (Who may make a will)",
+        "url": "https://wyoleg.gov/statutes/compress/title02.pdf",
+        "checked": "2026-12-28"
+      },
+      {
+        "citation": "Wyo. Stat. 2-6-117 (Revocation by writing or by act)",
         "url": "https://wyoleg.gov/statutes/compress/title02.pdf",
         "checked": "2026-12-28"
       }
