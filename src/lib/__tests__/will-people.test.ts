@@ -141,3 +141,5 @@ test("each step asks for the person before Continue (IW-01, IW-03)", () => {
   assert.deepEqual(stepProblems(base({ includeDigitalAssets: false }), "digital"), []);
   assert.deepEqual(stepProblems(base({ pets: [pet()] }), "pets"), []);
 });
+
+// Release note: the host skips a build when the newest commit only touches docs, so code goes last.
