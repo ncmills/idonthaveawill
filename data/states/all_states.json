@@ -55,7 +55,24 @@
       "Ala. Code \u00a7 43-8-136 (Revocation)"
     ],
     "last_researched": "2026-07-01",
-    "sourcePendingSince": "2026-11-27"
+    "sourcePendingSince": "2026-11-27",
+    "statute_sources": [
+      {
+        "citation": "Ala. Code \u00a7 43-8-131 (Execution of wills)",
+        "url": "https://alison.legislature.state.al.us/code-of-alabama?section=43-8-131",
+        "checked": "2026-12-28"
+      },
+      {
+        "citation": "Ala. Code \u00a7 43-8-132 (Self-proved wills)",
+        "url": "https://alison.legislature.state.al.us/code-of-alabama?section=43-8-132",
+        "checked": "2026-12-28"
+      },
+      {
+        "citation": "Ala. Code \u00a7 43-8-134 (Interested witnesses)",
+        "url": "https://alison.legislature.state.al.us/code-of-alabama?section=43-8-134",
+        "checked": "2026-12-28"
+      }
+    ]
   },
   {
     "state": "Alaska",
@@ -416,7 +433,19 @@
       "CRS 15-11-1301 et seq. (Colorado Uniform Electronic Wills Act)"
     ],
     "last_researched": "2026-08-07",
-    "sourcePendingSince": "2026-11-27"
+    "sourcePendingSince": "2026-11-27",
+    "statute_sources": [
+      {
+        "citation": "CRS 15-11-502 (Execution - witnessed or notarized wills - holographic wills)",
+        "url": "https://olls.info/crs/crs2026-title-15.htm",
+        "checked": "2026-12-28"
+      },
+      {
+        "citation": "CRS 15-11-504 (Self-proved will)",
+        "url": "https://olls.info/crs/crs2026-title-15.htm",
+        "checked": "2026-12-28"
+      }
+    ]
   },
   {
     "state": "Connecticut",
@@ -481,6 +510,16 @@
       {
         "citation": "Conn. Gen. Stat. \u00a7 45a-285 (Self-proved wills)",
         "url": "https://www.cga.ct.gov/2025/pub/chap_802b.htm"
+      },
+      {
+        "citation": "Conn. Gen. Stat. \u00a7 45a-251 (Execution of wills)",
+        "url": "https://www.cga.ct.gov/current/pub/chap_802a.htm",
+        "checked": "2026-12-28"
+      },
+      {
+        "citation": "Conn. Gen. Stat. \u00a7 45a-258 (Interested witnesses)",
+        "url": "https://www.cga.ct.gov/current/pub/chap_802a.htm",
+        "checked": "2026-12-28"
       }
     ]
   },
@@ -547,6 +586,11 @@
       {
         "citation": "12 Del. C. \u00a7 202 (Execution of wills)",
         "url": "https://delcode.delaware.gov/title12/c002/sc01/index.html"
+      },
+      {
+        "citation": "12 Del. C. \u00a7 1305 (Self-proved wills)",
+        "url": "https://delcode.delaware.gov/title12/c013/index.html",
+        "checked": "2026-12-28"
       }
     ]
   },
@@ -631,6 +675,11 @@
       {
         "citation": "D.C. Law 24-296 (Uniform Electronic Wills Amendment Act of 2022)",
         "url": "https://code.dccouncil.gov/us/dc/council/laws/24-296"
+      },
+      {
+        "citation": "DC Code 18-908 (Electronic will self-proving)",
+        "url": "https://code.dccouncil.gov/us/dc/council/code/sections/18-908",
+        "checked": "2026-12-28"
       }
     ]
   },
@@ -780,7 +829,19 @@
       "O.C.G.A. \u00a7 53-3-1 (Year's support)"
     ],
     "last_researched": "2026-03-24",
-    "sourcePendingSince": "2026-11-27"
+    "sourcePendingSince": "2026-11-27",
+    "statute_sources": [
+      {
+        "citation": "O.C.G.A. \u00a7 53-4-20 (Execution of wills)",
+        "url": "https://www.legis.ga.gov/api/document/docs/default-source/joint-features-document-library/t52-t53-(v40)-pdf2e185e0ef96590baac48052c10a0a09c.pdf?sfvrsn=d27dce28_0",
+        "checked": "2026-12-28"
+      },
+      {
+        "citation": "O.C.G.A. \u00a7 53-4-24 (Self-proved wills)",
+        "url": "https://www.legis.ga.gov/api/document/docs/default-source/joint-features-document-library/t52-t53-(v40)-2021-pdf.pdf?sfvrsn=d23ba203_0",
+        "checked": "2026-12-28"
+      }
+    ]
   },
   {
     "state": "Hawaii",
@@ -848,6 +909,16 @@
       {
         "citation": "HRS 560:2-202 (Elective share)",
         "url": "https://data.capitol.hawaii.gov/hrscurrent/Vol12_Ch0501-0588/HRS0560/HRS_0560-0002-0202.htm"
+      },
+      {
+        "citation": "HRS 560:2-502 (Execution; witnessed wills; holographic wills)",
+        "url": "https://data.capitol.hawaii.gov/hrscurrent/Vol12_Ch0501-0588/HRS0560/HRS_0560-0002-0502.htm",
+        "checked": "2026-12-28"
+      },
+      {
+        "citation": "HRS 560:2-504 (Self-proved will)",
+        "url": "https://data.capitol.hawaii.gov/hrscurrent/Vol12_Ch0501-0588/HRS0560/HRS_0560-0002-0504.htm",
+        "checked": "2026-12-28"
       }
     ]
   },
@@ -1062,7 +1133,14 @@
       "IC 29-1-3-1 (Elective share)"
     ],
     "last_researched": "2026-03-24",
-    "sourcePendingSince": "2026-11-27"
+    "sourcePendingSince": "2026-11-27",
+    "statute_sources": [
+      {
+        "citation": "IC 29-1-5-3.1 (Self-proved wills)",
+        "url": "https://iga.in.gov/ic/2026/Title_29/Article_1/Chapter_5.pdf",
+        "checked": "2026-12-28"
+      }
+    ]
   },
   {
     "state": "Iowa",
@@ -1122,7 +1200,19 @@
       "Iowa Code \u00a7 599.1 (Period of minority)"
     ],
     "last_researched": "2026-03-24",
-    "sourcePendingSince": "2026-11-27"
+    "sourcePendingSince": "2026-11-27",
+    "statute_sources": [
+      {
+        "citation": "Iowa Code \u00a7 633.281 (Interested witnesses)",
+        "url": "https://www.legis.iowa.gov/docs/code/2025/633.281.pdf",
+        "checked": "2026-12-28"
+      },
+      {
+        "citation": "Iowa Code \u00a7 633.280 (Who may witness)",
+        "url": "https://www.legis.iowa.gov/docs/code/2026/633.280.pdf",
+        "checked": "2026-12-28"
+      }
+    ]
   },
   {
     "state": "Kansas",
@@ -1181,7 +1271,14 @@
       "K.S.A. \u00a7 59-619 (Oral wills; time for probate)"
     ],
     "last_researched": "2026-03-24",
-    "sourcePendingSince": "2026-11-27"
+    "sourcePendingSince": "2026-11-27",
+    "statute_sources": [
+      {
+        "citation": "K.S.A. \u00a7 59-606 (Execution of wills; self-proving)",
+        "url": "https://ksrevisor.gov/statutes/chapters/ch59/059_006_0006.html",
+        "checked": "2026-12-28"
+      }
+    ]
   },
   {
     "state": "Kentucky",
@@ -1281,8 +1378,7 @@
         "url": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57697"
       }
     ],
-    "last_researched": "2026-03-24",
-    "sourcePendingSince": "2026-11-27"
+    "last_researched": "2026-03-24"
   },
   {
     "state": "Louisiana",
@@ -1350,6 +1446,16 @@
       {
         "citation": "La. C.C. art. 1493 (Forced heirship)",
         "url": "https://www.legis.la.gov/legis/Law.aspx?d=108811"
+      },
+      {
+        "citation": "La. C.C. art. 1575 (Olographic testament)",
+        "url": "https://www.legis.la.gov/legis/Law.aspx?d=108900",
+        "checked": "2026-12-28"
+      },
+      {
+        "citation": "La. C.C. art. 1576 (Notarial testament)",
+        "url": "https://legis.la.gov/legis/Law.aspx?d=108901",
+        "checked": "2026-12-28"
       }
     ]
   },
@@ -1418,6 +1524,11 @@
       {
         "citation": "18-C MRS \u00a7 2-502 (Execution; witnessed or holographic wills)",
         "url": "https://legislature.maine.gov/statutes/18-C/title18-Csec2-502.html"
+      },
+      {
+        "citation": "18-C MRS \u00a7 2-503 (Self-proved will)",
+        "url": "https://legislature.maine.gov/statutes/18-C/title18-Csec2-503.html",
+        "checked": "2026-12-28"
       }
     ]
   },
@@ -1479,7 +1590,19 @@
       "Md. Code, Est. & Trusts \u00a7 3-203 (Elective share)"
     ],
     "last_researched": "2026-03-24",
-    "sourcePendingSince": "2026-11-27"
+    "sourcePendingSince": "2026-11-27",
+    "statute_sources": [
+      {
+        "citation": "Md. Code, Est. & Trusts \u00a7 4-102 (Execution of wills)",
+        "url": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=get&section=4-102",
+        "checked": "2026-12-28"
+      },
+      {
+        "citation": "Md. Code, Est. & Trusts \u00a7 4-102(c)-(d) (Electronic and remotely witnessed wills)",
+        "url": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=get&section=4-102",
+        "checked": "2026-12-28"
+      }
+    ]
   },
   {
     "state": "Massachusetts",
@@ -1920,7 +2043,19 @@
       "MCA 72-2-232 (Elective share)"
     ],
     "last_researched": "2026-03-24",
-    "sourcePendingSince": "2026-11-27"
+    "sourcePendingSince": "2026-11-27",
+    "statute_sources": [
+      {
+        "citation": "MCA 72-2-522 (Execution; witnessed wills; holographic wills)",
+        "url": "https://mca.legmt.gov/bills/mca/title_0720/chapter_0020/part_0050/section_0220/0720-0020-0050-0220.html",
+        "checked": "2026-12-28"
+      },
+      {
+        "citation": "MCA 72-2-524 (Self-proved will)",
+        "url": "https://mca.legmt.gov/bills/mca/title_0720/chapter_0020/part_0050/section_0240/0720-0020-0050-0240.html",
+        "checked": "2026-12-28"
+      }
+    ]
   },
   {
     "state": "Nebraska",
@@ -2067,7 +2202,6 @@
       "NRS 133.120 (Revocation of wills)"
     ],
     "last_researched": "2026-03-24",
-    "sourcePendingSince": "2026-11-27",
     "statute_sources": [
       {
         "citation": "NRS 133.020 (Who may make a will)",
@@ -2252,7 +2386,24 @@
       "N.J.S.A. 3B:8-1 (Elective share)"
     ],
     "last_researched": "2026-03-24",
-    "sourcePendingSince": "2026-11-27"
+    "sourcePendingSince": "2026-11-27",
+    "statute_sources": [
+      {
+        "citation": "N.J.S.A. 3B:3-2 (Execution of wills)",
+        "url": "https://lis.njleg.state.nj.us/nxt/gateway.dll?f=xhitlist&xhitlist_q=%223B%3A3-2%22&xhitlist_x=advanced&xhitlist_s=relevance-weight&xhitlist_mh=99999&xhitlist_d=&xhitlist_hc=%5BXML%5D%5BKwic%2C3000%5D&xhitlist_xsl=xhitlist.xsl&xhitlist_vpc=first&xhitlist_vps=20&xhitlist_sel=title%3Bpath%3Bcontent-type%3Bhome-title%3Bitem-bookmark%3Btitle-path%3Bhit-context&vid=Publish%3A10.1048%2FEnu",
+        "checked": "2026-12-28"
+      },
+      {
+        "citation": "N.J.S.A. 3B:3-4 (Self-proved wills)",
+        "url": "https://lis.njleg.state.nj.us/nxt/gateway.dll?f=xhitlist&xhitlist_q=%223B%3A3-4%22&xhitlist_x=advanced&xhitlist_s=relevance-weight&xhitlist_mh=99999&xhitlist_d=&xhitlist_hc=%5BXML%5D%5BKwic%2C3000%5D&xhitlist_xsl=xhitlist.xsl&xhitlist_vpc=first&xhitlist_vps=20&xhitlist_sel=title%3Bpath%3Bcontent-type%3Bhome-title%3Bitem-bookmark%3Btitle-path%3Bhit-context&vid=Publish%3A10.1048%2FEnu",
+        "checked": "2026-12-28"
+      },
+      {
+        "citation": "N.J.S.A. 3B:3-8 (Interested witnesses)",
+        "url": "https://lis.njleg.state.nj.us/nxt/gateway.dll?f=xhitlist&xhitlist_q=%223B%3A3-8%22&xhitlist_x=advanced&xhitlist_s=relevance-weight&xhitlist_mh=99999&xhitlist_d=&xhitlist_hc=%5BXML%5D%5BKwic%2C3000%5D&xhitlist_xsl=xhitlist.xsl&xhitlist_vpc=first&xhitlist_vps=20&xhitlist_sel=title%3Bpath%3Bcontent-type%3Bhome-title%3Bitem-bookmark%3Btitle-path%3Bhit-context&vid=Publish%3A10.1048%2FEnu",
+        "checked": "2026-12-28"
+      }
+    ]
   },
   {
     "state": "New Mexico",
@@ -2462,9 +2613,13 @@
       {
         "citation": "N.C.G.S. \u00a7 30-3.1 (Elective share)",
         "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_30/GS_30-3.1.html"
+      },
+      {
+        "citation": "N.C.G.S. \u00a7 31-11.6 (Self-proved wills)",
+        "url": "https://www3.ncleg.gov/EnactedLegislation/Statutes/HTML/ByChapter/Chapter_31.html",
+        "checked": "2026-12-28"
       }
-    ],
-    "sourcePendingSince": "2026-11-27"
+    ]
   },
   {
     "state": "North Dakota",
@@ -2525,7 +2680,24 @@
       "NDCC \u00a7 30.1-05-01 (Elective share)"
     ],
     "last_researched": "2026-03-24",
-    "sourcePendingSince": "2026-11-27"
+    "sourcePendingSince": "2026-11-27",
+    "statute_sources": [
+      {
+        "citation": "NDCC \u00a7 30.1-08-02 (Execution; holographic wills)",
+        "url": "https://ndlegis.gov/cencode/t30-1c08.pdf",
+        "checked": "2026-12-28"
+      },
+      {
+        "citation": "NDCC \u00a7 30.1-08-04 (Self-proved wills)",
+        "url": "https://ndlegis.gov/cencode/t30-1c08.pdf",
+        "checked": "2026-12-28"
+      },
+      {
+        "citation": "NDCC \u00a7 30.1-08-05 (Interested witnesses)",
+        "url": "https://ndlegis.gov/cencode/t30-1c08.pdf",
+        "checked": "2026-12-28"
+      }
+    ]
   },
   {
     "state": "Ohio",
@@ -2674,7 +2846,14 @@
       "84 Okla. Stat. \u00a7 44 (Elective share)"
     ],
     "last_researched": "2026-03-24",
-    "sourcePendingSince": "2026-11-27"
+    "sourcePendingSince": "2026-11-27",
+    "statute_sources": [
+      {
+        "citation": "84 Okla. Stat. \u00a7 55(5) (Self-proved wills)",
+        "url": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os84.pdf",
+        "checked": "2026-12-28"
+      }
+    ]
   },
   {
     "state": "Oregon",
@@ -2826,7 +3005,6 @@
       "20 Pa.C.S. \u00a7 3132.1 (Self-proved wills)"
     ],
     "last_researched": "2026-03-24",
-    "sourcePendingSince": "2026-11-27",
     "statute_sources": [
       {
         "citation": "20 Pa.C.S. \u00a7 2501 (Who may make a will)",
@@ -2887,9 +3065,9 @@
       "notes": "Holographic wills are not recognized in Rhode Island"
     },
     "nuncupative_wills": {
-    "recognized": false,
-    "notes": "Oral wills are not generally recognized in Rhode Island. R.I. Gen. Laws § 33-5-6 only lets a soldier or airman in actual military service, or a mariner or sailor at sea, dispose of personal estate by will as he or she might heretofore have done; it does not authorize oral wills for other people"
-  },
+      "recognized": false,
+      "notes": "Oral wills are not generally recognized in Rhode Island. R.I. Gen. Laws \u00a7 33-5-6 only lets a soldier or airman in actual military service, or a mariner or sailor at sea, dispose of personal estate by will as he or she might heretofore have done; it does not authorize oral wills for other people"
+    },
     "revocation": {
       "methods": [
         "Executing a subsequent will or codicil",
@@ -2917,6 +3095,11 @@
       {
         "citation": "R.I. Gen. Laws \u00a7 33-5-5 (Execution of wills)",
         "url": "https://webserver.rilegislature.gov/Statutes/TITLE33/33-5/33-5-5.htm"
+      },
+      {
+        "citation": "R.I. Gen. Laws \u00a7 33-7-26 (Self-proved wills)",
+        "url": "https://webserver.rilegislature.gov/Statutes/TITLE33/33-7/33-7-26.htm",
+        "checked": "2026-12-28"
       }
     ]
   },
@@ -2977,7 +3160,24 @@
       "S.C. Code \u00a7 62-2-201 (Elective share)"
     ],
     "last_researched": "2026-03-24",
-    "sourcePendingSince": "2026-11-27"
+    "sourcePendingSince": "2026-11-27",
+    "statute_sources": [
+      {
+        "citation": "S.C. Code \u00a7 62-2-502 (Execution of wills)",
+        "url": "https://www.scstatehouse.gov/code/t62c002",
+        "checked": "2026-12-28"
+      },
+      {
+        "citation": "S.C. Code \u00a7 62-2-503 (Attestation and self-proving)",
+        "url": "https://www.scstatehouse.gov/code/t62c002",
+        "checked": "2026-12-28"
+      },
+      {
+        "citation": "S.C. Code \u00a7 62-2-504 (Interested witnesses)",
+        "url": "https://www.scstatehouse.gov/code/t62c002",
+        "checked": "2026-12-28"
+      }
+    ]
   },
   {
     "state": "South Dakota",
@@ -3036,7 +3236,24 @@
       "SDCL \u00a7 29A-2-202 (Elective share)"
     ],
     "last_researched": "2026-03-24",
-    "sourcePendingSince": "2026-11-27"
+    "sourcePendingSince": "2026-11-27",
+    "statute_sources": [
+      {
+        "citation": "SDCL \u00a7 29A-2-502 (Execution; holographic wills)",
+        "url": "https://sdlegislature.gov/Statutes/29A-2-502",
+        "checked": "2026-12-28"
+      },
+      {
+        "citation": "SDCL \u00a7 29A-2-504 (Self-proved wills)",
+        "url": "https://sdlegislature.gov/api/Statutes/29A-2-504.html?all=true",
+        "checked": "2026-12-28"
+      },
+      {
+        "citation": "SDCL \u00a7 29A-2-505 (Interested witnesses)",
+        "url": "https://sdlegislature.gov/api/Statutes/29A-2-505.html?all=true",
+        "checked": "2026-12-28"
+      }
+    ]
   },
   {
     "state": "Tennessee",
@@ -3156,7 +3373,29 @@
       "Tex. Est. Code 254.002 (Interested witnesses)"
     ],
     "last_researched": "2026-03-24",
-    "sourcePendingSince": "2026-11-27"
+    "sourcePendingSince": "2026-11-27",
+    "statute_sources": [
+      {
+        "citation": "Tex. Est. Code 251.051 (Written, signed, and attested)",
+        "url": "https://statutes.capitol.texas.gov/docviewer/?docName=ES.251.htm",
+        "checked": "2026-12-28"
+      },
+      {
+        "citation": "Tex. Est. Code 251.052 (Exception for holographic wills)",
+        "url": "https://statutes.capitol.texas.gov/docviewer/?docName=ES.251.htm",
+        "checked": "2026-12-28"
+      },
+      {
+        "citation": "Tex. Est. Code 251.104 (Self-proving affidavit requirements)",
+        "url": "https://statutes.capitol.texas.gov/docviewer/?docName=ES.251.htm",
+        "checked": "2026-12-28"
+      },
+      {
+        "citation": "Tex. Est. Code 254.002 (Interested witnesses)",
+        "url": "https://statutes.capitol.texas.gov/?tab=2&code=ES&chapter=ES.254&artSec=254.002",
+        "checked": "2026-12-28"
+      }
+    ]
   },
   {
     "state": "Utah",
@@ -3553,7 +3792,14 @@
       "W. Va. Code \u00a7 42-3-1 (Elective share)"
     ],
     "last_researched": "2026-03-24",
-    "sourcePendingSince": "2026-11-27"
+    "sourcePendingSince": "2026-11-27",
+    "statute_sources": [
+      {
+        "citation": "W. Va. Code \u00a7 41-5-15 (Self-proved wills)",
+        "url": "https://code.wvlegislature.gov/pdf/41-5/",
+        "checked": "2026-12-28"
+      }
+    ]
   },
   {
     "state": "Wisconsin",
@@ -3626,6 +3872,16 @@
       {
         "citation": "Wis. Stat. \u00a7 861.02 (Elective share)",
         "url": "https://docs.legis.wisconsin.gov/statutes/statutes/861/II/02"
+      },
+      {
+        "citation": "Wis. Stat. \u00a7 853.03 (Execution of wills)",
+        "url": "https://docs.legis.wisconsin.gov/statutes/statutes/853/i/03/2",
+        "checked": "2026-12-28"
+      },
+      {
+        "citation": "Wis. Stat. \u00a7 853.04 (Self-proved wills)",
+        "url": "https://docs.legis.wisconsin.gov/document/statutes/853.04",
+        "checked": "2026-12-28"
       }
     ]
   },
@@ -3686,6 +3942,23 @@
       "Wyo. Stat. 2-6-117 (Revocation by writing or by act)"
     ],
     "last_researched": "2026-03-24",
-    "sourcePendingSince": "2026-11-27"
+    "sourcePendingSince": "2026-11-27",
+    "statute_sources": [
+      {
+        "citation": "Wyo. Stat. 2-6-112 (Will to be in writing; witnesses; signature; subscribing witness not to benefit)",
+        "url": "https://wyoleg.gov/statutes/compress/title02.pdf",
+        "checked": "2026-12-28"
+      },
+      {
+        "citation": "Wyo. Stat. 2-6-113 (Holographic wills)",
+        "url": "https://wyoleg.gov/statutes/compress/title02.pdf",
+        "checked": "2026-12-28"
+      },
+      {
+        "citation": "Wyo. Stat. 2-6-114 (Self-proving wills)",
+        "url": "https://wyoleg.gov/statutes/compress/title02.pdf",
+        "checked": "2026-12-28"
+      }
+    ]
   }
 ]

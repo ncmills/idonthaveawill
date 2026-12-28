@@ -31,6 +31,16 @@ jobs:
           echo "count=$(node -e 'const d=require(process.argv[1]);console.log(d.statute.length+d.pending.length)' "$RUNNER_TEMP/due.json")" >> "$GITHUB_OUTPUT"
         id: list
 
+      # DUETLAW1: has a page we rely on changed? Reports and holds for review; never edits data.
+      - name: Check will-law sources
+        id: sources
+        run: |
+          set +e
+          node scripts/check-law-sources.mjs > "$RUNNER_TEMP/sources.txt"
+          echo "failed=$?" >> "$GITHUB_OUTPUT"
+          { echo; echo "## Will-law source pages (scripts/check-law-sources.mjs)"; echo; grep -vE '^(NEW|unchanged) ' "$RUNNER_TEMP/sources.txt" | sed 's/^/- /'; } >> "$RUNNER_TEMP/body.md"
+          cat "$RUNNER_TEMP/sources.txt"
+
       - name: Open or update the issue
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -43,9 +53,14 @@ jobs:
           if [ -n "$NUM" ]; then
             gh issue edit "$NUM" --body-file "$RUNNER_TEMP/body.md"
             echo "updated #$NUM ($COUNT due)"
-          elif [ "$COUNT" -gt 0 ]; then
+          elif [ "$COUNT" -gt 0 ] || [ "${{ steps.sources.outputs.failed }}" != "0" ]; then
             gh issue create --title "$TITLE" --body-file "$RUNNER_TEMP/body.md"
             echo "opened issue ($COUNT due)"
           else
             echo "nothing due; no open issue"
           fi
+
+      # A failed job is what makes GitHub send the e-mail.
+      - name: Fail when a source changed or could not be fetched
+        if: steps.sources.outputs.failed != '0'
+        run: exit 1

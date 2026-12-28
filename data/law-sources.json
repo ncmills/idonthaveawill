@@ -1,0 +1,138 @@
+[
+ {
+  "id": "md-code",
+  "label": "Maryland General Assembly statute pages",
+  "url": "https://mgaleg.maryland.gov/2026RS/Statute_Web/get/5-303.pdf",
+  "script": "yes",
+  "mustContain": [
+   "5-303"
+  ],
+  "how": "Download each section page and compare the text with the last copy",
+  "warning": "The folder name carries the session year (2026RS), so update it each year. The page shows no amendment history"
+ },
+ {
+  "id": "oh-chapter",
+  "label": "Ohio Revised Code, Chapter 2107 list",
+  "url": "https://codes.ohio.gov/ohio-revised-code/chapter-2107",
+  "script": "yes",
+  "mustContain": [
+   "2107.18"
+  ],
+  "how": "Compare the list of section numbers and headings with the last copy",
+  "warning": ""
+ },
+ {
+  "id": "pa-chapter",
+  "label": "Pennsylvania Consolidated Statutes, Title 20 Chapter 25",
+  "url": "https://www.legis.state.pa.us/WU01/LI/LI/CT/HTM/20/00.025..HTM",
+  "script": "yes",
+  "mustContain": [
+   "2502"
+  ],
+  "how": "Compare the page text with the last copy",
+  "warning": ""
+ },
+ {
+  "id": "nm-code",
+  "label": "New Mexico statutes, Chapter 45, unannotated (New Mexico Compilation Commission)",
+  "url": "https://nmonesource.com/nmos/nmsa-unanno/en/18546/1/document.do",
+  "script": "partly",
+  "mustContain": [
+   "45-2-502"
+  ],
+  "how": "Compare the 3 sections and their History lines. The site turned an automated reader away on one page and served another, so a script may fail",
+  "warning": "The page gives no as-of date and lagged by at least one 2024 change to another section, so read it together with nm-changes"
+ },
+ {
+  "id": "nm-changes",
+  "label": "New Mexico Legislative Council Service, table of changed sections",
+  "url": "https://www.nmlegis.gov/Publications/Session/26/TOC.pdf",
+  "script": "yes",
+  "mustContain": [],
+  "how": "Open the new year's table and search for the 3 numbers",
+  "warning": "The two digits in the link are the session year. 2024, 2025 and 2026 tables checked: none lists them"
+ },
+ {
+  "id": "ar-changes-2025",
+  "label": "Arkansas legislature, Code Sections Amended",
+  "url": "https://arkleg.state.ar.us/Acts/CodeSectionsAmended?ddBienniumSession=2025%2F2025R",
+  "script": "partly",
+  "mustContain": [
+   "28-25-103"
+  ],
+  "how": "Title 28 opens on a click, so a plain download misses it. Needs a browser script or a person",
+  "warning": "2023 list also checked: only 28-25-108(a) there. It lists changes, not the current text"
+ },
+ {
+  "id": "ar-benchbook",
+  "label": "Arkansas courts, Probate Benchbook 2022",
+  "url": "https://arcourts.gov/sites/default/files/Probate%20Benchbook%202022.pdf",
+  "script": "partly",
+  "mustContain": [],
+  "how": "Check whether the courts post a later year",
+  "warning": "A summary by the courts, not the code itself"
+ },
+ {
+  "id": "ms-code",
+  "label": "Mississippi Code on LexisNexis, linked by the Secretary of State",
+  "url": "https://www.sos.ms.gov/publications-external-affairs/mississippi-law",
+  "script": "no",
+  "mustContain": [],
+  "how": "A person must accept the LexisNexis terms, then look the 3 sections up",
+  "warning": "This is the page that would turn the 3 rows to CONFIRMED"
+ },
+ {
+  "id": "ms-courts",
+  "label": "Mississippi appellate opinions",
+  "url": "https://courts.ms.gov/appellatecourts/Opinions/CO159577.pdf",
+  "script": "no",
+  "mustContain": [],
+  "how": "Search opinions for the 3 section numbers",
+  "warning": "The court site runs a robot check and refused several opinion pages"
+ },
+ {
+  "id": "tn-code",
+  "label": "Tennessee Code on LexisNexis, linked by the Tennessee courts",
+  "url": "https://www.tncourts.gov/Tennessee%20Code",
+  "script": "no",
+  "mustContain": [],
+  "how": "A person must accept the LexisNexis terms, then look the 4 sections up",
+  "warning": "This is the page that would turn the 4 rows to CONFIRMED. The link came from a search listing: it showed my reader a browser check, so its content was not seen"
+ },
+ {
+  "id": "tn-acts",
+  "label": "Tennessee Secretary of State, public acts of the 114th General Assembly",
+  "url": "https://publications.tnsosfiles.com/acts/114/pub/pc0616.pdf",
+  "script": "partly",
+  "mustContain": [],
+  "how": "Read the title and section list of each act on wills or Title 32",
+  "warning": "Chapter 616 (2026) changes § 32-1-107. Today I read its first page only; the first pass covered it on December 26"
+ },
+ {
+  "id": "tn-handout",
+  "label": "Tennessee Judicial Conference probate handout",
+  "url": "https://tncourts.gov/sites/default/files/private-files/Estates%20and%20Trusts%20in%20Tennessee%20-%20Handout%20II.pdf",
+  "script": "partly",
+  "mustContain": [],
+  "how": "Check whether the courts post a later one",
+  "warning": "Prints the sections from Westlaw, current through 2025 chapter 234"
+ },
+ {
+  "id": "al-code",
+  "label": "Code of Alabama section pages",
+  "url": "https://alison.legislature.state.al.us/code-of-alabama",
+  "covers": "https://alison.legislature.state.al.us/",
+  "script": "no",
+  "how": "Open each section in a browser",
+  "warning": "A script receives the menu and the section number only, never the text"
+ },
+ {
+  "id": "wv-self-proving-pdf",
+  "label": "West Virginia Code 41-5 PDF",
+  "url": "https://code.wvlegislature.gov/pdf/41-5/",
+  "covers": "https://code.wvlegislature.gov/pdf/41-5/",
+  "script": "no",
+  "how": "Open the PDF",
+  "warning": "The file is stamped with the day it is downloaded, so it always looks changed"
+ }
+]
