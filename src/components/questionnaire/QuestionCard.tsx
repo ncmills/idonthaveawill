@@ -114,8 +114,8 @@ export default function QuestionCard({
             </svg>
           </button>
         </div>
-        {nextDisabled && showMissing && (
-          <p role="alert" className="mt-4 text-right text-[14px] text-[#9b2c2c]">
+        {nextDisabled && (
+          <p role="status" className="mt-4 text-right text-[14px] text-[#9b2c2c]">
             {disabledMessage}
           </p>
         )}
