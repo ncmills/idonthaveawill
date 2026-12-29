@@ -20,20 +20,24 @@ const LINKS: [string, string, string][] = [
   ["CA", "Cal. Prob. Code 6110 (Witnessed wills; execution requirements)", LEG + "codes_displaySection.xhtml?sectionNum=6110.&lawCode=PROB"],
   ["CA", "Cal. Prob. Code 6111 (Holographic wills)", LEG + "codes_displayText.xhtml?lawCode=PROB&division=6.&title=&part=1.&chapter=2.&article="],
   ["CA", "Cal. Prob. Code 6112 (Witnesses; interested witnesses)", LEG + "codes_displaySection.xhtml?lawCode=PROB&sectionNum=6112"],
-  ["GA", "O.C.G.A. § 53-4-23 (Interested witnesses)", "https://www.legis.ga.gov/api/document/docs/default-source/joint-features-document-library/t52-t53-(v40)-2021-pdf.pdf?sfvrsn=d23ba203_0"],
   ["IL", "755 ILCS 5/4-6 (Interested witnesses)", ILGA + "SeqStart=5500000&SeqEnd=7000000"],
   ["IL", "755 ILCS 5/6-4 (Self-proved wills)", ILGA + "SeqStart=8200000&SeqEnd=10400000"],
-  ["IN", "IC 29-1-5-3 (Execution of wills)", "https://iga.in.gov/ic/2026/Title_29/Article_1/Chapter_5.pdf"],
-  ["IA", "Iowa Code § 633.279 (Execution of wills; self-proving)", "https://www.legis.iowa.gov/docs/code/2026/633.279.pdf"],
   ["NM", "NMSA 45-2-502 (Execution; witnessed wills)", NM],
   ["NM", "NMSA 45-2-504 (Self-proved will)", NM],
   ["NY", "EPTL § 3-2.1 (Execution and attestation of wills)", NYS + "EPT/3-2.1"],
   ["NY", "EPTL § 3-3.2 (Interested witnesses)", NYS + "EPT/3-3.2"],
   ["NY", "SCPA § 1406 (Proof of wills)", NYS + "SCP/1406"],
-  ["OK", "84 Okla. Stat. § 54 (Holographic wills)", OK],
-  ["OK", "84 Okla. Stat. § 55 (Execution of attested wills)", OK],
-  ["WV", "W. Va. Code § 41-1-3 (Execution of wills)", "https://code.wvlegislature.gov/41-1-3/"],
-  ["WI", "Wis. Stat. § 853.07 (Interested witnesses)", "https://docs.legis.wisconsin.gov/document/statutes/853.04"],
+];
+
+// Held (WILLLINK2): each stands beside a summary judged wrong. Link them in the release that carries the approved will words.
+const HELD: [string, string][] = [
+  ["GA", "O.C.G.A. § 53-4-23 (Interested witnesses)"],
+  ["IN", "IC 29-1-5-3 (Execution of wills)"],
+  ["IA", "Iowa Code § 633.279 (Execution of wills; self-proving)"],
+  ["OK", "84 Okla. Stat. § 54 (Holographic wills)"],
+  ["OK", "84 Okla. Stat. § 55 (Execution of attested wills)"],
+  ["WV", "W. Va. Code § 41-1-3 (Execution of wills)"],
+  ["WI", "Wis. Stat. § 853.07 (Interested witnesses)"],
 ];
 
 const esc = (s: string) => s.replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/'/g, "&#x27;");
@@ -49,6 +53,14 @@ test("each approved citation is itself a link that opens like the other law link
     const html = await page(getAllStates().find((s) => s.abbreviation === abbr)!.state);
     const a = `<a href="${esc(url)}" target="_blank" rel="noopener noreferrer" class="text-[var(--color-brand)] underline">${esc(cite)}</a>`;
     assert.ok(html.includes(a), `${abbr} ${cite}`);
+  }
+});
+
+test("no citation beside a summary judged wrong is linked yet", () => {
+  for (const [abbr, cite] of HELD) {
+    const state = getAllStates().find((s) => s.abbreviation === abbr)!;
+    assert.ok(state.statute_citations.includes(cite), `${abbr} ${cite}`);
+    assert.ok(!state.statute_sources?.some((s) => s.citation === cite), `${abbr} ${cite}`);
   }
 });
 

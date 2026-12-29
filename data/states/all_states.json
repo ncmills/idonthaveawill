@@ -929,12 +929,6 @@
         "citation": "O.C.G.A. \u00a7 53-4-24 (Self-proved wills)",
         "url": "https://www.legis.ga.gov/api/document/docs/default-source/joint-features-document-library/t52-t53-(v40)-2021-pdf.pdf?sfvrsn=d23ba203_0",
         "checked": "2026-12-28"
-      },
-      {
-        "citation": "O.C.G.A. \u00a7 53-4-23 (Interested witnesses)",
-        "url": "https://www.legis.ga.gov/api/document/docs/default-source/joint-features-document-library/t52-t53-(v40)-2021-pdf.pdf?sfvrsn=d23ba203_0",
-        "checked": "2026-12-28",
-        "on_citation": true
       }
     ]
   },
@@ -1248,6 +1242,7 @@
       "IC 29-1-3-1 (Elective share)"
     ],
     "last_researched": "2026-03-24",
+    "sourcePendingSince": "2026-11-27",
     "statute_sources": [
       {
         "citation": "IC 29-1-5-3.1 (Self-proved wills)",
@@ -1278,12 +1273,6 @@
         "citation": "IC 29-1-3-1 (Elective share)",
         "url": "https://iga.in.gov/ic/2026/Title_29/Article_1/Chapter_3.pdf",
         "checked": "2026-12-28"
-      },
-      {
-        "citation": "IC 29-1-5-3 (Execution of wills)",
-        "url": "https://iga.in.gov/ic/2026/Title_29/Article_1/Chapter_5.pdf",
-        "checked": "2026-12-28",
-        "on_citation": true
       }
     ]
   },
@@ -1345,6 +1334,7 @@
       "Iowa Code \u00a7 599.1 (Period of minority)"
     ],
     "last_researched": "2026-03-24",
+    "sourcePendingSince": "2026-11-27",
     "statute_sources": [
       {
         "citation": "Iowa Code \u00a7 633.281 (Interested witnesses)",
@@ -1375,12 +1365,6 @@
         "citation": "Iowa Code \u00a7 599.1 (Period of minority)",
         "url": "https://www.legis.iowa.gov/docs/code/2026/599.1.pdf",
         "checked": "2026-12-28"
-      },
-      {
-        "citation": "Iowa Code \u00a7 633.279 (Execution of wills; self-proving)",
-        "url": "https://www.legis.iowa.gov/docs/code/2026/633.279.pdf",
-        "checked": "2026-12-28",
-        "on_citation": true
       }
     ]
   },
@@ -3186,18 +3170,6 @@
         "citation": "84 Okla. Stat. \u00a7 55(5) (Self-proved wills)",
         "url": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os84.pdf",
         "checked": "2026-12-28"
-      },
-      {
-        "citation": "84 Okla. Stat. \u00a7 54 (Holographic wills)",
-        "url": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os84.pdf",
-        "checked": "2026-12-28",
-        "on_citation": true
-      },
-      {
-        "citation": "84 Okla. Stat. \u00a7 55 (Execution of attested wills)",
-        "url": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os84.pdf",
-        "checked": "2026-12-28",
-        "on_citation": true
       }
     ]
   },
@@ -4232,12 +4204,6 @@
         "citation": "W. Va. Code \u00a7 42-3-1 (Elective share)",
         "url": "https://code.wvlegislature.gov/42-3-1/",
         "checked": "2026-12-28"
-      },
-      {
-        "citation": "W. Va. Code \u00a7 41-1-3 (Execution of wills)",
-        "url": "https://code.wvlegislature.gov/41-1-3/",
-        "checked": "2026-12-28",
-        "on_citation": true
       }
     ]
   },
@@ -4299,6 +4265,7 @@
       "Wis. Stat. Ch. 766 (Marital Property Act)"
     ],
     "last_researched": "2026-03-24",
+    "sourcePendingSince": "2026-11-27",
     "statute_sources": [
       {
         "citation": "Wis. Stat. \u00a7 853.01 (Who may make a will)",
@@ -4326,12 +4293,6 @@
         "citation": "Wis. Stat. Ch. 766 (Marital Property Act)",
         "url": "https://docs.legis.wisconsin.gov/document/statutes/766.001",
         "checked": "2026-12-28"
-      },
-      {
-        "citation": "Wis. Stat. \u00a7 853.07 (Interested witnesses)",
-        "url": "https://docs.legis.wisconsin.gov/document/statutes/853.04",
-        "checked": "2026-12-28",
-        "on_citation": true
       }
     ]
   },

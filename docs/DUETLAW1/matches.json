@@ -547,7 +547,7 @@
   "verdict": "summary-wrong",
   "note": "Law voids the gift to a witness unless 2 other witnesses are not beneficiaries; page says only that the will is not invalidated.",
   "duet_topic": "Interested witness",
-  "link_approved": "CARD-1800-1228"
+  "link_held": "WILLLINK2: release with the approved will words"
  },
  {
   "abbr": "GA",
@@ -736,7 +736,7 @@
   "verdict": "summary-wrong",
   "note": "Law: witnesses sign in presence of testator AND each other; page says testator only.",
   "duet_topic": "Signing",
-  "link_approved": "CARD-1800-1228"
+  "link_held": "WILLLINK2: release with the approved will words"
  },
  {
   "abbr": "IN",
@@ -833,7 +833,7 @@
   "verdict": "summary-wrong",
   "note": "Law: testator declares it is their will and witnesses sign in presence of testator AND each other; page says neither.",
   "duet_topic": "Signing; self-proving",
-  "link_approved": "CARD-1800-1228"
+  "link_held": "WILLLINK2: release with the approved will words"
  },
  {
   "abbr": "IA",
@@ -1752,7 +1752,7 @@
   "verdict": "summary-wrong",
   "note": "Law: entirely written, DATED and signed by the testator; page omits the date.",
   "duet_topic": "Handwritten",
-  "link_approved": "CARD-1800-1228"
+  "link_held": "WILLLINK2: release with the approved will words"
  },
  {
   "abbr": "OK",
@@ -1766,7 +1766,7 @@
   "verdict": "summary-wrong",
   "note": "Law: signed at the end, and testator must declare to the witnesses it is their will; page omits both.",
   "duet_topic": "Signing; self-proving",
-  "link_approved": "CARD-1800-1228"
+  "link_held": "WILLLINK2: release with the approved will words"
  },
  {
   "abbr": "OK",
@@ -2297,7 +2297,7 @@
   "verdict": "summary-wrong",
   "note": "Law: witnesses sign in presence of testator AND of each other; page omits \"each other\".",
   "duet_topic": "Signing; handwritten",
-  "link_approved": "CARD-1800-1228"
+  "link_held": "WILLLINK2: release with the approved will words"
  },
  {
   "abbr": "WV",
@@ -2392,7 +2392,7 @@
   "verdict": "summary-wrong",
   "note": "Law voids a witness's gift above the intestate share (with exceptions); page says only that the will is not invalidated.",
   "duet_topic": "Who may witness; interested witness",
-  "link_approved": "CARD-1800-1228"
+  "link_held": "WILLLINK2: release with the approved will words"
  },
  {
   "abbr": "WI",
