@@ -394,12 +394,6 @@
         "on_citation": true
       },
       {
-        "citation": "Cal. Prob. Code 6111 (Holographic wills)",
-        "url": "https://leginfo.legislature.ca.gov/faces/codes_displayText.xhtml?lawCode=PROB&division=6.&title=&part=1.&chapter=2.&article=",
-        "checked": "2026-12-26",
-        "on_citation": true
-      },
-      {
         "citation": "Cal. Prob. Code 6112 (Witnesses; interested witnesses)",
         "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PROB&sectionNum=6112",
         "checked": "2026-12-26",
@@ -1169,18 +1163,6 @@
       {
         "citation": "755 ILCS 5/4-3 (Execution of wills)",
         "url": "https://ilga.gov/Documents/legislation/ilcs/documents/075500050K4-3.htm"
-      },
-      {
-        "citation": "755 ILCS 5/6-4 (Self-proved wills)",
-        "url": "https://www.ilga.gov/legislation/ILCS/details?MajorTopic=&Chapter=&ActName=Probate%20Act%20of%201975.&ActID=2104&ChapterID=60&ChapAct=755+ILCS+5%2F&SeqStart=8200000&SeqEnd=10400000",
-        "checked": "2026-12-26",
-        "on_citation": true
-      },
-      {
-        "citation": "755 ILCS 5/4-6 (Interested witnesses)",
-        "url": "https://www.ilga.gov/legislation/ILCS/details?MajorTopic=&Chapter=&ActName=Probate%20Act%20of%201975.&ActID=2104&ChapterID=60&ChapAct=755+ILCS+5%2F&SeqStart=5500000&SeqEnd=7000000",
-        "checked": "2026-12-26",
-        "on_citation": true
       }
     ]
   },
@@ -2727,21 +2709,7 @@
       "NMSA 45-2-507 (Revocation by writing or by act)"
     ],
     "last_researched": "2026-03-24",
-    "sourcePendingSince": "2026-11-27",
-    "statute_sources": [
-      {
-        "citation": "NMSA 45-2-502 (Execution; witnessed wills)",
-        "url": "https://nmonesource.com/nmos/nmsa-unanno/en/18546/1/document.do",
-        "checked": "2026-12-27",
-        "on_citation": true
-      },
-      {
-        "citation": "NMSA 45-2-504 (Self-proved will)",
-        "url": "https://nmonesource.com/nmos/nmsa-unanno/en/18546/1/document.do",
-        "checked": "2026-12-27",
-        "on_citation": true
-      }
-    ]
+    "sourcePendingSince": "2026-11-27"
   },
   {
     "state": "New York",

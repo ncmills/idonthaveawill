@@ -599,13 +599,8 @@ export default async function StatePage({ params }: Props) {
                 return (
                   <li key={i} className="text-sm font-mono text-gray-500 bg-gray-50 px-3 py-2 rounded-lg">
                     {source?.on_citation ? (
-                      // Linked on the citation itself: no word on the page changes (CARD-1800-1228).
-                      <>
-                        <a href={url} target="_blank" rel="noopener noreferrer" className="text-[var(--color-brand)] underline">{cite}</a>
-                        <span className="block font-sans text-xs text-gray-400 mt-1">
-                          Official statute link coming; citation above is the section number.
-                        </span>
-                      </>
+                      // Linked on the citation itself (CARD-1800-1228), with nothing under it.
+                      <a href={url} target="_blank" rel="noopener noreferrer" className="text-[var(--color-brand)] underline">{cite}</a>
                     ) : (
                       <>
                       {cite}

@@ -190,7 +190,7 @@
   "verdict": "not-measured",
   "note": "LINKS2: leginfo answered 403 earlier today; not retried (before: leginfo.legislature.ca.gov answered 403)",
   "duet_topic": "Handwritten",
-  "link_approved": "CARD-1800-1228"
+  "link_held": "WILLLINK3: the address does not name the section; link later"
  },
  {
   "abbr": "CA",
@@ -670,7 +670,7 @@
   "verdict": "not-measured",
   "note": "LINKS2: ilga.gov answered 403 earlier today; not retried (before: www.ilga.gov answered 403)",
   "duet_topic": "Self-proving (witness proof)",
-  "link_approved": "CARD-1800-1228"
+  "link_held": "WILLLINK3: the address does not name the section; link later"
  },
  {
   "abbr": "IL",
@@ -708,7 +708,7 @@
   "verdict": "not-measured",
   "note": "LINKS2: ilga.gov answered 403 earlier today; not retried (before: www.ilga.gov answered 403)",
   "duet_topic": "Interested witness",
-  "link_approved": "CARD-1800-1228"
+  "link_held": "WILLLINK3: the address does not name the section; link later"
  },
  {
   "abbr": "IN",
@@ -1488,7 +1488,7 @@
   "verdict": "not-measured",
   "note": "LINKS2: nmonesource.com answered 403 earlier today; not retried (before: nmonesource.com answered 403)",
   "duet_topic": "Signing",
-  "link_approved": "CARD-1800-1228"
+  "link_held": "WILLLINK3: the address does not name the section; link later"
  },
  {
   "abbr": "NM",
@@ -1502,7 +1502,7 @@
   "verdict": "not-measured",
   "note": "LINKS2: nmonesource.com answered 403 earlier today; not retried (before: nmonesource.com answered 403)",
   "duet_topic": "Self-proving",
-  "link_approved": "CARD-1800-1228"
+  "link_held": "WILLLINK3: the address does not name the section; link later"
  },
  {
   "abbr": "NM",

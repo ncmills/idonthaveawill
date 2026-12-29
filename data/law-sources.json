@@ -35,7 +35,6 @@
  },
  {
   "id": "nm-code",
-  "covers": "https://nmonesource.com/nmos/nmsa-unanno/en/18546/1/document.do",
   "label": "New Mexico statutes, Chapter 45, unannotated (New Mexico Compilation Commission)",
   "url": "https://nmonesource.com/nmos/nmsa-unanno/en/18546/1/document.do",
   "script": "partly",
@@ -138,6 +137,5 @@
   "warning": "The file is stamped with the day it is downloaded, so it always looks changed"
  },
  {"id": "CA statutes (the site refuses this Mac)", "url": "https://leginfo.legislature.ca.gov/faces/", "script": "no", "covers": "https://leginfo.legislature.ca.gov/faces/"},
- {"id": "IL statutes (the site refuses this Mac)", "url": "https://www.ilga.gov/legislation/ILCS/details", "script": "no", "covers": "https://www.ilga.gov/legislation/ILCS/details"},
  {"id": "NY statutes (the site refuses this Mac)", "url": "https://www.nysenate.gov/legislation/laws/", "script": "no", "covers": "https://www.nysenate.gov/legislation/laws/"}
 ]
