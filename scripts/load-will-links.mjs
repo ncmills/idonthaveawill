@@ -4,7 +4,7 @@
  *
  * Input rows (docs/DUETLAW1/matches.json): { abbr, section, link, verdict, duet_status, checked_status, checked_today }.
  * CONFIRMED is either Duet's (duet_status) or our own reading of the official page (checked_status, checked_by).
- * Only verdict "use" + CONFIRMED + an https link is loaded. Key: state + citation, so a second load adds
+ * Only verdict "use" (or link_approved: loaded as on_citation, dated duet_checked if we never opened it) + CONFIRMED + an https link is loaded. Key: state + citation, so a second load adds
  * nothing. A changed link keeps the old one in `history`. A state whose citations are all linked loses
  * sourcePendingSince. A dated copy of the data file is written before any change.
  *
@@ -30,14 +30,16 @@ const byState = new Map(data.map((s) => [s.abbreviation, s]));
 const loadable = [];
 const refused = [];
 for (const r of rows) {
-  if (r.verdict !== "use") continue;
+  // link_approved: the owner approved the link for a row held on page wording or an unopened site.
+  if (r.verdict !== "use" && !r.link_approved) continue;
+  const date = r.checked_today ?? (r.link_approved ? r.duet_checked : null);
   const why = !/^https:\/\/\S+$/.test(r.link ?? "") ? "no source link"
     : r.duet_status !== "CONFIRMED" && r.checked_status !== "CONFIRMED" ? "not CONFIRMED"
-    : !r.checked_today ? "no check date"
+    : !date ? "no check date"
     : !byState.get(r.abbr)?.statute_citations.includes(r.section) ? "no such citation on the site"
     : null;
   if (why) refused.push(`refused: ${r.abbr} ${r.section}: ${why}`);
-  else loadable.push(r);
+  else loadable.push({ ...r, date });
 }
 refused.forEach((l) => console.log(l));
 
@@ -46,7 +48,7 @@ const find = (r) => byState.get(r.abbr).statute_sources?.find((s) => s.citation 
 if (process.argv.includes("--verify")) {
   const bad = loadable.filter((r) => {
     const s = find(r);
-    return !s || s.url !== r.link || s.checked !== r.checked_today;
+    return !s || s.url !== r.link || s.checked !== r.date || Boolean(s.on_citation) !== Boolean(r.link_approved);
   });
   bad.forEach((r) => console.log(`differs: ${r.abbr} ${r.section}`));
   console.log(`load-will-links: ${loadable.length - bad.length} of ${loadable.length} rows read back equal`);
@@ -58,12 +60,12 @@ for (const r of loadable) {
   const st = byState.get(r.abbr);
   const s = find(r);
   if (!s) {
-    (st.statute_sources ??= []).push({ citation: r.section, url: r.link, checked: r.checked_today });
+    (st.statute_sources ??= []).push({ citation: r.section, url: r.link, checked: r.date, ...(r.link_approved && { on_citation: true }) });
     added++;
   } else if (s.url !== r.link) {
-    s.history = [...(s.history ?? []), { url: s.url, checked: s.checked ?? null, replaced: r.checked_today }];
+    s.history = [...(s.history ?? []), { url: s.url, checked: s.checked ?? null, replaced: r.date }];
     s.url = r.link;
-    s.checked = r.checked_today;
+    s.checked = r.date;
     changed++;
   }
 }

@@ -594,21 +594,34 @@ export default async function StatePage({ params }: Props) {
             </h2>
             <ul className="mt-3 space-y-2">
               {state.statute_citations.map((cite, i) => {
-                const url = state.statute_sources?.find((s) => s.citation === cite)?.url;
+                const source = state.statute_sources?.find((s) => s.citation === cite);
+                const url = source?.url;
                 return (
                   <li key={i} className="text-sm font-mono text-gray-500 bg-gray-50 px-3 py-2 rounded-lg">
-                    {cite}
-                    {url ? (
+                    {source?.on_citation ? (
+                      // Linked on the citation itself: no word on the page changes (CARD-1800-1228).
                       <>
-                        {" "}
-                        <a href={url} target="_blank" rel="noopener noreferrer" className="font-sans text-[var(--color-brand)] underline">
-                          Official text
-                        </a>
+                        <a href={url} target="_blank" rel="noopener noreferrer" className="text-[var(--color-brand)] underline">{cite}</a>
+                        <span className="block font-sans text-xs text-gray-400 mt-1">
+                          Official statute link coming; citation above is the section number.
+                        </span>
                       </>
                     ) : (
-                      <span className="block font-sans text-xs text-gray-400 mt-1">
-                        Official statute link coming; citation above is the section number.
-                      </span>
+                      <>
+                      {cite}
+                      {url ? (
+                        <>
+                          {" "}
+                          <a href={url} target="_blank" rel="noopener noreferrer" className="font-sans text-[var(--color-brand)] underline">
+                            Official text
+                          </a>
+                        </>
+                      ) : (
+                        <span className="block font-sans text-xs text-gray-400 mt-1">
+                          Official statute link coming; citation above is the section number.
+                        </span>
+                      )}
+                      </>
                     )}
                   </li>
                 );

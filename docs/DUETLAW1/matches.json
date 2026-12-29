@@ -175,7 +175,8 @@
   "checked_today": null,
   "verdict": "not-measured",
   "note": "LINKS2: leginfo answered 403 earlier today; not retried (before: leginfo.legislature.ca.gov answered 403)",
-  "duet_topic": "Signing"
+  "duet_topic": "Signing",
+  "link_approved": "CARD-1800-1228"
  },
  {
   "abbr": "CA",
@@ -188,7 +189,8 @@
   "checked_today": null,
   "verdict": "not-measured",
   "note": "LINKS2: leginfo answered 403 earlier today; not retried (before: leginfo.legislature.ca.gov answered 403)",
-  "duet_topic": "Handwritten"
+  "duet_topic": "Handwritten",
+  "link_approved": "CARD-1800-1228"
  },
  {
   "abbr": "CA",
@@ -201,7 +203,8 @@
   "checked_today": null,
   "verdict": "not-measured",
   "note": "LINKS2: leginfo answered 403 earlier today; not retried (before: leginfo.legislature.ca.gov answered 403)",
-  "duet_topic": "Who may witness; interested witness"
+  "duet_topic": "Who may witness; interested witness",
+  "link_approved": "CARD-1800-1228"
  },
  {
   "abbr": "CA",
@@ -543,7 +546,8 @@
   "checked_today": "2026-12-28",
   "verdict": "summary-wrong",
   "note": "Law voids the gift to a witness unless 2 other witnesses are not beneficiaries; page says only that the will is not invalidated.",
-  "duet_topic": "Interested witness"
+  "duet_topic": "Interested witness",
+  "link_approved": "CARD-1800-1228"
  },
  {
   "abbr": "GA",
@@ -665,7 +669,8 @@
   "checked_today": null,
   "verdict": "not-measured",
   "note": "LINKS2: ilga.gov answered 403 earlier today; not retried (before: www.ilga.gov answered 403)",
-  "duet_topic": "Self-proving (witness proof)"
+  "duet_topic": "Self-proving (witness proof)",
+  "link_approved": "CARD-1800-1228"
  },
  {
   "abbr": "IL",
@@ -702,7 +707,8 @@
   "checked_today": null,
   "verdict": "not-measured",
   "note": "LINKS2: ilga.gov answered 403 earlier today; not retried (before: www.ilga.gov answered 403)",
-  "duet_topic": "Interested witness"
+  "duet_topic": "Interested witness",
+  "link_approved": "CARD-1800-1228"
  },
  {
   "abbr": "IN",
@@ -729,7 +735,8 @@
   "checked_today": "2026-12-28",
   "verdict": "summary-wrong",
   "note": "Law: witnesses sign in presence of testator AND each other; page says testator only.",
-  "duet_topic": "Signing"
+  "duet_topic": "Signing",
+  "link_approved": "CARD-1800-1228"
  },
  {
   "abbr": "IN",
@@ -825,7 +832,8 @@
   "checked_today": "2026-12-28",
   "verdict": "summary-wrong",
   "note": "Law: testator declares it is their will and witnesses sign in presence of testator AND each other; page says neither.",
-  "duet_topic": "Signing; self-proving"
+  "duet_topic": "Signing; self-proving",
+  "link_approved": "CARD-1800-1228"
  },
  {
   "abbr": "IA",
@@ -1479,7 +1487,8 @@
   "checked_today": null,
   "verdict": "not-measured",
   "note": "LINKS2: nmonesource.com answered 403 earlier today; not retried (before: nmonesource.com answered 403)",
-  "duet_topic": "Signing"
+  "duet_topic": "Signing",
+  "link_approved": "CARD-1800-1228"
  },
  {
   "abbr": "NM",
@@ -1492,7 +1501,8 @@
   "checked_today": null,
   "verdict": "not-measured",
   "note": "LINKS2: nmonesource.com answered 403 earlier today; not retried (before: nmonesource.com answered 403)",
-  "duet_topic": "Self-proving"
+  "duet_topic": "Self-proving",
+  "link_approved": "CARD-1800-1228"
  },
  {
   "abbr": "NM",
@@ -1541,7 +1551,8 @@
   "checked_today": null,
   "verdict": "not-measured",
   "note": "LINKS2: New York official site refuses this Mac; not opened (before: New York official site refuses this Mac; left to Nick (not opened))",
-  "duet_topic": "Signing"
+  "duet_topic": "Signing",
+  "link_approved": "CARD-1800-1228"
  },
  {
   "abbr": "NY",
@@ -1566,7 +1577,8 @@
   "checked_today": null,
   "verdict": "not-measured",
   "note": "LINKS2: New York official site refuses this Mac; not opened (before: New York official site refuses this Mac; left to Nick (not opened))",
-  "duet_topic": "Interested witness"
+  "duet_topic": "Interested witness",
+  "link_approved": "CARD-1800-1228"
  },
  {
   "abbr": "NY",
@@ -1603,7 +1615,8 @@
   "checked_today": null,
   "verdict": "not-measured",
   "note": "LINKS2: New York official site refuses this Mac; not opened (before: New York official site refuses this Mac; left to Nick (not opened))",
-  "duet_topic": "Self-proving"
+  "duet_topic": "Self-proving",
+  "link_approved": "CARD-1800-1228"
  },
  {
   "abbr": "NC",
@@ -1738,7 +1751,8 @@
   "checked_today": "2026-12-28",
   "verdict": "summary-wrong",
   "note": "Law: entirely written, DATED and signed by the testator; page omits the date.",
-  "duet_topic": "Handwritten"
+  "duet_topic": "Handwritten",
+  "link_approved": "CARD-1800-1228"
  },
  {
   "abbr": "OK",
@@ -1751,7 +1765,8 @@
   "checked_today": "2026-12-28",
   "verdict": "summary-wrong",
   "note": "Law: signed at the end, and testator must declare to the witnesses it is their will; page omits both.",
-  "duet_topic": "Signing; self-proving"
+  "duet_topic": "Signing; self-proving",
+  "link_approved": "CARD-1800-1228"
  },
  {
   "abbr": "OK",
@@ -2281,7 +2296,8 @@
   "checked_today": "2026-12-28",
   "verdict": "summary-wrong",
   "note": "Law: witnesses sign in presence of testator AND of each other; page omits \"each other\".",
-  "duet_topic": "Signing; handwritten"
+  "duet_topic": "Signing; handwritten",
+  "link_approved": "CARD-1800-1228"
  },
  {
   "abbr": "WV",
@@ -2375,7 +2391,8 @@
   "checked_today": "2026-12-28",
   "verdict": "summary-wrong",
   "note": "Law voids a witness's gift above the intestate share (with exceptions); page says only that the will is not invalidated.",
-  "duet_topic": "Who may witness; interested witness"
+  "duet_topic": "Who may witness; interested witness",
+  "link_approved": "CARD-1800-1228"
  },
  {
   "abbr": "WI",

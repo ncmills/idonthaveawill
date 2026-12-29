@@ -88,11 +88,24 @@ test("--verify fails when a loaded cell differs from its file", () => {
   assert.equal(f.run("--verify").status, 1);
 });
 
+test("a row the owner approved loads as a link on the citation itself; without approval it stays out", () => {
+  const f = fixture(
+    [state("AA", ["S 1", "S 2"])],
+    [
+      row("AA", "S 1", "https://law.example.gov/1", { verdict: "not-measured", checked_today: null, link_approved: "CARD-1" }),
+      row("AA", "S 2", "https://law.example.gov/2", { verdict: "summary-wrong" }),
+    ],
+  );
+  assert.equal(f.run().status, 0);
+  assert.deepEqual(f.read()[0].statute_sources, [{ citation: "S 1", url: "https://law.example.gov/1", checked: "2026-12-26", on_citation: true }]);
+  assert.equal(f.run("--verify").status, 0);
+});
+
 test("the site's data matches the checked list, and no held link is shown", () => {
   execFileSync("node", [script, "--verify"], { cwd: root });
   const rows = JSON.parse(readFileSync(join(root, "docs/DUETLAW1/matches.json"), "utf8"));
   const data = JSON.parse(readFileSync(join(root, "data/states/all_states.json"), "utf8"));
-  for (const r of rows.filter((x: { verdict: string }) => x.verdict !== "use")) {
+  for (const r of rows.filter((x: { verdict: string; link_approved?: string }) => x.verdict !== "use" && !x.link_approved)) {
     const st = data.find((s: { abbreviation: string }) => s.abbreviation === r.abbr);
     assert.ok(!st.statute_sources?.some((s: { citation: string }) => s.citation === r.section), `${r.abbr} ${r.section} must stay unlinked`);
   }
