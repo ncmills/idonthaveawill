@@ -9,6 +9,7 @@
     "postbuild": "node scripts/check-seo-wordcount.mjs; npx tsx scripts/submit-indexnow.ts || true",
     "start": "next start",
     "lint": "next lint",
+    "test:tools": "node --test scripts/build-tool-guard.test.mjs",
     "indexnow": "npx tsx scripts/submit-indexnow.ts --force",
     "build:state-slim": "node scripts/build-state-slim.mjs",
     "deploy": "npx vercel --prod --yes && npx tsx scripts/submit-indexnow.ts --force"
@@ -40,6 +41,7 @@
     "eslint": "^9",
     "eslint-config-next": "15.5.31",
     "tailwindcss": "^4.1.4",
+    "tsx": "^4.22.4",
     "typescript": "^5.8.3"
   }
 }
